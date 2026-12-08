@@ -179,6 +179,7 @@ table.rel{width:100%;border-collapse:collapse;font-size:13.5px}
 
 /* ===== config ===== */
 .conta-cfg{display:grid;grid-template-columns:44px 1fr 150px;gap:10px;align-items:center;padding:12px 0;border-bottom:1px solid var(--linha)}
+.conta-cfg.arquivada{opacity:.6}
 .conta-cfg input[type=color]{width:40px;height:40px;border:none;border-radius:9px;padding:0;background:none;cursor:pointer}
 .conta-cfg input[type=text],.conta-cfg input[type=number]{padding:9px 11px;border:1.5px solid var(--linha-forte);border-radius:8px;width:100%}
 .socio-cfg{display:grid;grid-template-columns:1fr 130px 84px 40px;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--linha)}
@@ -350,6 +351,12 @@ async function sha256(txt){
   const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(txt));
   return [...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,'0')).join('');
 }
+const estaAtiva = c => c.ativa!==false;
+function opcoesConta(config, atual){
+  return config.contas.filter(c=>estaAtiva(c) || c.id===atual)
+    .map(c=>html`<option value=${c.id}>${c.nome}${estaAtiva(c)?'':' (arquivada)'}</option>`);
+}
+function primeiraConta(config){ return (config.contas.find(estaAtiva)||config.contas[0]).id; }
 function ordenar(lans){
   return [...lans].sort((a,b)=> a.data===b.data ? (a.criadoEm||0)-(b.criadoEm||0) : (a.data<b.data?-1:1));
 }
@@ -442,7 +449,7 @@ function GraficoContas({config, lancamentos}){
 /* ================= modal: lançamento ================= */
 function ModalLancamento({config, backend, fechar, contaInicial, editar}){
   const [data, setData] = useState(editar?.data || hoje());
-  const [contaId, setContaId] = useState(editar?.contaId || contaInicial || config.contas[0].id);
+  const [contaId, setContaId] = useState(editar?.contaId || contaInicial || primeiraConta(config));
   const [tipo, setTipo] = useState(editar?.tipo || 'credito');
   const [forma, setForma] = useState(editar?.forma || 'Boleto');
   const [descricao, setDescricao] = useState(editar?.descricao || '');
@@ -475,7 +482,7 @@ function ModalLancamento({config, backend, fechar, contaInicial, editar}){
         </div>
         <div class="campo"><label>Conta</label>
           <select value=${contaId} onChange=${e=>setContaId(e.target.value)}>
-            ${config.contas.map(c=>html`<option value=${c.id}>${c.nome}</option>`)}
+            ${opcoesConta(config, contaId)}
           </select>
         </div>
         <div class="campo"><label>Forma</label>
@@ -499,7 +506,7 @@ function ModalLancamento({config, backend, fechar, contaInicial, editar}){
 /* ================= modal: compromisso (conta a vencer) ================= */
 function ModalCompromisso({config, backend, fechar, editar}){
   const [vencimento, setVencimento] = useState(editar?.vencimento || hoje());
-  const [contaId, setContaId] = useState(editar?.contaId || config.contas[0].id);
+  const [contaId, setContaId] = useState(editar?.contaId || primeiraConta(config));
   const [tipo, setTipo] = useState(editar?.tipo || 'pagar');
   const [forma, setForma] = useState(editar?.forma || 'Boleto');
   const [descricao, setDescricao] = useState(editar?.descricao || '');
@@ -540,7 +547,7 @@ function ModalCompromisso({config, backend, fechar, editar}){
         </div>
         <div class="campo"><label>Conta</label>
           <select value=${contaId} onChange=${e=>setContaId(e.target.value)}>
-            ${config.contas.map(c=>html`<option value=${c.id}>${c.nome}</option>`)}
+            ${opcoesConta(config, contaId)}
           </select>
         </div>
         <div class="campo"><label>Forma prevista</label>
@@ -729,7 +736,7 @@ function ModalPagMensalidade({socio, mes, config, backend, fechar}){
             </select></div>
           <div class="campo"><label>Conta que recebe</label>
             <select value=${contaId} onChange=${e=>setContaId(e.target.value)}>
-              ${config.contas.map(c=>html`<option value=${c.id}>${c.nome}</option>`)}
+              ${opcoesConta(config, contaId)}
             </select></div>
         </div>
         ${erro && html`<div class="erro-pin">${erro}</div>`}
@@ -822,7 +829,7 @@ function PaginaMensalidades({config, backend, mensalidades}){
               <input type="number" step="0.01" value=${valorPadrao} onInput=${e=>setValorPadrao(e.target.value)} /></div>
             <div class="campo"><label>Conta que recebe as mensalidades</label>
               <select value=${contaMens} onChange=${e=>setContaMens(e.target.value)}>
-                ${config.contas.map(c=>html`<option value=${c.id}>${c.nome}</option>`)}
+                ${opcoesConta(config, contaMens)}
               </select></div>
           </div>
           ${socios.map((s,i)=>html`
@@ -1339,8 +1346,27 @@ function Configuracoes({config, backend, lancamentos, compromissos, mensalidades
   const inputImport = useRef(null);
 
   const salvarGeral = () => {
-    backend.salvarConfig({...config, nomeClube:nome.trim()||'Lions Clube', contas});
+    if(contas.some(c=>!c.nome.trim())){ setMsg('Dê um nome para todas as contas antes de salvar.'); return; }
+    backend.salvarConfig({...config, nomeClube:nome.trim()||'Lions Clube', contas: contas.map(c=>({...c, nome:c.nome.trim()}))});
     setMsg('Configurações salvas.'); setTimeout(()=>setMsg(''),2500);
+  };
+  const CORES = ['#123F8F','#0E7C86','#8E44AD','#147A4D','#B4690E','#5A5F73','#C0392B','#2E86C1','#D4A017','#16A085'];
+  const temMovimento = id => lancamentos.some(l=>l.contaId===id) || compromissos.some(c=>c.contaId===id);
+  const addConta = () => {
+    setContas([...contas, { id:'c'+Date.now().toString(36), nome:'', desc:'', cor:CORES[contas.length%CORES.length], saldoInicial:0, ativa:true }]);
+  };
+  const removerConta = i => {
+    const c = contas[i];
+    if(temMovimento(c.id)){
+      alert('Esta conta já tem lançamentos ou compromissos, por isso não pode ser excluída. Use "Arquivar" para tirá-la do menu mantendo todo o histórico.');
+      return;
+    }
+    if(confirm(`Excluir a conta "${c.nome||'sem nome'}"? (ela não tem nenhum lançamento)`)) setContas(contas.filter((_,idx)=>idx!==i));
+  };
+  const alternarArquivo = i => {
+    const c = contas[i];
+    if(estaAtiva(c) && contas.filter(estaAtiva).length===1){ alert('Precisa haver pelo menos uma conta ativa.'); return; }
+    setContas(contas.map((x,idx)=> idx===i ? {...x, ativa: !estaAtiva(x)} : x));
   };
   const mudarConta = (i, campo, v) => {
     setContas(contas.map((c,idx)=> idx===i ? {...c, [campo]: campo==='saldoInicial'? (parseFloat(v)||0) : v} : c));
@@ -1383,10 +1409,10 @@ function Configuracoes({config, backend, lancamentos, compromissos, mensalidades
         <div class="campo"><label>Nome do clube (aparece nos relatórios)</label>
           <input type="text" value=${nome} onInput=${e=>setNome(e.target.value)} />
         </div>
-        <h3 style="margin:18px 0 4px">Contas (6)</h3>
-        <p style="font-size:12.5px;color:var(--cinza);margin-bottom:8px">Renomeie cada conta conforme a finalidade e informe o saldo inicial (o saldo do caderno na data em que você começar a usar o sistema).</p>
+        <h3 style="margin:18px 0 4px">Contas (${contas.filter(estaAtiva).length} ativas${contas.some(c=>!estaAtiva(c))?` · ${contas.filter(c=>!estaAtiva(c)).length} arquivada(s)`:''})</h3>
+        <p style="font-size:12.5px;color:var(--cinza);margin-bottom:8px">Renomeie cada conta e informe o saldo inicial. Adicionar contas novas não altera nenhum lançamento já feito. Contas com movimento não podem ser excluídas — use "Arquivar" para tirá-las do menu sem perder o histórico.</p>
         ${contas.map((c,i)=>html`
-          <div class="conta-cfg">
+          <div class=${'conta-cfg'+(estaAtiva(c)?'':' arquivada')}>
             <input type="color" value=${c.cor} onInput=${e=>mudarConta(i,'cor',e.target.value)} title="Cor da conta" />
             <div>
               <input type="text" value=${c.nome} onInput=${e=>mudarConta(i,'nome',e.target.value)} placeholder="Nome da conta" />
@@ -1396,8 +1422,17 @@ function Configuracoes({config, backend, lancamentos, compromissos, mensalidades
               <label style="font-size:11px;color:var(--cinza);font-weight:600">Saldo inicial (R$)</label>
               <input type="number" step="0.01" value=${c.saldoInicial} onInput=${e=>mudarConta(i,'saldoInicial',e.target.value)} />
             </div>
+            <div style="grid-column:2 / -1;display:flex;gap:8px;align-items:center">
+              ${!estaAtiva(c) && html`<span class="chip chip-fut">Arquivada</span>`}
+              <div class="spacer"></div>
+              <button class="btn btn-borda btn-mini" onClick=${()=>alternarArquivo(i)}>${estaAtiva(c)?'Arquivar':'Reativar'}</button>
+              <button class="btn btn-perigo btn-mini" onClick=${()=>removerConta(i)}>Excluir</button>
+            </div>
           </div>`)}
-        <div style="margin-top:16px"><button class="btn btn-ouro" onClick=${salvarGeral}>Salvar configurações</button></div>
+        <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn btn-borda" onClick=${addConta}>+ Adicionar conta</button>
+          <button class="btn btn-ouro" onClick=${salvarGeral}>Salvar configurações</button>
+        </div>
       </div>
 
       <div class="card" style="padding:22px;margin-bottom:16px">
@@ -1525,7 +1560,7 @@ function App(){
         <nav class="nav">
           <button class=${'nav-item'+(tela==='dashboard'?' ativo':'')} onClick=${()=>irPara('dashboard')}><span class="ic">◈</span> Dashboard</button>
           <div class="nav-label">Contas</div>
-          ${config.contas.map(c=>html`
+          ${config.contas.filter(estaAtiva).map(c=>html`
             <button class=${'nav-item'+(tela==='conta:'+c.id?' ativo':'')} onClick=${()=>irPara('conta:'+c.id)}>
               <span class="dot" style=${`background:${c.cor}`}></span> ${c.nome}
               <span class="saldo-mini num">${fmt(saldoConta(c,lancamentos)).replace('R$ ','')}</span>
