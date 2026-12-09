@@ -1,0 +1,7260 @@
+{
+  "geradoEm": "2026-12-09T20:09:49.367Z",
+  "config": {
+    "socios": [
+      {
+        "id": "s1783611962887d5a83",
+        "nome": "Catrine",
+        "valor": 0,
+        "ativo": false
+      },
+      {
+        "ativo": false,
+        "id": "s1783612080549bujob",
+        "valor": 0,
+        "nome": "André"
+      }
+    ],
+    "pinDefinido": true,
+    "pinHash": "d034a904e224b629947dac2110cf9900b655e6934aa735d5144f92a3399785fc",
+    "contaMensalidades": "c1",
+    "valorMensalidade": 100,
+    "nomeClube": "Lions Clube",
+    "contas": [
+      {
+        "nome": "Sicredi 79163-6",
+        "cor": "#123F8F",
+        "saldoInicial": 46654.94,
+        "desc": "",
+        "id": "c1"
+      },
+      {
+        "desc": "",
+        "id": "c2",
+        "saldoInicial": 2522,
+        "cor": "#0E7C86",
+        "nome": "Sicredi 79168-7"
+      },
+      {
+        "id": "c3",
+        "cor": "#8E44AD",
+        "desc": "",
+        "saldoInicial": 7016.56,
+        "nome": "Sicredi 79160-1"
+      },
+      {
+        "desc": "",
+        "cor": "#147A4D",
+        "nome": "Santander 13000719-4",
+        "id": "c4",
+        "saldoInicial": 20978.36
+      },
+      {
+        "desc": "",
+        "cor": "#B4690E",
+        "nome": "Santander 002431-9",
+        "id": "c5",
+        "saldoInicial": 6760.76
+      },
+      {
+        "id": "c6",
+        "cor": "#5A5F73",
+        "desc": "",
+        "saldoInicial": 571.86,
+        "nome": "Santander 13002303-3"
+      },
+      {
+        "nome": "Sicoob 40429-2",
+        "desc": "",
+        "ativa": true,
+        "id": "cmxg6qafe",
+        "cor": "#C0392B",
+        "saldoInicial": 11672.94
+      },
+      {
+        "nome": "Sicoob 40430-6",
+        "desc": "",
+        "ativa": true,
+        "cor": "#2E86C1",
+        "id": "cmxg74yrs",
+        "saldoInicial": 4837.77
+      },
+      {
+        "ativa": true,
+        "cor": "#D4A017",
+        "desc": "",
+        "id": "cmxg756k1",
+        "nome": "Sicoob 40431-4",
+        "saldoInicial": 5600
+      }
+    ]
+  },
+  "lancamentos": [
+    {
+      "id": "09Z40pbuDFywY7Lb4U3c",
+      "contaId": "cmxg74yrs",
+      "criadoEm": 1796825565111,
+      "forma": "PIX",
+      "tipo": "debito",
+      "descricao": "Doação janela ONG Fenix",
+      "valor": 2900,
+      "data": "2026-11-16"
+    },
+    {
+      "id": "0Di6RBATSa5GfRk6rru6",
+      "valor": 60,
+      "tipo": "credito",
+      "criadoEm": 1788285722819,
+      "data": "2026-08-11",
+      "contaId": "c5",
+      "forma": "PIX",
+      "descricao": "Recebimento pix"
+    },
+    {
+      "id": "0FG1M1Iz86zYGmyuoyAM",
+      "data": "2026-09-15",
+      "valor": 500,
+      "contaId": "c3",
+      "descricao": "Pagamento Antonio Claudio Tofanelli",
+      "tipo": "debito",
+      "criadoEm": 1790189433327,
+      "forma": "PIX"
+    },
+    {
+      "id": "0HyxWCqVOeqAQlinYxTd",
+      "criadoEm": 1784148666768,
+      "forma": "PIX",
+      "descricao": "Recebimento Davi Garcia Filho",
+      "data": "2026-07-03",
+      "tipo": "credito",
+      "contaId": "c2",
+      "valor": 100
+    },
+    {
+      "id": "0K5uHEmo6ifgEk9nVZzj",
+      "forma": "Outro",
+      "data": "2026-09-11",
+      "descricao": "Tarifa",
+      "tipo": "debito",
+      "valor": 8.73,
+      "contaId": "c3",
+      "criadoEm": 1790189352227
+    },
+    {
+      "id": "0QgBL6v0PwjybuqUrGY0",
+      "tipo": "debito",
+      "valor": 237,
+      "criadoEm": 1796644408739,
+      "data": "2026-11-10",
+      "descricao": "Tarifa mensalidade",
+      "forma": "Outro",
+      "contaId": "c4"
+    },
+    {
+      "id": "0ZnfAhRSZz3LX4MwCoIQ",
+      "forma": "PIX",
+      "data": "2026-07-07",
+      "tipo": "credito",
+      "criadoEm": 1784149040251,
+      "descricao": "Recebimento Paulo de Figueiredo",
+      "valor": 100,
+      "contaId": "c2"
+    },
+    {
+      "id": "0dQtm6VgX3HhbXbvqY51",
+      "tipo": "debito",
+      "forma": "PIX",
+      "contaId": "c3",
+      "data": "2026-07-31",
+      "descricao": "Repasse para conta Campanha (doação Guariba)",
+      "valor": 2475,
+      "criadoEm": 1785867233382
+    },
+    {
+      "id": "0i8vpbzQ830FnnHPpKbt",
+      "criadoEm": 1790626260949,
+      "forma": "PIX",
+      "tipo": "debito",
+      "contaId": "c3",
+      "data": "2026-09-28",
+      "valor": 318,
+      "descricao": "Pagamento baguetes e café Ong Fenix"
+    },
+    {
+      "id": "0mIstU8cvdT0pm8ngUS1",
+      "descricao": "Recebimento Rogério Pinto Ferreira",
+      "contaId": "c2",
+      "forma": "PIX",
+      "data": "2026-09-10",
+      "tipo": "credito",
+      "criadoEm": 1790278995048,
+      "valor": 1794
+    },
+    {
+      "id": "0qi4s7yCsJE7XHaF8yaq",
+      "contaId": "c4",
+      "descricao": "Pix entre contas Lions",
+      "forma": "PIX",
+      "tipo": "debito",
+      "valor": 28500,
+      "criadoEm": 1790627044357,
+      "data": "2026-09-25"
+    },
+    {
+      "id": "0rtvC6zUvJJL9tR7FhP7",
+      "descricao": "Resgate CDB",
+      "forma": "Outro",
+      "contaId": "c5",
+      "tipo": "credito",
+      "valor": 4000,
+      "criadoEm": 1785876019958,
+      "data": "2026-07-24"
+    },
+    {
+      "id": "0s2jzRTCWQavnWoRLbyA",
+      "criadoEm": 1796652113892,
+      "descricao": "Recebimento Rogerio Pinto Ferreira",
+      "valor": 1000,
+      "data": "2026-11-30",
+      "forma": "PIX",
+      "tipo": "credito",
+      "contaId": "c2"
+    },
+    {
+      "id": "0scGumgMFqHLg7W85MbZ",
+      "descricao": "Pix Marketplace",
+      "valor": 305.5,
+      "criadoEm": 1788282555985,
+      "data": "2026-08-14",
+      "forma": "PIX",
+      "contaId": "c1",
+      "tipo": "debito"
+    },
+    {
+      "id": "0xz36T2nCh8t0S354hwM",
+      "contaId": "c1",
+      "tipo": "debito",
+      "forma": "PIX",
+      "criadoEm": 1796648453007,
+      "data": "2026-11-19",
+      "valor": 400,
+      "descricao": "Pagamento sorvetes Cartaz da Paz"
+    },
+    {
+      "id": "1BTSd6k2dOag9euO77oE",
+      "tipo": "credito",
+      "criadoEm": 1796647909265,
+      "forma": "PIX",
+      "data": "2026-11-11",
+      "descricao": "Pix entre contas Lions",
+      "valor": 21000,
+      "contaId": "c1"
+    },
+    {
+      "id": "1BZU34Zuw7OmWUlLq4u2",
+      "contaId": "c1",
+      "valor": 494.7,
+      "criadoEm": 1784919187864,
+      "tipo": "debito",
+      "descricao": "Pagamento doação arroz",
+      "data": "2026-07-24",
+      "forma": "PIX"
+    },
+    {
+      "id": "1EVgSDZsb5uVptTbnrkL",
+      "forma": "PIX",
+      "tipo": "credito",
+      "criadoEm": 1796826577629,
+      "data": "2026-11-27",
+      "contaId": "cmxg756k1",
+      "valor": 700,
+      "descricao": "Recebimento Juliana Volpe Nogueira"
+    },
+    {
+      "id": "1FvA1W3oUGpgQThD04tm",
+      "contaId": "c2",
+      "valor": 237,
+      "tipo": "credito",
+      "descricao": "Recebimento Sandro Carvalho",
+      "data": "2026-07-27",
+      "forma": "PIX",
+      "criadoEm": 1785868390546
+    },
+    {
+      "id": "1HxvMZFhthNOaylyCSgP",
+      "data": "2026-09-01",
+      "valor": 700,
+      "criadoEm": 1790188582783,
+      "contaId": "c3",
+      "tipo": "debito",
+      "forma": "PIX",
+      "descricao": "Pagamento organização/limpeza salão festiva 21/08"
+    },
+    {
+      "id": "1Jg10PJRgo22dedBsCNH",
+      "contaId": "c2",
+      "valor": 1200,
+      "data": "2026-11-04",
+      "tipo": "credito",
+      "descricao": "Recebimento Jose Carlos Lucas",
+      "forma": "PIX",
+      "criadoEm": 1796650339002
+    },
+    {
+      "id": "1JqMH5EBs2fxe1i64bPg",
+      "criadoEm": 1785875964129,
+      "valor": 177.75,
+      "descricao": "Tarifa Mensalidade",
+      "contaId": "c5",
+      "data": "2026-07-10",
+      "forma": "Outro",
+      "tipo": "debito"
+    },
+    {
+      "id": "1P85WMbM6Hq5CbWUTPUx",
+      "contaId": "c2",
+      "valor": 20,
+      "descricao": "Tarifa Cesta",
+      "tipo": "debito",
+      "criadoEm": 1788283461400,
+      "forma": "Outro",
+      "data": "2026-08-10"
+    },
+    {
+      "id": "1VxLj6vh7gV1cSLNdCJQ",
+      "forma": "PIX",
+      "data": "2026-08-28",
+      "tipo": "credito",
+      "criadoEm": 1788276240712,
+      "descricao": "Recebimento pix Imero",
+      "valor": 1794,
+      "contaId": "c3"
+    },
+    {
+      "id": "1XiRpUfg9rpbcOWS58NR",
+      "forma": "PIX",
+      "data": "2026-07-16",
+      "descricao": "Recebimento Jose Francisco",
+      "tipo": "credito",
+      "valor": 300,
+      "criadoEm": 1784659161449,
+      "contaId": "c2"
+    },
+    {
+      "id": "1a95vvWQKOeKnxIBXW7G",
+      "forma": "PIX",
+      "data": "2026-07-01",
+      "descricao": "Pagamento pix Dinah (espeto festa)",
+      "tipo": "debito",
+      "contaId": "c1",
+      "valor": 600,
+      "criadoEm": 1784147352906
+    },
+    {
+      "id": "1cy3qRKVmC2a339KWI90",
+      "contaId": "c3",
+      "valor": 300,
+      "criadoEm": 1784302662673,
+      "descricao": "Recebimento Pix Florivaldo Benedito",
+      "tipo": "credito",
+      "data": "2026-07-01",
+      "forma": "PIX"
+    },
+    {
+      "id": "1gTI5Ah9SVbsnS7SQTu7",
+      "tipo": "credito",
+      "forma": "PIX",
+      "criadoEm": 1796650410275,
+      "data": "2026-11-10",
+      "valor": 400,
+      "contaId": "c2",
+      "descricao": "Pix entre contas Lions"
+    },
+    {
+      "id": "1gcUt4ICYbzUdqN0T4t5",
+      "forma": "PIX",
+      "data": "2026-09-14",
+      "tipo": "credito",
+      "descricao": "Recebimento Antonio Alceu",
+      "criadoEm": 1790279350813,
+      "contaId": "c2",
+      "valor": 1794
+    },
+    {
+      "id": "1jpqaQBDkqL7Hh27PMSV",
+      "forma": "PIX",
+      "data": "2026-07-06",
+      "tipo": "credito",
+      "contaId": "c2",
+      "criadoEm": 1784148898719,
+      "descricao": "Recebimento Eric Padula",
+      "valor": 100
+    },
+    {
+      "id": "24K9vzXotVPlWnxnpGMx",
+      "descricao": "Tarifa cesta",
+      "valor": 20,
+      "criadoEm": 1784147446444,
+      "contaId": "c1",
+      "tipo": "debito",
+      "data": "2026-07-10",
+      "forma": "Outro"
+    },
+    {
+      "id": "2AGlzGR3N3PBFqLX3xup",
+      "descricao": "Transferência entre contas Lions",
+      "criadoEm": 1785867690860,
+      "contaId": "c1",
+      "forma": "Transferência",
+      "tipo": "credito",
+      "valor": 3410.57,
+      "data": "2026-07-24"
+    },
+    {
+      "id": "2CI3znZFGrOaPsbtjteN",
+      "contaId": "c2",
+      "valor": 3300,
+      "tipo": "credito",
+      "data": "2026-09-11",
+      "descricao": "Recebimento Sistel Fibra",
+      "forma": "PIX",
+      "criadoEm": 1790279153095
+    },
+    {
+      "id": "2NeGTAEETjZHf6b6voVz",
+      "contaId": "c2",
+      "valor": 1000,
+      "data": "2026-11-30",
+      "forma": "PIX",
+      "tipo": "credito",
+      "descricao": "Recebimento Humberto Montans",
+      "criadoEm": 1796652985415
+    },
+    {
+      "id": "2OaTMpTyxaXk1DQmHDPL",
+      "forma": "Boleto",
+      "contaId": "c4",
+      "criadoEm": 1785874858232,
+      "data": "2026-07-15",
+      "descricao": "Pagamento guia ISS",
+      "tipo": "debito",
+      "valor": 788.14
+    },
+    {
+      "id": "2S66FCMGsLr5bQT13atu",
+      "criadoEm": 1788282764649,
+      "valor": 5750,
+      "descricao": "Pagamento doação Cever (saldo final)",
+      "data": "2026-08-18",
+      "forma": "PIX",
+      "contaId": "c1",
+      "tipo": "debito"
+    },
+    {
+      "id": "2TJgFflnphAlBmi61Sic",
+      "descricao": "Recebimento Ronald Eduardo",
+      "forma": "PIX",
+      "tipo": "credito",
+      "criadoEm": 1790626191575,
+      "valor": 270,
+      "contaId": "c3",
+      "data": "2026-09-25"
+    },
+    {
+      "id": "2UVfRELIf57Ln5F2WwAc",
+      "descricao": "Tarifa pix",
+      "valor": 9.9,
+      "contaId": "c4",
+      "data": "2026-09-22",
+      "criadoEm": 1790605257903,
+      "tipo": "debito",
+      "forma": "PIX"
+    },
+    {
+      "id": "2a8Tn88BOmjjxDJAGidb",
+      "valor": 100,
+      "tipo": "credito",
+      "contaId": "c2",
+      "data": "2026-11-27",
+      "descricao": "Recebimento Herbert Ribeiro",
+      "forma": "PIX",
+      "criadoEm": 1796651867640
+    },
+    {
+      "id": "2fOtxMqOkJjoekHhsJZG",
+      "contaId": "c3",
+      "forma": "Boleto",
+      "descricao": "Pagamento boleto Sistel",
+      "data": "2026-11-19",
+      "tipo": "debito",
+      "valor": 159.9,
+      "criadoEm": 1796646202163
+    },
+    {
+      "id": "2tRPUptBlWJKzwD7cLei",
+      "forma": "PIX",
+      "data": "2026-09-04",
+      "tipo": "credito",
+      "descricao": "Pix entre contas Lions",
+      "valor": 500,
+      "criadoEm": 1790278729235,
+      "contaId": "c2"
+    },
+    {
+      "id": "2vtdqgTYv4dRrN3CgHGC",
+      "contaId": "c2",
+      "valor": 598,
+      "criadoEm": 1790279085130,
+      "data": "2026-09-10",
+      "forma": "PIX",
+      "descricao": "Recebimento Alexandre Sallum",
+      "tipo": "credito"
+    },
+    {
+      "id": "2yi5ddLpKN713vUPHp3t",
+      "contaId": "c3",
+      "descricao": "Pagamento decoração visita governador",
+      "valor": 290,
+      "tipo": "debito",
+      "data": "2026-09-25",
+      "forma": "PIX",
+      "criadoEm": 1790626062295
+    },
+    {
+      "id": "34KyS1edSvcNju1HRUHr",
+      "descricao": "Pix entre contas Lions",
+      "valor": 500,
+      "contaId": "c4",
+      "tipo": "debito",
+      "data": "2026-09-04",
+      "forma": "PIX",
+      "criadoEm": 1790605088924
+    },
+    {
+      "id": "379v3tpBI66wFZdhON9C",
+      "descricao": "Débito SAAEJ",
+      "contaId": "c4",
+      "valor": 68.22,
+      "tipo": "debito",
+      "forma": "Débito automático",
+      "criadoEm": 1793992624620,
+      "data": "2026-10-20"
+    },
+    {
+      "id": "3IwSMjZ9LfzYiS66IHXN",
+      "descricao": "Recebimento Marcos Antonio Label",
+      "contaId": "c2",
+      "valor": 100,
+      "tipo": "credito",
+      "data": "2026-07-03",
+      "forma": "PIX",
+      "criadoEm": 1784148623379
+    },
+    {
+      "id": "3Jz6QSBD7gZBDjxfaVd3",
+      "criadoEm": 1784659849093,
+      "valor": 3000,
+      "contaId": "c2",
+      "descricao": "Pagamento Limpeza Barraca Quitute",
+      "tipo": "debito",
+      "data": "2026-07-21",
+      "forma": "PIX"
+    },
+    {
+      "id": "3WBVpsSJCOBr9ncGKHou",
+      "descricao": "Recebimento Paulo Cesar Polachin",
+      "forma": "PIX",
+      "tipo": "credito",
+      "data": "2026-09-09",
+      "contaId": "c3",
+      "valor": 1794,
+      "criadoEm": 1790189239502
+    },
+    {
+      "id": "3YkdbyV46MdWwAXFbEMm",
+      "tipo": "debito",
+      "criadoEm": 1796825290783,
+      "forma": "PIX",
+      "contaId": "cmxg74yrs",
+      "data": "2026-11-10",
+      "descricao": "Pagamento sacolas plásticas para esfirras",
+      "valor": 83.1
+    },
+    {
+      "id": "3Z2l3dH3h99Db1wGDNFS",
+      "tipo": "debito",
+      "forma": "PIX",
+      "descricao": "Pagamento chopp festiva Natal",
+      "data": "2026-11-30",
+      "valor": 900,
+      "contaId": "c3",
+      "criadoEm": 1796647054412
+    },
+    {
+      "id": "3eCW3tC0pSzlGzw4ruts",
+      "data": "2026-09-04",
+      "descricao": "Recebimento de boleto",
+      "valor": 930,
+      "criadoEm": 1790189015244,
+      "tipo": "credito",
+      "forma": "Boleto",
+      "contaId": "c3"
+    },
+    {
+      "id": "3i2rbtUyueGKQLOtlp8t",
+      "descricao": "Recebimento Clara Bolsonaro",
+      "data": "2026-11-30",
+      "valor": 105,
+      "criadoEm": 1796826779570,
+      "tipo": "credito",
+      "forma": "PIX",
+      "contaId": "cmxg756k1"
+    },
+    {
+      "id": "3mKziS8MlKITIE7J0HDX",
+      "tipo": "credito",
+      "valor": 120,
+      "contaId": "c5",
+      "data": "2026-09-14",
+      "forma": "PIX",
+      "descricao": "Recebimento de pix diversos",
+      "criadoEm": 1790605769315
+    },
+    {
+      "id": "3pB8wSWJmeXvTnzEMFsR",
+      "contaId": "c2",
+      "data": "2026-09-10",
+      "valor": 29,
+      "tipo": "debito",
+      "forma": "Outro",
+      "descricao": "Tarifa cesta",
+      "criadoEm": 1790279069080
+    },
+    {
+      "id": "3wYmC9QbhxlG2cvdp432",
+      "valor": 1621,
+      "tipo": "debito",
+      "data": "2026-08-11",
+      "descricao": "Saque dinheiro",
+      "forma": "Dinheiro",
+      "contaId": "c3",
+      "criadoEm": 1788275209000
+    },
+    {
+      "id": "3zahx956WwmeL4KOMFjA",
+      "forma": "PIX",
+      "data": "2026-08-28",
+      "descricao": "Pagamento bebidas destiladas festival 21/08",
+      "criadoEm": 1788281575563,
+      "tipo": "debito",
+      "contaId": "c3",
+      "valor": 509.75
+    },
+    {
+      "id": "49oos67akCF1A8eNbPEH",
+      "tipo": "debito",
+      "forma": "Débito automático",
+      "data": "2026-10-13",
+      "contaId": "c3",
+      "valor": 236.97,
+      "descricao": "Débito CPFL",
+      "criadoEm": 1793990272739
+    },
+    {
+      "id": "4BFkc0YLgcbwpI1WWwoj",
+      "data": "2026-10-19",
+      "forma": "PIX",
+      "contaId": "c5",
+      "descricao": "Recebimento pix",
+      "criadoEm": 1793992023421,
+      "tipo": "credito",
+      "valor": 370
+    },
+    {
+      "id": "4L9YQwKpu2eu3mpXuvRr",
+      "valor": 30,
+      "criadoEm": 1788285796866,
+      "contaId": "c5",
+      "tipo": "credito",
+      "descricao": "Recebimento pix",
+      "data": "2026-08-11",
+      "forma": "PIX"
+    },
+    {
+      "id": "4Nd912umu1ATwgzXOAQY",
+      "criadoEm": 1784148182325,
+      "forma": "PIX",
+      "contaId": "c2",
+      "tipo": "credito",
+      "valor": 100,
+      "descricao": "Recebimento Tecilio Gabriel",
+      "data": "2026-07-02"
+    },
+    {
+      "id": "4RA6tagBqZFDpguPXM9T",
+      "tipo": "credito",
+      "criadoEm": 1790279262854,
+      "forma": "PIX",
+      "data": "2026-09-11",
+      "valor": 598,
+      "contaId": "c2",
+      "descricao": "Recebimento Marcelo Ottoni"
+    },
+    {
+      "id": "4dnRvoxg3MYK104SNfLv",
+      "descricao": "Recebimento Jose Antonio de Souza",
+      "forma": "PIX",
+      "contaId": "c2",
+      "tipo": "credito",
+      "criadoEm": 1796652608479,
+      "data": "2026-11-30",
+      "valor": 200
+    },
+    {
+      "id": "4hAk21pUFDbmwZxtzgMq",
+      "descricao": "Recebimento Viviani Varotti",
+      "valor": 210,
+      "tipo": "credito",
+      "contaId": "cmxg756k1",
+      "data": "2026-11-30",
+      "forma": "PIX",
+      "criadoEm": 1796826758586
+    },
+    {
+      "id": "4ibWlFArNZaOZJrzz8HW",
+      "tipo": "debito",
+      "forma": "Outro",
+      "data": "2026-10-13",
+      "valor": 237,
+      "criadoEm": 1793991922462,
+      "descricao": "Tarifa mensalidade",
+      "contaId": "c5"
+    },
+    {
+      "id": "4qugCtIpZ7uUKXQU9pNz",
+      "valor": 1500,
+      "tipo": "debito",
+      "descricao": "Pagamento crepe, algodão doce e pipoca festiva",
+      "data": "2026-10-23",
+      "criadoEm": 1793991028643,
+      "forma": "PIX",
+      "contaId": "c3"
+    },
+    {
+      "id": "4yRtmFaLggaSn7lMrAmD",
+      "data": "2026-07-14",
+      "valor": 8275,
+      "descricao": "Recebimento de boleto",
+      "tipo": "credito",
+      "forma": "Boleto",
+      "contaId": "c3",
+      "criadoEm": 1784303082927
+    },
+    {
+      "id": "4zuRH97Gt1CleraxdiaU",
+      "criadoEm": 1796650988146,
+      "valor": 2000,
+      "contaId": "c2",
+      "tipo": "credito",
+      "descricao": "Recebimento Antonio Carlos Ijanc",
+      "data": "2026-11-19",
+      "forma": "PIX"
+    },
+    {
+      "id": "5ARyTLxNEz201VcXvfvR",
+      "criadoEm": 1793910541588,
+      "contaId": "c2",
+      "valor": 4000,
+      "data": "2026-10-27",
+      "descricao": "Recebimento Daniel Marques",
+      "tipo": "credito",
+      "forma": "PIX"
+    },
+    {
+      "id": "5K00Zd4GxLTUDOvtpqO5",
+      "forma": "Outro",
+      "tipo": "debito",
+      "descricao": "Tarifa Cesta",
+      "criadoEm": 1784302995399,
+      "data": "2026-07-10",
+      "contaId": "c3",
+      "valor": 20
+    },
+    {
+      "id": "5Mv6qlo5OCWa3Y4zM1m4",
+      "criadoEm": 1790625858152,
+      "forma": "Boleto",
+      "data": "2026-09-24",
+      "contaId": "c3",
+      "tipo": "credito",
+      "valor": 465,
+      "descricao": "Recebimento de boleto"
+    },
+    {
+      "id": "5RGgGoxDo4lrbnE4MEbG",
+      "forma": "PIX",
+      "data": "2026-11-24",
+      "criadoEm": 1796646658927,
+      "contaId": "c3",
+      "tipo": "debito",
+      "descricao": "Pagamento honorários Outubro Helija",
+      "valor": 50
+    },
+    {
+      "id": "5YRQRmlh7QOd331pJWQm",
+      "data": "2026-07-31",
+      "valor": 10,
+      "criadoEm": 1785867859061,
+      "tipo": "credito",
+      "contaId": "c1",
+      "forma": "PIX",
+      "descricao": "Recebimento Imero Padula"
+    },
+    {
+      "id": "5eaFpuGItccxFj3QQCVh",
+      "contaId": "c3",
+      "valor": 1254.59,
+      "tipo": "debito",
+      "criadoEm": 1793990160451,
+      "data": "2026-10-07",
+      "forma": "Boleto",
+      "descricao": "Pagamento aluguel Olga"
+    },
+    {
+      "id": "5jiLYZWOXQ4e7NkG2gGr",
+      "descricao": "Pagamento doações Caridade, Recando e ABC Down",
+      "criadoEm": 1796647799594,
+      "forma": "PIX",
+      "data": "2026-11-03",
+      "contaId": "c1",
+      "tipo": "debito",
+      "valor": 915.2
+    },
+    {
+      "id": "5rCnFBqCkLNzQs1Xlw2S",
+      "contaId": "c3",
+      "valor": 196,
+      "data": "2026-07-23",
+      "criadoEm": 1784834548066,
+      "tipo": "debito",
+      "descricao": "Pagamento de boleto internet",
+      "forma": "Boleto"
+    },
+    {
+      "id": "5rsYVmEeXvoDeRiChiTb",
+      "descricao": "Recebimento Inter",
+      "forma": "PIX",
+      "contaId": "c2",
+      "data": "2026-11-30",
+      "criadoEm": 1796652438453,
+      "valor": 100,
+      "tipo": "credito"
+    },
+    {
+      "id": "5zFykicVwRWYUongnuju",
+      "descricao": "Pagamento doação pão Vila Vicentina Agosto",
+      "forma": "PIX",
+      "contaId": "c1",
+      "data": "2026-09-01",
+      "criadoEm": 1790277961572,
+      "valor": 930,
+      "tipo": "debito"
+    },
+    {
+      "id": "65CwumhniVAVxeTUWSJR",
+      "valor": 395,
+      "data": "2026-10-21",
+      "criadoEm": 1793990866091,
+      "contaId": "c3",
+      "tipo": "credito",
+      "forma": "Boleto",
+      "descricao": "Recebimento de boleto"
+    },
+    {
+      "id": "6AgU73BaxmtVBOKwGRrF",
+      "contaId": "c4",
+      "tipo": "credito",
+      "forma": "PIX",
+      "data": "2026-08-03",
+      "descricao": "Recebimento pix",
+      "valor": 100,
+      "criadoEm": 1785875097176
+    },
+    {
+      "id": "6G521ULhUQni8FXkiRdZ",
+      "criadoEm": 1796650931617,
+      "data": "2026-11-19",
+      "valor": 500,
+      "tipo": "credito",
+      "descricao": "Recebimento Yamamoto",
+      "forma": "PIX",
+      "contaId": "c2"
+    },
+    {
+      "id": "6GFqcILXGpjuF0GZFokr",
+      "forma": "Boleto",
+      "contaId": "c3",
+      "data": "2026-07-27",
+      "tipo": "credito",
+      "criadoEm": 1785866441921,
+      "valor": 515,
+      "descricao": "Recebimento de boleto"
+    },
+    {
+      "id": "6NHRLjiiIyUSB8FqVFEt",
+      "contaId": "c4",
+      "valor": 2500,
+      "descricao": "Cheque pagamento energia",
+      "criadoEm": 1785874377649,
+      "tipo": "debito",
+      "data": "2026-07-03",
+      "forma": "Cheque"
+    },
+    {
+      "id": "6OCsSaMNkjKy8jGjJZJw",
+      "descricao": "Tarifa baixa títulos",
+      "contaId": "c3",
+      "forma": "Outro",
+      "criadoEm": 1788275051917,
+      "tipo": "debito",
+      "valor": 14.55,
+      "data": "2026-08-10"
+    },
+    {
+      "id": "6qk3oxu7dqAlN3RQbfAQ",
+      "descricao": "Pagamento Flores jantar",
+      "criadoEm": 1784302732154,
+      "forma": "PIX",
+      "contaId": "c3",
+      "tipo": "debito",
+      "data": "2026-07-03",
+      "valor": 195
+    },
+    {
+      "id": "6sdTBS17Tp2YmI1NCYBZ",
+      "forma": "PIX",
+      "contaId": "c3",
+      "descricao": "Recebimento Antonio Carlos Ijanc",
+      "data": "2026-07-27",
+      "criadoEm": 1785866780400,
+      "tipo": "credito",
+      "valor": 100
+    },
+    {
+      "id": "6vafLwMGCHxRuaJ8V8BX",
+      "tipo": "debito",
+      "forma": "PIX",
+      "descricao": "Pagamento doação ABC, Recanto e Caridade fé",
+      "data": "2026-08-04",
+      "contaId": "c1",
+      "valor": 1404.75,
+      "criadoEm": 1788282160022
+    },
+    {
+      "id": "75bmfVeC2fflt7jEgSc1",
+      "tipo": "credito",
+      "forma": "Outro",
+      "contaId": "c5",
+      "data": "2026-07-24",
+      "valor": 482.3,
+      "descricao": "Resgate CDB",
+      "criadoEm": 1785876043610
+    },
+    {
+      "id": "77uzULfV21wQMrxcEhMY",
+      "descricao": "Recebimento Ciniro Aparecido",
+      "criadoEm": 1790188707931,
+      "forma": "PIX",
+      "tipo": "credito",
+      "contaId": "c3",
+      "valor": 140,
+      "data": "2026-09-02"
+    },
+    {
+      "id": "7IgSS6zYbNZBO8lVWCrJ",
+      "contaId": "c2",
+      "criadoEm": 1796650312134,
+      "valor": 1000,
+      "data": "2026-11-03",
+      "descricao": "Recebimento João Filardi",
+      "forma": "PIX",
+      "tipo": "credito"
+    },
+    {
+      "id": "7Nyik9uYsMoWRWlhivWR",
+      "tipo": "debito",
+      "descricao": "Pagamento Helena Ijanc",
+      "forma": "PIX",
+      "data": "2026-07-01",
+      "contaId": "c5",
+      "valor": 1644,
+      "criadoEm": 1785875812311
+    },
+    {
+      "id": "7VaRqFoEmJn5hSrJpFXp",
+      "contaId": "c3",
+      "valor": 75.62,
+      "tipo": "debito",
+      "criadoEm": 1790189493844,
+      "data": "2026-09-15",
+      "forma": "Boleto",
+      "descricao": "Pagamento ISS"
+    },
+    {
+      "id": "7cWz7IIY6UaEsfKBd51w",
+      "contaId": "c3",
+      "forma": "Boleto",
+      "criadoEm": 1784302968458,
+      "tipo": "credito",
+      "valor": 910,
+      "descricao": "Recebimento de boleto",
+      "data": "2026-07-10"
+    },
+    {
+      "id": "7edOVO9APuakfYajlkhM",
+      "descricao": "Pagamento viagem convenção em Franca",
+      "valor": 1500,
+      "data": "2026-11-09",
+      "contaId": "c3",
+      "criadoEm": 1796645666287,
+      "forma": "PIX",
+      "tipo": "debito"
+    },
+    {
+      "id": "7pHKlBXIwEaWMLWS6TDY",
+      "contaId": "c4",
+      "valor": 13313.67,
+      "descricao": "Transferência entre contas Lions",
+      "data": "2026-08-31",
+      "forma": "Transferência",
+      "criadoEm": 1788285203908,
+      "tipo": "credito"
+    },
+    {
+      "id": "7zS5Hw5TijOOe1BlM2Sx",
+      "tipo": "debito",
+      "forma": "PIX",
+      "contaId": "c1",
+      "descricao": "Pagamento doações Guariba",
+      "data": "2026-07-31",
+      "valor": 75,
+      "criadoEm": 1785868094690
+    },
+    {
+      "id": "80Tgm2Pt1KH58CCv0e3l",
+      "valor": 19723.5,
+      "criadoEm": 1790278900503,
+      "data": "2026-09-09",
+      "tipo": "debito",
+      "contaId": "c2",
+      "forma": "PIX",
+      "descricao": "Pagamento evento noite Italiana saldo final"
+    },
+    {
+      "id": "84VqIrTGlCQX9o25Qb3a",
+      "forma": "PIX",
+      "data": "2026-09-08",
+      "tipo": "credito",
+      "contaId": "c2",
+      "criadoEm": 1790278773892,
+      "valor": 1794,
+      "descricao": "Recebimento Eldino Zeli"
+    },
+    {
+      "id": "84flaaDBDrRLUgiJk8eh",
+      "criadoEm": 1796652632652,
+      "contaId": "c2",
+      "forma": "PIX",
+      "tipo": "credito",
+      "data": "2026-11-30",
+      "valor": 600,
+      "descricao": "Recebimento Alfredo Jachetto"
+    },
+    {
+      "id": "85qIdteQFFXTWdijABdV",
+      "valor": 121.77,
+      "contaId": "c4",
+      "descricao": "Débito SAAEJ",
+      "data": "2026-08-20",
+      "criadoEm": 1788284645501,
+      "forma": "Débito automático",
+      "tipo": "debito"
+    },
+    {
+      "id": "89nGWNPqEZXHRjN6yXdh",
+      "forma": "PIX",
+      "criadoEm": 1796651535358,
+      "tipo": "credito",
+      "valor": 1900,
+      "descricao": "Recebimento Carlos Leonardo",
+      "data": "2026-11-25",
+      "contaId": "c2"
+    },
+    {
+      "id": "8OkVC66g6tQQEu7r2Zy3",
+      "data": "2026-07-23",
+      "forma": "Transferência",
+      "criadoEm": 1784834370316,
+      "tipo": "debito",
+      "descricao": "Doação batata Florianopolis",
+      "valor": 400,
+      "contaId": "c3"
+    },
+    {
+      "id": "8Pvvk6x7YIf7mAGB4aip",
+      "descricao": "Pagamento Valeria Cristina Xavier",
+      "valor": 1000,
+      "tipo": "debito",
+      "data": "2026-09-18",
+      "criadoEm": 1790605791422,
+      "forma": "PIX",
+      "contaId": "c5"
+    },
+    {
+      "id": "8TcSa9kwyveAf5D8zEdo",
+      "tipo": "credito",
+      "forma": "PIX",
+      "data": "2026-07-01",
+      "valor": 100,
+      "contaId": "c2",
+      "descricao": "Recebimento Gustavo Luis dos Santos",
+      "criadoEm": 1784147603709
+    },
+    {
+      "id": "8cEDL6rGwp38UsfyfzNT",
+      "forma": "PIX",
+      "data": "2026-09-03",
+      "criadoEm": 1790605034544,
+      "tipo": "credito",
+      "contaId": "c4",
+      "descricao": "Recebimento pix",
+      "valor": 500
+    },
+    {
+      "id": "8fYeTFDKhL51LDiFM4jK",
+      "forma": "PIX",
+      "tipo": "credito",
+      "criadoEm": 1790279283405,
+      "data": "2026-09-11",
+      "contaId": "c2",
+      "valor": 1794,
+      "descricao": "Recebimento Roberto Antonio"
+    },
+    {
+      "id": "8hy8RUFOu6CDmcgebi3Z",
+      "data": "2026-11-10",
+      "valor": 159.9,
+      "criadoEm": 1796825402112,
+      "contaId": "cmxg74yrs",
+      "tipo": "debito",
+      "forma": "Boleto",
+      "descricao": "Pagamento de boleto"
+    },
+    {
+      "id": "8mMJBmF8xKH1Ah6JBc4S",
+      "criadoEm": 1793990848357,
+      "valor": 790,
+      "descricao": "Recebimento de boleto",
+      "data": "2026-10-20",
+      "contaId": "c3",
+      "forma": "Boleto",
+      "tipo": "credito"
+    },
+    {
+      "id": "8qBiQjggHZhrNGz3xhGq",
+      "descricao": "Pagamento Pix Elaine Cristina Felipe",
+      "forma": "PIX",
+      "contaId": "c3",
+      "tipo": "debito",
+      "valor": 980,
+      "criadoEm": 1784307660854,
+      "data": "2026-07-15"
+    },
+    {
+      "id": "8wWMZPedszd1aSOZ1AsT",
+      "forma": "Outro",
+      "data": "2026-07-07",
+      "tipo": "debito",
+      "criadoEm": 1784302898854,
+      "valor": 157.14,
+      "contaId": "c3",
+      "descricao": "Tarifa de cobrança de títulos"
+    },
+    {
+      "id": "95dKR9RoaoAteIor95gb",
+      "forma": "PIX",
+      "data": "2026-11-27",
+      "contaId": "cmxg756k1",
+      "descricao": "Recebimento World Eventos",
+      "criadoEm": 1796826623653,
+      "tipo": "credito",
+      "valor": 350
+    },
+    {
+      "id": "9AyO8wkfkKAylgqpm6S5",
+      "criadoEm": 1790626153075,
+      "forma": "PIX",
+      "contaId": "c3",
+      "tipo": "credito",
+      "data": "2026-09-25",
+      "valor": 540,
+      "descricao": "Recebimento Simone dos Santos"
+    },
+    {
+      "id": "9FCDRCFVa363mbZSDRny",
+      "forma": "Transferência",
+      "data": "2026-09-22",
+      "contaId": "c2",
+      "descricao": "Tranferência entre contas Lions",
+      "criadoEm": 1790280181528,
+      "tipo": "credito",
+      "valor": 1495
+    },
+    {
+      "id": "9FnuoBlOGFuOQFj6gFnZ",
+      "forma": "PIX",
+      "criadoEm": 1788282325361,
+      "descricao": "Pagamento compra de 2 Melvin Jones",
+      "data": "2026-08-05",
+      "tipo": "debito",
+      "valor": 10234,
+      "contaId": "c1"
+    },
+    {
+      "id": "9I6LDW2yktq74O8y8xtk",
+      "contaId": "c3",
+      "forma": "PIX",
+      "tipo": "debito",
+      "data": "2026-10-26",
+      "criadoEm": 1793991135349,
+      "valor": 1479.12,
+      "descricao": "Pagamento bebidas festiva crianças"
+    },
+    {
+      "id": "9JACYU71R0JrKbLvrrim",
+      "tipo": "debito",
+      "forma": "PIX",
+      "data": "2026-09-08",
+      "valor": 159.99,
+      "criadoEm": 1790604605647,
+      "descricao": "Pagamento Daniele Marques Lopes",
+      "contaId": "c6"
+    },
+    {
+      "id": "9KiQgoghoWiOfqBDAhtc",
+      "contaId": "c2",
+      "forma": "Outro",
+      "descricao": "Estorno TED",
+      "criadoEm": 1785868317695,
+      "data": "2026-07-24",
+      "tipo": "credito",
+      "valor": 3410.57
+    },
+    {
+      "id": "9OMSlvnHGAvpXOyZEk1Q",
+      "tipo": "debito",
+      "forma": "PIX",
+      "criadoEm": 1788284001812,
+      "data": "2026-08-06",
+      "contaId": "c4",
+      "valor": 520,
+      "descricao": "Pix Wellington Luiz dos Santos"
+    },
+    {
+      "id": "9SRBBpYUXWccKaPXg33c",
+      "valor": 455,
+      "tipo": "credito",
+      "criadoEm": 1784302923560,
+      "contaId": "c3",
+      "data": "2026-07-08",
+      "descricao": "Recebimento de boleto",
+      "forma": "Boleto"
+    },
+    {
+      "id": "9UP3yI3uuTJeSD2wzd9A",
+      "valor": 350,
+      "tipo": "credito",
+      "criadoEm": 1796826740683,
+      "data": "2026-11-30",
+      "contaId": "cmxg756k1",
+      "descricao": "Recebimento Carlos Villela",
+      "forma": "PIX"
+    },
+    {
+      "id": "9hjsxOBOzkoJ93bB1P3e",
+      "criadoEm": 1796651177907,
+      "contaId": "c2",
+      "descricao": "Recebimento Imero Padula",
+      "forma": "PIX",
+      "tipo": "credito",
+      "valor": 600,
+      "data": "2026-11-23"
+    },
+    {
+      "id": "9khxohuJWHpXBMNYRfxC",
+      "contaId": "c4",
+      "forma": "Outro",
+      "criadoEm": 1790627005884,
+      "tipo": "credito",
+      "valor": 6782.6,
+      "descricao": "Resgate CDB",
+      "data": "2026-09-24"
+    },
+    {
+      "id": "9vWGOfyOdRBEd0RQC4V3",
+      "descricao": "Recebimento boleto",
+      "valor": 385,
+      "data": "2026-08-20",
+      "contaId": "c3",
+      "tipo": "credito",
+      "forma": "Boleto",
+      "criadoEm": 1788275560414
+    },
+    {
+      "id": "A2ZUaHB2UcBM5jCy7TSi",
+      "data": "2026-11-18",
+      "descricao": "Pagamento segurança Bazar Sobecan",
+      "contaId": "cmxg74yrs",
+      "valor": 300,
+      "tipo": "debito",
+      "forma": "PIX",
+      "criadoEm": 1796825597268
+    },
+    {
+      "id": "A9Ew6iBxkywubiclHv5u",
+      "data": "2026-07-28",
+      "valor": 695,
+      "tipo": "credito",
+      "forma": "Boleto",
+      "criadoEm": 1785867008479,
+      "contaId": "c3",
+      "descricao": "Recebimento de boleto"
+    },
+    {
+      "id": "AKM1srjMv3tpUHte5lBA",
+      "descricao": "Depósito dinheiro caixa",
+      "contaId": "c2",
+      "forma": "Dinheiro",
+      "tipo": "credito",
+      "valor": 1000,
+      "criadoEm": 1796651644936,
+      "data": "2026-11-26"
+    },
+    {
+      "id": "ANrz1OJuk8ekC8ZtNv3K",
+      "forma": "PIX",
+      "descricao": "Pagamento embalagem porco a paraguaia",
+      "data": "2026-11-30",
+      "tipo": "debito",
+      "valor": 282.02,
+      "criadoEm": 1796652961834,
+      "contaId": "c2"
+    },
+    {
+      "id": "AafJ2Ra9ZBbbVOJ6j5et",
+      "forma": "Cheque",
+      "data": "2026-07-03",
+      "tipo": "credito",
+      "criadoEm": 1785874397860,
+      "descricao": "Cheque devolvido",
+      "valor": 2500,
+      "contaId": "c4"
+    },
+    {
+      "id": "AmMlUIfc1REw9qfdKQvH",
+      "tipo": "credito",
+      "forma": "PIX",
+      "descricao": "Pix entre contas Lions",
+      "data": "2026-09-25",
+      "valor": 270,
+      "contaId": "c3",
+      "criadoEm": 1790626133196
+    },
+    {
+      "id": "Aq0ikNFARDnEsRlIaDu5",
+      "descricao": "Recebimento boleto",
+      "forma": "Boleto",
+      "contaId": "c3",
+      "data": "2026-07-03",
+      "criadoEm": 1784302693498,
+      "valor": 455,
+      "tipo": "credito"
+    },
+    {
+      "id": "AvomCT7PNz8bwEZLDSKh",
+      "forma": "PIX",
+      "data": "2026-11-30",
+      "tipo": "debito",
+      "descricao": "Pagamento chopp domingo porco",
+      "criadoEm": 1796652886582,
+      "contaId": "c2",
+      "valor": 500
+    },
+    {
+      "id": "B9DId2lyaBjkNaHHeJWE",
+      "valor": 1000,
+      "contaId": "c2",
+      "criadoEm": 1796651353106,
+      "tipo": "credito",
+      "data": "2026-11-24",
+      "forma": "PIX",
+      "descricao": "Recebimento Everlon Rigobelo"
+    },
+    {
+      "id": "BA1oCEDymdZBKdZIsugQ",
+      "data": "2026-07-03",
+      "descricao": "Recebimento Alcides da Rocha",
+      "valor": 100,
+      "tipo": "credito",
+      "contaId": "c2",
+      "forma": "PIX",
+      "criadoEm": 1784148524911
+    },
+    {
+      "id": "BBnL1h3ynIH1K1hdWUwx",
+      "contaId": "c3",
+      "data": "2026-08-21",
+      "valor": 300,
+      "tipo": "credito",
+      "descricao": "Recebimento pix Lions",
+      "forma": "PIX",
+      "criadoEm": 1788275711798
+    },
+    {
+      "id": "BCFi85741rPCN8agFUW5",
+      "forma": "PIX",
+      "data": "2026-07-21",
+      "tipo": "debito",
+      "contaId": "c2",
+      "descricao": "Pagamento conexões gás quitute",
+      "valor": 708.24,
+      "criadoEm": 1784659877240
+    },
+    {
+      "id": "BFAjAVragmuiAYNiW4Nu",
+      "forma": "Outro",
+      "data": "2026-08-10",
+      "descricao": "Tarifa Cesta",
+      "tipo": "debito",
+      "contaId": "c1",
+      "valor": 20,
+      "criadoEm": 1788282373484
+    },
+    {
+      "id": "BNV6bMWK29BzdK2dzAkj",
+      "contaId": "cmxg74yrs",
+      "valor": 1440,
+      "descricao": "Pix entre contas Lions (caixinha novembro)",
+      "data": "2026-11-30",
+      "forma": "PIX",
+      "criadoEm": 1796825629455,
+      "tipo": "credito"
+    },
+    {
+      "id": "BULrg4tBuyc9vC2aLOoh",
+      "forma": "PIX",
+      "data": "2026-07-13",
+      "contaId": "c2",
+      "descricao": "Pagamento assadeiras quitute",
+      "tipo": "debito",
+      "criadoEm": 1784149185134,
+      "valor": 640
+    },
+    {
+      "id": "BVcuNwxu56XCJUNeHqLC",
+      "contaId": "c4",
+      "valor": 531.25,
+      "descricao": "Pagamento LimpeBem",
+      "tipo": "debito",
+      "data": "2026-07-03",
+      "forma": "PIX",
+      "criadoEm": 1785874294694
+    },
+    {
+      "id": "BVixSwgBI9rREolaNDKB",
+      "contaId": "c5",
+      "forma": "PIX",
+      "descricao": "Pagamento Joaquim Batista",
+      "tipo": "debito",
+      "data": "2026-09-22",
+      "valor": 1400,
+      "criadoEm": 1790605891213
+    },
+    {
+      "id": "BdugVlW38vu5OBwUb12X",
+      "criadoEm": 1784660860692,
+      "forma": "Outro",
+      "contaId": "c3",
+      "descricao": "Tarifa de baixa de títulos",
+      "tipo": "debito",
+      "data": "2026-07-17",
+      "valor": 14.55
+    },
+    {
+      "id": "BmHAOKFEDamNG2FQ4gmx",
+      "criadoEm": 1790188529363,
+      "valor": 70,
+      "tipo": "credito",
+      "descricao": "Recebimento Sandra Mara Maia",
+      "contaId": "c3",
+      "data": "2026-09-01",
+      "forma": "PIX"
+    },
+    {
+      "id": "BpOvyZFFzuuVFWaHJyGP",
+      "contaId": "cmxg756k1",
+      "forma": "PIX",
+      "descricao": "Recebimento Marita Lukaisus",
+      "criadoEm": 1796826651689,
+      "data": "2026-11-27",
+      "tipo": "credito",
+      "valor": 350
+    },
+    {
+      "id": "BtRGO21e1uWoL1DxQezz",
+      "forma": "Débito automático",
+      "data": "2026-08-05",
+      "criadoEm": 1788274714923,
+      "tipo": "debito",
+      "descricao": "Débito CPFL",
+      "valor": 293.57,
+      "contaId": "c3"
+    },
+    {
+      "id": "BzUz61j4gOIeDIz21Zpb",
+      "criadoEm": 1784660895970,
+      "forma": "Boleto",
+      "contaId": "c3",
+      "tipo": "credito",
+      "valor": 455,
+      "descricao": "Recebimento de boleto",
+      "data": "2026-07-21"
+    },
+    {
+      "id": "CLXtpyKX676ZSTNLLwu2",
+      "valor": 3576.63,
+      "data": "2026-08-18",
+      "criadoEm": 1788284579339,
+      "contaId": "c4",
+      "descricao": "Pagamento manutenção em ar condicionados",
+      "tipo": "debito",
+      "forma": "PIX"
+    },
+    {
+      "id": "COTgDc6w2adr5ffZ8Jir",
+      "descricao": "Pagamento Cojiba",
+      "forma": "PIX",
+      "criadoEm": 1793989967739,
+      "data": "2026-09-29",
+      "contaId": "c3",
+      "tipo": "debito",
+      "valor": 1100
+    },
+    {
+      "id": "CSz9xNWDisqOa801nXfb",
+      "valor": 1776,
+      "criadoEm": 1793992137855,
+      "descricao": "Recebimento pix variados",
+      "tipo": "credito",
+      "contaId": "c5",
+      "data": "2026-10-27",
+      "forma": "PIX"
+    },
+    {
+      "id": "CY0YTqT13KWxVx9GYIbp",
+      "criadoEm": 1793990969992,
+      "forma": "PIX",
+      "descricao": "Pagamento SM Doces - Festiva crianças",
+      "contaId": "c3",
+      "data": "2026-10-23",
+      "valor": 1088.78,
+      "tipo": "debito"
+    },
+    {
+      "id": "CgnaATGobI9za7fArxzE",
+      "descricao": "Tarifa",
+      "contaId": "c5",
+      "valor": 9.9,
+      "data": "2026-09-23",
+      "forma": "Outro",
+      "criadoEm": 1790605978891,
+      "tipo": "debito"
+    },
+    {
+      "id": "CsLBOwTd7drUSena5Wnb",
+      "descricao": "Tarifa",
+      "criadoEm": 1790188998457,
+      "forma": "Outro",
+      "tipo": "debito",
+      "contaId": "c3",
+      "data": "2026-09-03",
+      "valor": 157.14
+    },
+    {
+      "id": "CzThQa5D85CXe12SWYtF",
+      "valor": 1000,
+      "descricao": "Pagamento show de prêmio março",
+      "contaId": "c2",
+      "tipo": "debito",
+      "data": "2026-07-31",
+      "forma": "PIX",
+      "criadoEm": 1785868602273
+    },
+    {
+      "id": "D2yb8B0yslu1ffLLnhdl",
+      "criadoEm": 1784307631423,
+      "forma": "PIX",
+      "contaId": "c3",
+      "tipo": "debito",
+      "valor": 105,
+      "descricao": "Pagamento Vapt Vupt saldo NF 0385",
+      "data": "2026-07-15"
+    },
+    {
+      "id": "DCaR6cDKm9r9B6ozpHcx",
+      "forma": "Boleto",
+      "descricao": "Recebimento de boleto",
+      "contaId": "c3",
+      "data": "2026-11-10",
+      "tipo": "credito",
+      "valor": 1788,
+      "criadoEm": 1796645721026
+    },
+    {
+      "id": "DJ483xltJMBaFKhpM0Pb",
+      "contaId": "c1",
+      "valor": 2980,
+      "descricao": "Pagamento doação prótese perna (saldo final)",
+      "data": "2026-08-24",
+      "tipo": "debito",
+      "forma": "PIX",
+      "criadoEm": 1788282799834
+    },
+    {
+      "id": "DJ5pAOdqye6rmoRXEukV",
+      "criadoEm": 1796652786680,
+      "valor": 1000,
+      "descricao": "Depósito dinheiro caixa",
+      "contaId": "c2",
+      "tipo": "credito",
+      "forma": "Outro",
+      "data": "2026-11-30"
+    },
+    {
+      "id": "DRfWXDlIPtvFexxM4jqz",
+      "forma": "PIX",
+      "contaId": "c6",
+      "descricao": "Pagamento Miguel Francisco Oliveira",
+      "tipo": "debito",
+      "data": "2026-09-15",
+      "criadoEm": 1790604677012,
+      "valor": 576
+    },
+    {
+      "id": "DZ0CwP9oiVO4qdFVImna",
+      "descricao": "Recebimento Jose Francisco",
+      "valor": 2300,
+      "criadoEm": 1790279198590,
+      "tipo": "credito",
+      "data": "2026-09-11",
+      "contaId": "c2",
+      "forma": "PIX"
+    },
+    {
+      "id": "DeEDukHa6OuNjz7KB4Nk",
+      "criadoEm": 1790280103038,
+      "descricao": "Recebimento Gustavo Luis dos Santos",
+      "forma": "PIX",
+      "contaId": "c2",
+      "tipo": "credito",
+      "valor": 600,
+      "data": "2026-09-17"
+    },
+    {
+      "id": "DjvwtfWjCR9Mveisp0LI",
+      "criadoEm": 1790189217139,
+      "forma": "Boleto",
+      "data": "2026-09-09",
+      "valor": 930,
+      "contaId": "c3",
+      "tipo": "credito",
+      "descricao": "Recebimento de boleto"
+    },
+    {
+      "id": "DnUx006z7Akxz5yoVxr7",
+      "forma": "PIX",
+      "data": "2026-08-24",
+      "tipo": "debito",
+      "descricao": "Pagamento papelaria Mariana e Mauro",
+      "criadoEm": 1788275954878,
+      "contaId": "c3",
+      "valor": 86
+    },
+    {
+      "id": "DsrJaOfKt79vLNhOBrV3",
+      "tipo": "credito",
+      "forma": "PIX",
+      "data": "2026-07-07",
+      "criadoEm": 1785874614757,
+      "contaId": "c4",
+      "valor": 100,
+      "descricao": "Recebimento pix"
+    },
+    {
+      "id": "E7lPy3ZOs5wCF4ealRcz",
+      "descricao": "Pix Jacqueline Louise Rabello",
+      "forma": "PIX",
+      "contaId": "c5",
+      "data": "2026-08-07",
+      "criadoEm": 1788285639465,
+      "valor": 299,
+      "tipo": "debito"
+    },
+    {
+      "id": "EC7oca4hxf3o5QjMSpQX",
+      "contaId": "c3",
+      "descricao": "Recebimento de boleto",
+      "valor": 316,
+      "criadoEm": 1796646182445,
+      "tipo": "credito",
+      "data": "2026-11-19",
+      "forma": "Boleto"
+    },
+    {
+      "id": "EGctCFsixTEBvylvQPa7",
+      "tipo": "debito",
+      "forma": "Outro",
+      "data": "2026-11-10",
+      "valor": 29,
+      "criadoEm": 1796647876073,
+      "descricao": "Tarifa Cesta",
+      "contaId": "c1"
+    },
+    {
+      "id": "EGtTzl0S0Im9zgHF2IYE",
+      "forma": "PIX",
+      "data": "2026-07-15",
+      "tipo": "debito",
+      "criadoEm": 1784660776192,
+      "descricao": "Mutua Roberto Martucci",
+      "valor": 5000,
+      "contaId": "c3"
+    },
+    {
+      "id": "EKyXv7rUgEQdQ4JCC7jM",
+      "criadoEm": 1790189371146,
+      "forma": "Boleto",
+      "data": "2026-09-14",
+      "tipo": "credito",
+      "descricao": "Recebimento de boleto",
+      "valor": 465,
+      "contaId": "c3"
+    },
+    {
+      "id": "ELnt6N1TZyXbvwlYkHe7",
+      "contaId": "c4",
+      "descricao": "Recebimento pix",
+      "valor": 2500,
+      "data": "2026-11-09",
+      "tipo": "credito",
+      "forma": "PIX",
+      "criadoEm": 1796644381988
+    },
+    {
+      "id": "ENCCbVe2mE4vx8XnkYRw",
+      "criadoEm": 1790279821272,
+      "valor": 1200,
+      "tipo": "credito",
+      "descricao": "Recebimento Marcos Antonio",
+      "contaId": "c2",
+      "data": "2026-09-14",
+      "forma": "PIX"
+    },
+    {
+      "id": "EWCjWJrHyCiidpv30e2k",
+      "descricao": "Recebimento pix Lions",
+      "valor": 1794,
+      "tipo": "credito",
+      "contaId": "c2",
+      "criadoEm": 1788283638236,
+      "forma": "PIX",
+      "data": "2026-08-28"
+    },
+    {
+      "id": "EXoCZBEUpa1237h5s3b1",
+      "contaId": "c4",
+      "valor": 38,
+      "data": "2026-09-01",
+      "criadoEm": 1790604941561,
+      "descricao": "Pagamento Aliete Paula Rodrigues",
+      "forma": "PIX",
+      "tipo": "debito"
+    },
+    {
+      "id": "EyS4M4gmmDbqhOFDSSxV",
+      "descricao": "Débito CPFL",
+      "valor": 184.55,
+      "data": "2026-08-11",
+      "contaId": "c3",
+      "criadoEm": 1788275093863,
+      "tipo": "debito",
+      "forma": "Débito automático"
+    },
+    {
+      "id": "F7vV4GERF3dApkD28GdX",
+      "criadoEm": 1796652737484,
+      "descricao": "Recebimento Luciano Bianco",
+      "contaId": "c2",
+      "forma": "PIX",
+      "tipo": "credito",
+      "data": "2026-11-30",
+      "valor": 1000
+    },
+    {
+      "id": "FAc0uQsCb6ppww025cJ6",
+      "valor": 447,
+      "tipo": "credito",
+      "contaId": "c3",
+      "data": "2026-11-23",
+      "criadoEm": 1796646217979,
+      "forma": "Boleto",
+      "descricao": "Recebimento de boleto"
+    },
+    {
+      "id": "FJmNGJNLxFUD6QpgCjZu",
+      "descricao": "Complemento debito placa solar",
+      "forma": "Outro",
+      "tipo": "debito",
+      "contaId": "c3",
+      "data": "2026-08-24",
+      "valor": 5,
+      "criadoEm": 1788275929485
+    },
+    {
+      "id": "FNFnHcvyHTpRx9KNAUAi",
+      "forma": "PIX",
+      "criadoEm": 1785866989543,
+      "contaId": "c3",
+      "data": "2026-07-27",
+      "descricao": "Recebimento Alfredo Jachetto",
+      "tipo": "credito",
+      "valor": 50
+    },
+    {
+      "id": "Fdc1ghUSmSRsgzF6XMjH",
+      "valor": 80.15,
+      "descricao": "Pagamento Darf",
+      "tipo": "debito",
+      "criadoEm": 1796646024097,
+      "data": "2026-11-16",
+      "contaId": "c3",
+      "forma": "Boleto"
+    },
+    {
+      "id": "Fte4upazkFzle84HEnpE",
+      "contaId": "c1",
+      "valor": 1600,
+      "data": "2026-08-18",
+      "tipo": "debito",
+      "descricao": "Pagamento doação Cever (parcial)",
+      "forma": "PIX",
+      "criadoEm": 1788282691773
+    },
+    {
+      "id": "G57mvTL0ahVi5jfgw7vt",
+      "data": "2026-09-25",
+      "valor": 5600,
+      "tipo": "debito",
+      "descricao": "Pix entre contas Lions",
+      "criadoEm": 1790626592205,
+      "forma": "PIX",
+      "contaId": "c6"
+    },
+    {
+      "id": "GFwZAmxO9Q16ru3h3qI3",
+      "criadoEm": 1796651154956,
+      "valor": 1000,
+      "descricao": "Recebimento Florivaldo Benedito",
+      "contaId": "c2",
+      "tipo": "credito",
+      "forma": "PIX",
+      "data": "2026-11-23"
+    },
+    {
+      "id": "GL4Ay4DkSTkKGKiNTk2P",
+      "criadoEm": 1793991001445,
+      "forma": "PIX",
+      "descricao": "Pagamento sorvete festiva crianças",
+      "tipo": "debito",
+      "contaId": "c3",
+      "valor": 2038.51,
+      "data": "2026-10-23"
+    },
+    {
+      "id": "GP97WXNWz9Ye3Wtglmu6",
+      "valor": 5,
+      "tipo": "debito",
+      "criadoEm": 1793910518010,
+      "data": "2026-10-26",
+      "contaId": "c2",
+      "forma": "Outro",
+      "descricao": "Tarifa Ted"
+    },
+    {
+      "id": "GSkCOXpaLvZzHJaUCked",
+      "tipo": "debito",
+      "forma": "PIX",
+      "descricao": "Pagamento bolacha visita governador",
+      "data": "2026-09-24",
+      "contaId": "c3",
+      "valor": 100,
+      "criadoEm": 1790625951058
+    },
+    {
+      "id": "GXEtZpR8GMvKJfN7uwpl",
+      "descricao": "Recebimento boleto",
+      "tipo": "credito",
+      "forma": "Boleto",
+      "data": "2026-08-13",
+      "valor": 9670,
+      "contaId": "c3",
+      "criadoEm": 1788275251867
+    },
+    {
+      "id": "GZbo3C1dizZ8YDQkfpkQ",
+      "descricao": "Pagamento ISS de serviços tomados",
+      "tipo": "debito",
+      "forma": "Boleto",
+      "data": "2026-10-13",
+      "valor": 128.18,
+      "criadoEm": 1793990324178,
+      "contaId": "c3"
+    },
+    {
+      "id": "Gbpa5pQHgNWxvLYnLurc",
+      "contaId": "c2",
+      "forma": "PIX",
+      "descricao": "Recebimento pix Luciano da Silva",
+      "data": "2026-08-24",
+      "criadoEm": 1788283535887,
+      "valor": 1794,
+      "tipo": "credito"
+    },
+    {
+      "id": "Gg3uISx5LjP8szI9e8FK",
+      "criadoEm": 1788283481817,
+      "forma": "PIX",
+      "descricao": "Recebimento pix Imeve",
+      "tipo": "credito",
+      "contaId": "c2",
+      "valor": 1000,
+      "data": "2026-08-18"
+    },
+    {
+      "id": "Gk8VeOZtEQbVD1NybLHI",
+      "contaId": "c3",
+      "forma": "PIX",
+      "descricao": "Recebimento Rafael da Silva Ijanc",
+      "data": "2026-07-27",
+      "tipo": "credito",
+      "criadoEm": 1785866588301,
+      "valor": 100
+    },
+    {
+      "id": "GyOYU3RpK6tKGCQ31ryh",
+      "valor": 1395,
+      "tipo": "credito",
+      "descricao": "Recebimento boleto",
+      "data": "2026-07-01",
+      "forma": "Boleto",
+      "criadoEm": 1784302587773,
+      "contaId": "c3"
+    },
+    {
+      "id": "H0BNGp0lRpTYjok9cV9U",
+      "forma": "PIX",
+      "contaId": "cmxg74yrs",
+      "data": "2026-11-03",
+      "tipo": "debito",
+      "descricao": "Doações Vila Vicentino e Abreu Sodré",
+      "valor": 2587.31,
+      "criadoEm": 1796825116867
+    },
+    {
+      "id": "H4Ln7WaJHgnLRL5QdwvA",
+      "forma": "PIX",
+      "descricao": "Recebimento Tercilio Gabriel",
+      "contaId": "c2",
+      "criadoEm": 1796651429266,
+      "data": "2026-11-25",
+      "valor": 1000,
+      "tipo": "credito"
+    },
+    {
+      "id": "HCYsNAytXcEWlJzZubn0",
+      "criadoEm": 1784147865414,
+      "valor": 100,
+      "contaId": "c2",
+      "descricao": "Recebimento Helenita Sonia R",
+      "tipo": "credito",
+      "data": "2026-07-02",
+      "forma": "PIX"
+    },
+    {
+      "id": "HIL75d59K9aXlo9zgE1C",
+      "contaId": "c6",
+      "valor": 5000,
+      "data": "2026-08-31",
+      "criadoEm": 1788286012604,
+      "tipo": "credito",
+      "forma": "Transferência",
+      "descricao": "Transferência entre contas Lions"
+    },
+    {
+      "id": "HIZseB2lfRQYaymu3G6S",
+      "criadoEm": 1784302845671,
+      "forma": "Cheque",
+      "data": "2026-07-07",
+      "contaId": "c3",
+      "tipo": "debito",
+      "valor": 1500,
+      "descricao": "Cheque depósito campanha"
+    },
+    {
+      "id": "HNPuENIChzCwHJvgvjig",
+      "forma": "Boleto",
+      "criadoEm": 1790189553203,
+      "contaId": "c3",
+      "data": "2026-09-16",
+      "descricao": "Recebimento de boleto",
+      "valor": 1395,
+      "tipo": "credito"
+    },
+    {
+      "id": "HUaf9hgIenNKn8sIDKA8",
+      "data": "2026-11-27",
+      "valor": 70,
+      "descricao": "Recebimento Alice Maria Berlingieri",
+      "tipo": "credito",
+      "forma": "PIX",
+      "criadoEm": 1796826673805,
+      "contaId": "cmxg756k1"
+    },
+    {
+      "id": "HcuItR4gOlzsMKFPbruN",
+      "criadoEm": 1785867131830,
+      "forma": "PIX",
+      "tipo": "credito",
+      "data": "2026-07-28",
+      "valor": 25,
+      "descricao": "Recebimento Oswaldo Pereira",
+      "contaId": "c3"
+    },
+    {
+      "id": "HlqEfsx7HkTPRB5Xufa7",
+      "criadoEm": 1793991977616,
+      "forma": "PIX",
+      "contaId": "c5",
+      "tipo": "credito",
+      "descricao": "Recebimento pix variados",
+      "valor": 720,
+      "data": "2026-10-14"
+    },
+    {
+      "id": "HmILBBmYGCpA1gXZ94DB",
+      "data": "2026-07-23",
+      "forma": "PIX",
+      "criadoEm": 1785870882385,
+      "contaId": "c6",
+      "tipo": "credito",
+      "valor": 616.13,
+      "descricao": "Recebimento Pix"
+    },
+    {
+      "id": "HmKicjUd0TPEMMGrQOKF",
+      "contaId": "c3",
+      "valor": 500,
+      "descricao": "Pagamento locação estacionamento para reuniões",
+      "tipo": "debito",
+      "criadoEm": 1788275599942,
+      "forma": "PIX",
+      "data": "2026-08-20"
+    },
+    {
+      "id": "HmQiwzuAWJFA43Ok5jD0",
+      "descricao": "Recebimento Flavia Gagliardi Spechoto",
+      "forma": "PIX",
+      "criadoEm": 1796651726782,
+      "data": "2026-11-26",
+      "contaId": "c2",
+      "valor": 1900,
+      "tipo": "credito"
+    },
+    {
+      "id": "I9UBrup9WQjhHGOLzoq4",
+      "forma": "PIX",
+      "descricao": "Recebimento Rodrigo Kuboyama",
+      "data": "2026-07-13",
+      "tipo": "credito",
+      "criadoEm": 1784149152146,
+      "valor": 100,
+      "contaId": "c2"
+    },
+    {
+      "id": "IJu3P9xtVEZOXdm1Xny7",
+      "valor": 500,
+      "tipo": "credito",
+      "criadoEm": 1796650840786,
+      "data": "2026-11-19",
+      "descricao": "Recebimento Helija",
+      "forma": "PIX",
+      "contaId": "c2"
+    },
+    {
+      "id": "IKPqwY9VJsswQG9G3iqW",
+      "forma": "PIX",
+      "data": "2026-07-15",
+      "criadoEm": 1784149216599,
+      "tipo": "debito",
+      "contaId": "c2",
+      "descricao": "Notas Quitute Fritura",
+      "valor": 634.17
+    },
+    {
+      "id": "ITB1LWk1rfaxRTB1jxnP",
+      "descricao": "Recebimento boleto",
+      "valor": 2275,
+      "data": "2026-07-16",
+      "criadoEm": 1784660798771,
+      "forma": "Boleto",
+      "tipo": "credito",
+      "contaId": "c3"
+    },
+    {
+      "id": "IUTaZ2nZzkStyOmEy7Gk",
+      "data": "2026-10-21",
+      "valor": 400,
+      "tipo": "credito",
+      "forma": "PIX",
+      "descricao": "Recebimento pix variados",
+      "criadoEm": 1793992077710,
+      "contaId": "c5"
+    },
+    {
+      "id": "IiWaeGYjAAVbrfeIkVEs",
+      "descricao": "Recebimento João Antonio Real",
+      "forma": "PIX",
+      "data": "2026-11-06",
+      "tipo": "credito",
+      "contaId": "c2",
+      "valor": 500,
+      "criadoEm": 1796650363744
+    },
+    {
+      "id": "InUxK2CoveMheopjSrFh",
+      "criadoEm": 1784147679531,
+      "valor": 100,
+      "descricao": "Recebimento Waldemir Turcato",
+      "tipo": "credito",
+      "data": "2026-07-01",
+      "contaId": "c2",
+      "forma": "PIX"
+    },
+    {
+      "id": "InxCgdUeby4aVHIGHwCZ",
+      "forma": "Boleto",
+      "data": "2026-08-18",
+      "contaId": "c3",
+      "descricao": "Recebimento boleto",
+      "tipo": "credito",
+      "criadoEm": 1788275438525,
+      "valor": 890
+    },
+    {
+      "id": "IpJclOfAxgYqmFoWIlML",
+      "descricao": "Recebimento pix",
+      "forma": "PIX",
+      "tipo": "credito",
+      "contaId": "c5",
+      "data": "2026-08-10",
+      "valor": 150,
+      "criadoEm": 1788285710129
+    },
+    {
+      "id": "IvFSJfmRljI6wxn3x22X",
+      "forma": "PIX",
+      "criadoEm": 1796653044739,
+      "descricao": "Pagamento caçamba porco a paraguaia",
+      "data": "2026-11-30",
+      "contaId": "c2",
+      "valor": 190,
+      "tipo": "debito"
+    },
+    {
+      "id": "Iy1Tu8vSMyzzeGu8diIG",
+      "descricao": "Pagamento Marccas Comunicação",
+      "forma": "PIX",
+      "tipo": "debito",
+      "criadoEm": 1790279660532,
+      "data": "2026-09-14",
+      "valor": 450,
+      "contaId": "c2"
+    },
+    {
+      "id": "J22auAgyu3eSVpsKksVn",
+      "data": "2026-07-02",
+      "valor": 100,
+      "criadoEm": 1784148248167,
+      "tipo": "credito",
+      "descricao": "Recebimento Adhemar Marin Porcio",
+      "contaId": "c2",
+      "forma": "PIX"
+    },
+    {
+      "id": "JDCrCgijS8xmogB4cBNN",
+      "tipo": "debito",
+      "descricao": "Pagamento carne Caridade e fé",
+      "forma": "PIX",
+      "data": "2026-10-07",
+      "contaId": "c1",
+      "valor": 250,
+      "criadoEm": 1793991640551
+    },
+    {
+      "id": "JGXYpkp2k2319oEC0pZz",
+      "descricao": "Pagamento PB Comercio de Materiais para Construção",
+      "contaId": "c4",
+      "forma": "PIX",
+      "data": "2026-07-03",
+      "valor": 1700,
+      "criadoEm": 1785874260354,
+      "tipo": "debito"
+    },
+    {
+      "id": "JIyPTfaUVBMW3KyqeNBh",
+      "forma": "PIX",
+      "tipo": "debito",
+      "criadoEm": 1790279737846,
+      "data": "2026-09-14",
+      "contaId": "c2",
+      "valor": 350,
+      "descricao": "Pagamento Cantinho do verde"
+    },
+    {
+      "id": "JMSOouSWh6mpVkrLTYkX",
+      "contaId": "c3",
+      "valor": 160.86,
+      "descricao": "Débito CPFL",
+      "data": "2026-07-13",
+      "forma": "Débito automático",
+      "tipo": "debito",
+      "criadoEm": 1784303045510
+    },
+    {
+      "id": "JQwTO8kcjn6e7YGaS7y8",
+      "tipo": "credito",
+      "criadoEm": 1793910457917,
+      "descricao": "Recebimento Pix Mayco Maeda",
+      "forma": "PIX",
+      "data": "2026-10-22",
+      "valor": 1000,
+      "contaId": "c2"
+    },
+    {
+      "id": "JSbbx35uik3g00pkfmhT",
+      "descricao": "Transferência entre contas Lions",
+      "forma": "Transferência",
+      "data": "2026-09-03",
+      "criadoEm": 1790188978095,
+      "tipo": "debito",
+      "valor": 1500,
+      "contaId": "c3"
+    },
+    {
+      "id": "JUGARcaxfsPHPJhkoV19",
+      "data": "2026-07-03",
+      "descricao": "Recebimento Juliano B Lazaretti",
+      "valor": 100,
+      "tipo": "credito",
+      "contaId": "c2",
+      "forma": "PIX",
+      "criadoEm": 1784148441466
+    },
+    {
+      "id": "JY0OQAIxSvTLirmpqUPS",
+      "valor": 144,
+      "tipo": "debito",
+      "criadoEm": 1796646856009,
+      "data": "2026-11-27",
+      "descricao": "Pagamento Vera Lucia Rossi",
+      "contaId": "c3",
+      "forma": "PIX"
+    },
+    {
+      "id": "Jb201UvUYZH36ql0k6L5",
+      "descricao": "Recebimento Pix Andressa Pereira",
+      "forma": "PIX",
+      "criadoEm": 1784660827644,
+      "tipo": "credito",
+      "valor": 70,
+      "contaId": "c3",
+      "data": "2026-07-16"
+    },
+    {
+      "id": "JcDqCrzz3t20YuWCGVGb",
+      "contaId": "c3",
+      "valor": 141.91,
+      "criadoEm": 1796645451349,
+      "data": "2026-11-09",
+      "descricao": "Débito Automático CPFL",
+      "forma": "Débito automático",
+      "tipo": "debito"
+    },
+    {
+      "id": "Ji5hSTE9zuNnl6zhqUTA",
+      "criadoEm": 1785874588561,
+      "forma": "Cheque",
+      "descricao": "Cheque devolvido",
+      "contaId": "c4",
+      "data": "2026-07-06",
+      "valor": 5985.49,
+      "tipo": "credito"
+    },
+    {
+      "id": "Jp3SkREbriUIZB4oRVRC",
+      "descricao": "Recebimento pix Ligia de Stefani",
+      "criadoEm": 1788283510902,
+      "contaId": "c2",
+      "valor": 1794,
+      "data": "2026-08-19",
+      "forma": "PIX",
+      "tipo": "credito"
+    },
+    {
+      "id": "JtMNP2dH91qLqLazzVZd",
+      "forma": "Cheque",
+      "contaId": "c4",
+      "descricao": "Cheque emitido compra forno",
+      "data": "2026-07-06",
+      "criadoEm": 1785874571088,
+      "valor": 5985.49,
+      "tipo": "debito"
+    },
+    {
+      "id": "Ju7n86GMOMfuApu8wgbD",
+      "valor": 10,
+      "descricao": "Recebimento Imero Padula",
+      "tipo": "credito",
+      "contaId": "c1",
+      "data": "2026-09-01",
+      "forma": "PIX",
+      "criadoEm": 1790278120754
+    },
+    {
+      "id": "K02n2VWK3uu46zZ1BjcQ",
+      "forma": "PIX",
+      "descricao": "Pagamento vigilância 07 e 11 de agosto",
+      "tipo": "debito",
+      "data": "2026-08-17",
+      "valor": 260,
+      "criadoEm": 1788275336834,
+      "contaId": "c3"
+    },
+    {
+      "id": "K25rXbXS7C09AGuDAv6E",
+      "contaId": "c2",
+      "forma": "PIX",
+      "descricao": "Recebimento Ana Flavia Nicolella",
+      "tipo": "credito",
+      "valor": 100,
+      "data": "2026-11-12",
+      "criadoEm": 1796650640807
+    },
+    {
+      "id": "K7UxwTNm92NTg7WuPCQ5",
+      "forma": "Cheque",
+      "descricao": "depósito cheque (repasse conta administrativa)",
+      "data": "2026-07-06",
+      "tipo": "credito",
+      "contaId": "c1",
+      "valor": 5985.49,
+      "criadoEm": 1784147392693
+    },
+    {
+      "id": "KIRyJviZv0s14rVVyJmH",
+      "forma": "Transferência",
+      "descricao": "Transferência entre contas Lions",
+      "data": "2026-09-21",
+      "criadoEm": 1790280156018,
+      "valor": 1794,
+      "contaId": "c2",
+      "tipo": "credito"
+    },
+    {
+      "id": "KJNRTkS67oW1tuglV4j9",
+      "criadoEm": 1785866662674,
+      "valor": 100,
+      "contaId": "c3",
+      "data": "2026-07-27",
+      "forma": "PIX",
+      "tipo": "credito",
+      "descricao": "Recebimento Thiago Silveira"
+    },
+    {
+      "id": "KJyHETisTa0fcCnzUsag",
+      "criadoEm": 1796650777738,
+      "forma": "PIX",
+      "contaId": "c2",
+      "tipo": "credito",
+      "valor": 500,
+      "data": "2026-11-17",
+      "descricao": "Recebimento Supermercado Elzio"
+    },
+    {
+      "id": "KOlbb15VzXzKJpsLPP35",
+      "criadoEm": 1796651516720,
+      "descricao": "Recebimento Paulo de Figueiredo",
+      "forma": "PIX",
+      "tipo": "credito",
+      "data": "2026-11-25",
+      "valor": 500,
+      "contaId": "c2"
+    },
+    {
+      "id": "KPDmDLcL40fAqoKK7WIe",
+      "descricao": "Pagamento cesta Olga",
+      "valor": 185,
+      "tipo": "debito",
+      "contaId": "c3",
+      "criadoEm": 1788274521556,
+      "data": "2026-08-04",
+      "forma": "PIX"
+    },
+    {
+      "id": "KQ06XP4iM85EQrPbZ9ny",
+      "forma": "PIX",
+      "contaId": "c2",
+      "criadoEm": 1784148305864,
+      "data": "2026-07-02",
+      "descricao": "Recebimento Marcio Machado Cera",
+      "valor": 280,
+      "tipo": "credito"
+    },
+    {
+      "id": "KVREFEM8mSTw6SBv4CRh",
+      "criadoEm": 1790189132190,
+      "forma": "PIX",
+      "tipo": "debito",
+      "contaId": "c3",
+      "valor": 140,
+      "data": "2026-09-08",
+      "descricao": "Pagamento reunião administrativa 04/09/2026"
+    },
+    {
+      "id": "KWPNtNfOnRDWm1h3l3U5",
+      "tipo": "credito",
+      "forma": "Boleto",
+      "criadoEm": 1784302945239,
+      "data": "2026-07-09",
+      "valor": 1425,
+      "contaId": "c3",
+      "descricao": "Recebimento de boleto"
+    },
+    {
+      "id": "KYtvixmpXoBKtcmfWP0g",
+      "criadoEm": 1790279617348,
+      "tipo": "credito",
+      "forma": "PIX",
+      "data": "2026-09-14",
+      "valor": 1800,
+      "contaId": "c2",
+      "descricao": "Recebimento Paulo Henrique"
+    },
+    {
+      "id": "Ksfs5iBM92Gh6lXlhUFr",
+      "contaId": "c3",
+      "forma": "Boleto",
+      "descricao": "Pagamento taxa internacional Lions Clube",
+      "criadoEm": 1784834661629,
+      "data": "2026-07-23",
+      "valor": 6986.83,
+      "tipo": "debito"
+    },
+    {
+      "id": "KtRyRBF8xjdoQKMl5EQx",
+      "criadoEm": 1793990528435,
+      "forma": "Outro",
+      "tipo": "debito",
+      "data": "2026-10-13",
+      "valor": 29,
+      "descricao": "Tarifa cesta",
+      "contaId": "c3"
+    },
+    {
+      "id": "L5dJ3yIiDdhxXbl31bHm",
+      "contaId": "c2",
+      "data": "2026-07-01",
+      "valor": 100,
+      "descricao": "Recebimento José Avelino Moreto",
+      "tipo": "credito",
+      "criadoEm": 1784147563581,
+      "forma": "PIX"
+    },
+    {
+      "id": "L6YDJCUQ7X3ImHtWQNjN",
+      "criadoEm": 1790604853008,
+      "valor": 1000,
+      "data": "2026-09-01",
+      "tipo": "debito",
+      "forma": "PIX",
+      "contaId": "c4",
+      "descricao": "Pagamento Elaine Cristina Felipe"
+    },
+    {
+      "id": "LErZxXodDtyHvKNEnycq",
+      "criadoEm": 1788283677274,
+      "valor": 500,
+      "tipo": "credito",
+      "contaId": "c2",
+      "descricao": "Recebimento pix Cunha e Gonsalves",
+      "forma": "PIX",
+      "data": "2026-08-28"
+    },
+    {
+      "id": "LJ2BZ4Opo9ORQFHLwiEg",
+      "valor": 160,
+      "data": "2026-11-30",
+      "contaId": "c2",
+      "tipo": "credito",
+      "descricao": "Recebimento Mauro Henrique",
+      "forma": "PIX",
+      "criadoEm": 1796652583805
+    },
+    {
+      "id": "LOQhDnlDnRPGLIzpNNp2",
+      "criadoEm": 1790188670763,
+      "forma": "PIX",
+      "data": "2026-09-01",
+      "tipo": "debito",
+      "valor": 477.04,
+      "descricao": "Pagamento despesas cartórios e honorários",
+      "contaId": "c3"
+    },
+    {
+      "id": "LQ2T7c6QdHVU5aSRPxi6",
+      "descricao": "Pagamento bebidas quitute",
+      "valor": 500,
+      "contaId": "c2",
+      "criadoEm": 1784659902684,
+      "tipo": "debito",
+      "data": "2026-07-21",
+      "forma": "PIX"
+    },
+    {
+      "id": "LTwfVhRopVmkbd0MWWvB",
+      "tipo": "credito",
+      "valor": 2873.2,
+      "data": "2026-09-24",
+      "contaId": "c5",
+      "forma": "Outro",
+      "descricao": "Resgate CDB",
+      "criadoEm": 1790626781206
+    },
+    {
+      "id": "LdE3CRkhpn0cqOhesq4K",
+      "forma": "PIX",
+      "data": "2026-08-17",
+      "descricao": "Pagamento farofa quitute",
+      "tipo": "debito",
+      "contaId": "c3",
+      "valor": 181.5,
+      "criadoEm": 1788275419002
+    },
+    {
+      "id": "LdSwVLRDU6PC5awTRgsB",
+      "data": "2026-08-10",
+      "valor": 770,
+      "descricao": "Recebimento de boleto",
+      "tipo": "credito",
+      "forma": "Boleto",
+      "criadoEm": 1788275027016,
+      "contaId": "c3"
+    },
+    {
+      "id": "LhNlS63I4QtJzA89YTaG",
+      "descricao": "Recebimento Carlos Leonardo",
+      "forma": "PIX",
+      "contaId": "c2",
+      "data": "2026-07-01",
+      "criadoEm": 1784147782859,
+      "tipo": "credito",
+      "valor": 100
+    },
+    {
+      "id": "LmdM7yXpMqskSLfLzCFz",
+      "valor": 1676,
+      "data": "2026-07-20",
+      "criadoEm": 1784659378813,
+      "tipo": "debito",
+      "forma": "PIX",
+      "descricao": "Pagamento requeijão quitute",
+      "contaId": "c2"
+    },
+    {
+      "id": "LouvoqmeLqNG27ZT7ez2",
+      "criadoEm": 1784307602652,
+      "valor": 160,
+      "data": "2026-07-15",
+      "forma": "PIX",
+      "contaId": "c3",
+      "tipo": "debito",
+      "descricao": "Pagamento lavagem toalhas"
+    },
+    {
+      "id": "LrPV9tBepFGKY5dtN2N4",
+      "forma": "PIX",
+      "criadoEm": 1790189648114,
+      "data": "2026-09-18",
+      "descricao": "Pagamento decoração festiva de posse",
+      "tipo": "debito",
+      "valor": 980,
+      "contaId": "c3"
+    },
+    {
+      "id": "Lv26CN6XbkFp1PsfEVZU",
+      "data": "2026-10-07",
+      "forma": "PIX",
+      "tipo": "debito",
+      "descricao": "Pagamento reunião DDMM 06/10/26",
+      "valor": 120,
+      "contaId": "c3",
+      "criadoEm": 1793990116882
+    },
+    {
+      "id": "LylxaU6cDjSf2GuNk1iO",
+      "contaId": "c3",
+      "descricao": "Recebimento Rosangela Tomazina",
+      "forma": "PIX",
+      "tipo": "credito",
+      "criadoEm": 1785866853548,
+      "valor": 100,
+      "data": "2026-07-27"
+    },
+    {
+      "id": "M3iaF41JigycV4Ie3rsQ",
+      "contaId": "cmxg756k1",
+      "valor": 15,
+      "criadoEm": 1796826979353,
+      "tipo": "credito",
+      "descricao": "Recebimento Juliano Lazaretti",
+      "data": "2026-11-15",
+      "forma": "PIX"
+    },
+    {
+      "id": "M49iIb9w6S5PpYM54sHt",
+      "descricao": "Recebimento de boleto",
+      "valor": 894,
+      "contaId": "c3",
+      "tipo": "credito",
+      "criadoEm": 1796646168359,
+      "data": "2026-11-18",
+      "forma": "Boleto"
+    },
+    {
+      "id": "M5eMHtAIOKFlFyami4ce",
+      "tipo": "credito",
+      "criadoEm": 1788285890725,
+      "forma": "PIX",
+      "contaId": "c5",
+      "data": "2026-08-18",
+      "valor": 150,
+      "descricao": "Recebimento pix"
+    },
+    {
+      "id": "M7qqkuwHvXT0KvyrUxuP",
+      "contaId": "c2",
+      "valor": 1500,
+      "tipo": "debito",
+      "criadoEm": 1784659794960,
+      "descricao": "Pagamento Decoração barraca quitute",
+      "data": "2026-07-21",
+      "forma": "PIX"
+    },
+    {
+      "id": "M94SzlQtSqykOCOiNopa",
+      "data": "2026-07-03",
+      "valor": 100,
+      "contaId": "c2",
+      "tipo": "credito",
+      "descricao": "Recebimento Guilherme Candeloro",
+      "forma": "PIX",
+      "criadoEm": 1784148601929
+    },
+    {
+      "id": "MQRJokS6AvjZueYcqBTh",
+      "contaId": "c3",
+      "forma": "PIX",
+      "tipo": "debito",
+      "descricao": "Pagamento aluguel estacionamento",
+      "data": "2026-11-16",
+      "valor": 500,
+      "criadoEm": 1796645889594
+    },
+    {
+      "id": "My9Y5UsG79zeWE3GgUsL",
+      "data": "2026-09-08",
+      "valor": 240.11,
+      "tipo": "debito",
+      "descricao": "Pagamento cesta básica Juliano",
+      "forma": "PIX",
+      "contaId": "c1",
+      "criadoEm": 1790278209158
+    },
+    {
+      "id": "N2xus5WCVTLnhKQGH9HS",
+      "criadoEm": 1796652262965,
+      "valor": 1000,
+      "contaId": "c2",
+      "tipo": "credito",
+      "data": "2026-11-30",
+      "forma": "PIX",
+      "descricao": "Recebimento Carlos Henrique"
+    },
+    {
+      "id": "NECjrGuS324Ulj5FNJh0",
+      "tipo": "credito",
+      "forma": "PIX",
+      "data": "2026-07-31",
+      "valor": 2475,
+      "criadoEm": 1785867972256,
+      "descricao": "Recebimento conta Administrativa para doação Guariba",
+      "contaId": "c1"
+    },
+    {
+      "id": "NEXUJ6jPsJPPqMynD7bz",
+      "forma": "PIX",
+      "data": "2026-11-11",
+      "tipo": "debito",
+      "descricao": "Pix conta Lions saldo Noite Italiana",
+      "valor": 21000,
+      "contaId": "c2",
+      "criadoEm": 1796650559876
+    },
+    {
+      "id": "NKKLwKzWbrLxJ6oKsr1Y",
+      "criadoEm": 1796826436793,
+      "forma": "PIX",
+      "descricao": "Recebimento Fátima Aparecida Ferreira",
+      "contaId": "cmxg756k1",
+      "data": "2026-11-26",
+      "tipo": "credito",
+      "valor": 280
+    },
+    {
+      "id": "NNetaqw2usxVcCv9eUTD",
+      "forma": "Boleto",
+      "contaId": "c3",
+      "data": "2026-11-26",
+      "descricao": "Recebimento de boleto",
+      "tipo": "credito",
+      "criadoEm": 1796646818727,
+      "valor": 447
+    },
+    {
+      "id": "NXZ4x2ZQtXY3Mus2F0Ey",
+      "descricao": "Transferência entre contas Lions",
+      "data": "2026-09-02",
+      "valor": 57411.5,
+      "tipo": "credito",
+      "forma": "Transferência",
+      "criadoEm": 1790605676437,
+      "contaId": "c5"
+    },
+    {
+      "id": "NaAj4v8pIttp7uWreEPy",
+      "descricao": "Recebimento de boleto",
+      "forma": "Boleto",
+      "criadoEm": 1784660882116,
+      "data": "2026-07-20",
+      "valor": 455,
+      "contaId": "c3",
+      "tipo": "credito"
+    },
+    {
+      "id": "Neubk51sVXp505fywEd2",
+      "valor": 1000,
+      "tipo": "credito",
+      "criadoEm": 1796652760836,
+      "contaId": "c2",
+      "data": "2026-11-30",
+      "descricao": "Recebimento Jose Ferrari",
+      "forma": "PIX"
+    },
+    {
+      "id": "NoP7YYqIKXLG2hV0E10T",
+      "criadoEm": 1796645209571,
+      "valor": 197,
+      "tipo": "debito",
+      "contaId": "c3",
+      "data": "2026-11-03",
+      "descricao": "Pagamento cesta básica Olga",
+      "forma": "PIX"
+    },
+    {
+      "id": "Npj5KfUHPEDtlZpYdeqI",
+      "tipo": "debito",
+      "valor": 686.28,
+      "data": "2026-07-24",
+      "criadoEm": 1785876069688,
+      "contaId": "c5",
+      "forma": "PIX",
+      "descricao": "Pagamento Petty"
+    },
+    {
+      "id": "Nrr2yqUCN1u8BQIGkGRN",
+      "tipo": "credito",
+      "forma": "PIX",
+      "contaId": "c2",
+      "descricao": "Recebimento Adriano de Carvalho",
+      "criadoEm": 1784149020517,
+      "data": "2026-07-07",
+      "valor": 1500
+    },
+    {
+      "id": "NvHz1fyRScicfUJmW9LZ",
+      "criadoEm": 1790626173369,
+      "forma": "PIX",
+      "tipo": "credito",
+      "data": "2026-09-25",
+      "valor": 270,
+      "contaId": "c3",
+      "descricao": "Recebimento Elidio Yuquitochy"
+    },
+    {
+      "id": "NvaMfEWLtqHGwk820L42",
+      "contaId": "c3",
+      "valor": 1185,
+      "data": "2026-10-19",
+      "tipo": "credito",
+      "forma": "Boleto",
+      "descricao": "Recebimento de boleto",
+      "criadoEm": 1793990742294
+    },
+    {
+      "id": "O2B05kZOMldlDkopbNAy",
+      "criadoEm": 1785867076190,
+      "forma": "PIX",
+      "descricao": "Recebimento Arthur Eduardo",
+      "tipo": "credito",
+      "contaId": "c3",
+      "valor": 100,
+      "data": "2026-07-28"
+    },
+    {
+      "id": "O3P935U0nbvixt4PIkR8",
+      "descricao": "Pagamento Creche Maria do Carmo",
+      "contaId": "c5",
+      "valor": 1000,
+      "data": "2026-09-22",
+      "criadoEm": 1790605916051,
+      "tipo": "debito",
+      "forma": "PIX"
+    },
+    {
+      "id": "O8Wdx3B7EdI0LXjZxON9",
+      "criadoEm": 1790605721356,
+      "valor": 237,
+      "data": "2026-09-10",
+      "contaId": "c5",
+      "tipo": "debito",
+      "forma": "Outro",
+      "descricao": "Tarifa"
+    },
+    {
+      "id": "OCBSBpNQgcrTbtZmnitq",
+      "criadoEm": 1796645309338,
+      "forma": "PIX",
+      "data": "2026-11-03",
+      "contaId": "c3",
+      "tipo": "debito",
+      "descricao": "Pagamento caixa DDMM menos reuniões out e nov",
+      "valor": 770
+    },
+    {
+      "id": "OJbG8eIDPqFLlMqmXWjW",
+      "contaId": "c3",
+      "valor": 13455,
+      "data": "2026-09-15",
+      "tipo": "credito",
+      "criadoEm": 1790189391646,
+      "descricao": "Recebimento de boleto",
+      "forma": "Boleto"
+    },
+    {
+      "id": "OKTbnSeS5LiW813y4qEs",
+      "criadoEm": 1788276200461,
+      "forma": "Boleto",
+      "contaId": "c3",
+      "data": "2026-08-27",
+      "tipo": "credito",
+      "valor": 445,
+      "descricao": "Recebimento boleto"
+    },
+    {
+      "id": "OROUb4amTJ8LihCmFAyB",
+      "descricao": "Pagamento doações ar condicionado Educandário",
+      "forma": "PIX",
+      "data": "2026-08-10",
+      "criadoEm": 1788282433950,
+      "contaId": "c1",
+      "tipo": "debito",
+      "valor": 2500
+    },
+    {
+      "id": "OZRQdVD8zTbjhG1f9uzA",
+      "tipo": "debito",
+      "forma": "Outro",
+      "data": "2026-07-10",
+      "criadoEm": 1784149090856,
+      "valor": 20,
+      "descricao": "Tarifa Cesta",
+      "contaId": "c2"
+    },
+    {
+      "id": "OeiI7X2C3M0SvMdZ4PFw",
+      "descricao": "Recebimento Guilherme Hauck",
+      "valor": 105,
+      "data": "2026-11-30",
+      "tipo": "credito",
+      "forma": "PIX",
+      "criadoEm": 1796826832479,
+      "contaId": "cmxg756k1"
+    },
+    {
+      "id": "OiIJ5iBbBejYgpZ9GrvR",
+      "criadoEm": 1796645331247,
+      "tipo": "credito",
+      "valor": 395,
+      "data": "2026-11-04",
+      "descricao": "Recebimento de boleto",
+      "forma": "Boleto",
+      "contaId": "c3"
+    },
+    {
+      "id": "OrjvElbPjoKgPJADQob6",
+      "descricao": "Pagamento suco visita governador",
+      "data": "2026-09-25",
+      "valor": 210,
+      "tipo": "debito",
+      "contaId": "c3",
+      "forma": "PIX",
+      "criadoEm": 1790626085724
+    },
+    {
+      "id": "P5B2xNaU6jZLZYwZ2SXu",
+      "valor": 890,
+      "data": "2026-08-12",
+      "criadoEm": 1788275232615,
+      "tipo": "credito",
+      "forma": "Boleto",
+      "contaId": "c3",
+      "descricao": "Recebimento boleto"
+    },
+    {
+      "id": "P9MtZG9lK9OqhAXvQqHn",
+      "forma": "PIX",
+      "criadoEm": 1790280079855,
+      "tipo": "credito",
+      "data": "2026-09-16",
+      "contaId": "c2",
+      "valor": 1196,
+      "descricao": "Recebimento Flavia Gagliardi"
+    },
+    {
+      "id": "PAnZJLgNrfBXxy3AzVSO",
+      "data": "2026-07-23",
+      "criadoEm": 1784834701115,
+      "valor": 80.04,
+      "tipo": "debito",
+      "descricao": "Pagamento Darf",
+      "forma": "Boleto",
+      "contaId": "c3"
+    },
+    {
+      "id": "PPiQlVeDDwbpAmU54cvL",
+      "criadoEm": 1793991724648,
+      "valor": 25028.3,
+      "tipo": "credito",
+      "contaId": "c1",
+      "descricao": "Pix entre contas Lions",
+      "forma": "PIX",
+      "data": "2026-10-23"
+    },
+    {
+      "id": "PSKCxtr89ci8rMXLhGod",
+      "contaId": "c3",
+      "forma": "Outro",
+      "descricao": "Tarifa serviço de cobrança de títulos",
+      "data": "2026-11-09",
+      "criadoEm": 1796645696179,
+      "valor": 154.23,
+      "tipo": "debito"
+    },
+    {
+      "id": "PUNHEvLq09wbgEITf0WP",
+      "valor": 3925.85,
+      "data": "2026-08-04",
+      "tipo": "debito",
+      "forma": "PIX",
+      "contaId": "c1",
+      "descricao": "Pagamento doações para Guariba",
+      "criadoEm": 1788282284104
+    },
+    {
+      "id": "Pq9kfnP91qwkoWxu3YSb",
+      "descricao": "Recebimento Sergio Luis Ferreira",
+      "contaId": "c2",
+      "valor": 100,
+      "data": "2026-11-30",
+      "criadoEm": 1796652070922,
+      "forma": "PIX",
+      "tipo": "credito"
+    },
+    {
+      "id": "PxDMmoxzyG2wvkj1Q5VH",
+      "criadoEm": 1788274992264,
+      "valor": 12002.95,
+      "contaId": "c3",
+      "data": "2026-08-07",
+      "forma": "Boleto",
+      "descricao": "Pagamento Taxa Distrital Lions",
+      "tipo": "debito"
+    },
+    {
+      "id": "Q1Ahg9pELqYbbJETJwnV",
+      "criadoEm": 1784835125944,
+      "forma": "Transferência",
+      "tipo": "credito",
+      "descricao": "Transferência entre contas Lions",
+      "data": "2026-07-23",
+      "valor": 400,
+      "contaId": "c2"
+    },
+    {
+      "id": "QAkYP0GGfZ70bwlTSF3E",
+      "criadoEm": 1784148784316,
+      "descricao": "Recebimento Cristina Goncalves",
+      "forma": "PIX",
+      "tipo": "credito",
+      "valor": 100,
+      "contaId": "c2",
+      "data": "2026-07-06"
+    },
+    {
+      "id": "QM7EgRcQ6xRsfpCHtZQI",
+      "contaId": "c3",
+      "valor": 42,
+      "data": "2026-10-23",
+      "descricao": "Pagamento presente filha Governador",
+      "tipo": "debito",
+      "forma": "PIX",
+      "criadoEm": 1793990935486
+    },
+    {
+      "id": "QMqE1B4kG3SW0h1fPyXh",
+      "valor": 870,
+      "criadoEm": 1785874969338,
+      "tipo": "debito",
+      "descricao": "Pagamento pintura carrinhos de sorvete com adesivo",
+      "data": "2026-07-24",
+      "contaId": "c4",
+      "forma": "PIX"
+    },
+    {
+      "id": "QOHqqZIRg4OtWyRO2XeM",
+      "tipo": "credito",
+      "forma": "PIX",
+      "data": "2026-07-07",
+      "valor": 300,
+      "criadoEm": 1784148998302,
+      "descricao": "Recebimento Imero Joao Padula Filho",
+      "contaId": "c2"
+    },
+    {
+      "id": "QPen5iB1ZAfVf7IRFyEm",
+      "contaId": "c3",
+      "valor": 215,
+      "data": "2026-09-08",
+      "descricao": "Pagamento cesta Olga (nfs 51888 e 52078)",
+      "forma": "PIX",
+      "tipo": "debito",
+      "criadoEm": 1790189168037
+    },
+    {
+      "id": "QPkb67pwCVnVNZPT4rLa",
+      "valor": 726,
+      "data": "2026-10-23",
+      "contaId": "c3",
+      "criadoEm": 1793991064307,
+      "tipo": "debito",
+      "forma": "Boleto",
+      "descricao": "Pagamento Mútua Outubro"
+    },
+    {
+      "id": "QSqwzgqnDmOdznfzZ7wr",
+      "data": "2026-07-31",
+      "forma": "PIX",
+      "contaId": "c2",
+      "tipo": "debito",
+      "valor": 500,
+      "criadoEm": 1785868663638,
+      "descricao": "Repasse conta campanha para doação Guariba"
+    },
+    {
+      "id": "QcdXRMTPVWViAeQtaUMz",
+      "criadoEm": 1793991239437,
+      "data": "2026-10-26",
+      "forma": "PIX",
+      "tipo": "debito",
+      "descricao": "Pagamento coroa de flores mãe Marcelo Amaral",
+      "valor": 500,
+      "contaId": "c3"
+    },
+    {
+      "id": "QjPAMEk3DaeQO0tTSEhk",
+      "valor": 700,
+      "data": "2026-11-30",
+      "contaId": "c2",
+      "criadoEm": 1796652242207,
+      "forma": "PIX",
+      "descricao": "Recebimento Fabio Trevisoli",
+      "tipo": "credito"
+    },
+    {
+      "id": "QkKxdjEJmNBvR247aC2f",
+      "data": "2026-08-10",
+      "valor": 237,
+      "contaId": "c6",
+      "forma": "Outro",
+      "tipo": "debito",
+      "criadoEm": 1788285984068,
+      "descricao": "Tarifa Mensalidade Julho"
+    },
+    {
+      "id": "QmojcsH4pIsO0zhglhIy",
+      "tipo": "credito",
+      "valor": 1794,
+      "data": "2026-09-11",
+      "descricao": "Recebimento Luciano Amorin Bianco",
+      "contaId": "c2",
+      "forma": "PIX",
+      "criadoEm": 1790279107427
+    },
+    {
+      "id": "QuYaZ5qfW4uHmxWSw0yX",
+      "forma": "PIX",
+      "data": "2026-09-02",
+      "criadoEm": 1790604520479,
+      "contaId": "c6",
+      "descricao": "Pix entre contas Lions",
+      "valor": 4738.38,
+      "tipo": "debito"
+    },
+    {
+      "id": "QxlhTcnnMpiuw9oMeJ9g",
+      "valor": 300,
+      "tipo": "credito",
+      "contaId": "c2",
+      "criadoEm": 1785868480517,
+      "descricao": "Recebimento Jose M Dias Guimaraes",
+      "forma": "PIX",
+      "data": "2026-07-27"
+    },
+    {
+      "id": "RBBm4jBbK2MUz2P8S2PZ",
+      "tipo": "debito",
+      "descricao": "Tarifa mensalidade",
+      "contaId": "c4",
+      "criadoEm": 1793992536677,
+      "valor": 237,
+      "data": "2026-10-13",
+      "forma": "Outro"
+    },
+    {
+      "id": "RD3rx7Zoc34YVxsp5lmk",
+      "valor": 100,
+      "criadoEm": 1785867104251,
+      "data": "2026-07-28",
+      "contaId": "c3",
+      "forma": "PIX",
+      "descricao": "Recebimento Gustavo Luis dos Santos",
+      "tipo": "credito"
+    },
+    {
+      "id": "RHGiHja2Tbwgg9dNakOe",
+      "descricao": "Recebimento de boleto",
+      "contaId": "c3",
+      "valor": 447,
+      "tipo": "credito",
+      "criadoEm": 1796645959556,
+      "forma": "Boleto",
+      "data": "2026-11-16"
+    },
+    {
+      "id": "RcNFIrN2WPQTERW9zpvw",
+      "descricao": "Pagamento projeto túnel motor Apae",
+      "tipo": "debito",
+      "valor": 11000,
+      "criadoEm": 1796648619968,
+      "contaId": "c1",
+      "data": "2026-11-19",
+      "forma": "PIX"
+    },
+    {
+      "id": "RieCaHgIaDQXpdPLjZxZ",
+      "forma": "PIX",
+      "descricao": "Pagamento bacon quitute",
+      "criadoEm": 1784659617334,
+      "tipo": "debito",
+      "valor": 13926,
+      "data": "2026-07-21",
+      "contaId": "c2"
+    },
+    {
+      "id": "RmhMpov6uvQhC2jFaGXn",
+      "valor": 78,
+      "contaId": "c2",
+      "criadoEm": 1784834898778,
+      "data": "2026-07-22",
+      "forma": "PIX",
+      "descricao": "Pagamento salgado sem glúten",
+      "tipo": "debito"
+    },
+    {
+      "id": "RrfzNMj6xLckJMoWDAQx",
+      "tipo": "debito",
+      "forma": "PIX",
+      "criadoEm": 1790605936298,
+      "contaId": "c5",
+      "descricao": "Pix entre contas Lions",
+      "valor": 8000,
+      "data": "2026-09-22"
+    },
+    {
+      "id": "Ru1iuVfy5SoWuLVTAb5S",
+      "forma": "PIX",
+      "criadoEm": 1788274742019,
+      "data": "2026-08-05",
+      "descricao": "Recebimento Jose Carlos Lucas",
+      "valor": 435,
+      "contaId": "c3",
+      "tipo": "credito"
+    },
+    {
+      "id": "RyQNAJd9QCFBjbNrsbCB",
+      "criadoEm": 1785874645710,
+      "forma": "Outro",
+      "data": "2026-07-10",
+      "descricao": "Tarifa mensalidade",
+      "tipo": "debito",
+      "valor": 237,
+      "contaId": "c4"
+    },
+    {
+      "id": "S1R1XvFSDEEU9cbC3frk",
+      "tipo": "credito",
+      "descricao": "Depósito cheque",
+      "forma": "Cheque",
+      "criadoEm": 1785868547206,
+      "data": "2026-07-29",
+      "contaId": "c2",
+      "valor": 1000
+    },
+    {
+      "id": "S70FusXZY4cbFtE3lGOB",
+      "tipo": "debito",
+      "forma": "PIX",
+      "criadoEm": 1793910419033,
+      "data": "2026-10-15",
+      "contaId": "c2",
+      "descricao": "Transferência contas Lions (saldo final Quitute)",
+      "valor": 25028.3
+    },
+    {
+      "id": "S9V3zPTU0JtgtM2tcfNv",
+      "contaId": "c2",
+      "data": "2026-09-14",
+      "valor": 1800,
+      "criadoEm": 1790279846141,
+      "tipo": "credito",
+      "descricao": "Recebimento Andrigo Barboza",
+      "forma": "PIX"
+    },
+    {
+      "id": "SRNJsgzeqfY2jKpWor9A",
+      "data": "2026-07-02",
+      "descricao": "Recebimento World Eventos",
+      "forma": "PIX",
+      "contaId": "c2",
+      "criadoEm": 1784148280834,
+      "tipo": "credito",
+      "valor": 100
+    },
+    {
+      "id": "SbdVFRkDdNTKqG6wer6k",
+      "criadoEm": 1796645141775,
+      "data": "2026-11-03",
+      "forma": "PIX",
+      "descricao": "Diferença em dinheiro Olga",
+      "valor": 400,
+      "tipo": "debito",
+      "contaId": "c3"
+    },
+    {
+      "id": "SfD8E2sGiFrd1o3EzrkD",
+      "tipo": "credito",
+      "criadoEm": 1784149124609,
+      "descricao": "Recebimento Alexandre Sallum",
+      "valor": 100,
+      "data": "2026-07-13",
+      "contaId": "c2",
+      "forma": "PIX"
+    },
+    {
+      "id": "SfkachAagne8KB3XHn4C",
+      "valor": 200,
+      "contaId": "c2",
+      "data": "2026-07-01",
+      "descricao": "Recebimento Nanci Aparecida",
+      "forma": "PIX",
+      "criadoEm": 1784147812794,
+      "tipo": "credito"
+    },
+    {
+      "id": "SjZAogshdGvvuLptykqu",
+      "contaId": "c2",
+      "descricao": "Recebimento Carlos Henrique",
+      "valor": 897,
+      "data": "2026-09-14",
+      "criadoEm": 1790279588809,
+      "tipo": "credito",
+      "forma": "PIX"
+    },
+    {
+      "id": "THtBqCPQOgcVAjQAPLaf",
+      "tipo": "debito",
+      "descricao": "Pagamento Quinta do João",
+      "forma": "PIX",
+      "data": "2026-09-14",
+      "criadoEm": 1790280010493,
+      "valor": 1346,
+      "contaId": "c2"
+    },
+    {
+      "id": "TI52tXQkpzCDddAmG5EZ",
+      "descricao": "Recebimento Refrigerar",
+      "valor": 100,
+      "criadoEm": 1785866531376,
+      "data": "2026-07-27",
+      "forma": "PIX",
+      "tipo": "credito",
+      "contaId": "c3"
+    },
+    {
+      "id": "TK4EEp1Hzr0QFV9GKtW5",
+      "forma": "Boleto",
+      "descricao": "Recebimento de boleto",
+      "data": "2026-10-15",
+      "valor": 2645,
+      "criadoEm": 1793990704472,
+      "contaId": "c3",
+      "tipo": "credito"
+    },
+    {
+      "id": "TMEXreTV7ZPstboU1SB4",
+      "tipo": "credito",
+      "forma": "PIX",
+      "descricao": "Recebimento Alexandre Sallum",
+      "contaId": "c3",
+      "valor": 100,
+      "data": "2026-07-27",
+      "criadoEm": 1785866760786
+    },
+    {
+      "id": "TQmXYaZMYsFHBQYUvAfd",
+      "tipo": "debito",
+      "valor": 60.96,
+      "criadoEm": 1790625981650,
+      "descricao": "Pagamento Darf",
+      "data": "2026-09-24",
+      "forma": "Boleto",
+      "contaId": "c3"
+    },
+    {
+      "id": "TTBIS2RnYQPaTHxopWEP",
+      "forma": "Outro",
+      "contaId": "c3",
+      "data": "2026-11-13",
+      "descricao": "Tarifa baixa de títulos",
+      "criadoEm": 1796645943503,
+      "valor": 8.73,
+      "tipo": "debito"
+    },
+    {
+      "id": "TUpWMic29U8LLw6aTcec",
+      "valor": 1800,
+      "data": "2026-09-28",
+      "contaId": "c2",
+      "criadoEm": 1790626462059,
+      "tipo": "credito",
+      "forma": "PIX",
+      "descricao": "Recebimento Neuci Ap Lima Souza"
+    },
+    {
+      "id": "TY03840PlQsJPZUqZexc",
+      "tipo": "debito",
+      "descricao": "Pagamento segunda parcela Cotillo",
+      "valor": 4244.1,
+      "criadoEm": 1785875943121,
+      "data": "2026-07-06",
+      "contaId": "c5",
+      "forma": "PIX"
+    },
+    {
+      "id": "TZLM7vlm5YJiW4HyMsdf",
+      "tipo": "debito",
+      "forma": "Boleto",
+      "criadoEm": 1788284516419,
+      "contaId": "c4",
+      "data": "2026-08-17",
+      "descricao": "Pagamento boleto Allianz Seguros",
+      "valor": 895.37
+    },
+    {
+      "id": "TdMRHPBj2BFThBmuoF7s",
+      "valor": 12456,
+      "contaId": "c3",
+      "criadoEm": 1796646150318,
+      "tipo": "credito",
+      "forma": "Boleto",
+      "descricao": "Recebimento de boleto",
+      "data": "2026-11-17"
+    },
+    {
+      "id": "ThbdoHzJOpfVrEX6KS5t",
+      "forma": "PIX",
+      "contaId": "c2",
+      "descricao": "Repasse PagBank",
+      "tipo": "credito",
+      "valor": 30000,
+      "data": "2026-07-24",
+      "criadoEm": 1784918398115
+    },
+    {
+      "id": "TiDAvS3Ku7dcQZ9uClQj",
+      "tipo": "credito",
+      "criadoEm": 1796825001108,
+      "forma": "PIX",
+      "descricao": "Pix entre contas Lions",
+      "data": "2026-11-03",
+      "contaId": "cmxg74yrs",
+      "valor": 770
+    },
+    {
+      "id": "TosMZ2UUfB9V0zMUUFZt",
+      "criadoEm": 1790626237117,
+      "forma": "PIX",
+      "descricao": "Pagamento vinhos e bebidas curtas",
+      "data": "2026-09-28",
+      "valor": 1949.39,
+      "contaId": "c3",
+      "tipo": "debito"
+    },
+    {
+      "id": "TpoOqiBNG73h0VX62jpT",
+      "data": "2026-09-11",
+      "valor": 598,
+      "descricao": "Recebimento Tecnoinjet",
+      "tipo": "credito",
+      "criadoEm": 1790279304870,
+      "forma": "PIX",
+      "contaId": "c2"
+    },
+    {
+      "id": "Tx3EVWy1kLoowpixUanV",
+      "descricao": "Pagamento guia ISS",
+      "criadoEm": 1788275388570,
+      "valor": 278.48,
+      "tipo": "debito",
+      "forma": "Boleto",
+      "data": "2026-08-17",
+      "contaId": "c3"
+    },
+    {
+      "id": "TyW0ORCFFr2KHNsCr93Y",
+      "tipo": "credito",
+      "descricao": "Pix entre contas Lions",
+      "forma": "PIX",
+      "criadoEm": 1790189889658,
+      "data": "2026-09-22",
+      "contaId": "c3",
+      "valor": 2000
+    },
+    {
+      "id": "U4yoA7LFQJrSrzUj56p7",
+      "valor": 279.12,
+      "data": "2026-07-06",
+      "contaId": "c3",
+      "forma": "Débito automático",
+      "tipo": "debito",
+      "criadoEm": 1784302793813,
+      "descricao": "Débito Energia"
+    },
+    {
+      "id": "U6KCd8fXysBdzpj5D7yu",
+      "contaId": "cmxg756k1",
+      "tipo": "credito",
+      "forma": "PIX",
+      "data": "2026-11-30",
+      "criadoEm": 1796826857612,
+      "descricao": "Recebimento Daniele Marques",
+      "valor": 15
+    },
+    {
+      "id": "ULELnBuIR2fRAoCDQNtX",
+      "valor": 274,
+      "descricao": "Pagamento Marisa Scarduelli Asselli",
+      "contaId": "c3",
+      "criadoEm": 1796646893057,
+      "data": "2026-11-27",
+      "forma": "PIX",
+      "tipo": "debito"
+    },
+    {
+      "id": "UWznPfgr3ErY9r0AWsKp",
+      "forma": "PIX",
+      "contaId": "cmxg756k1",
+      "data": "2026-11-30",
+      "valor": 70,
+      "criadoEm": 1796827040533,
+      "descricao": "Recebimento Luciano da Silva",
+      "tipo": "credito"
+    },
+    {
+      "id": "UXO18aeTXFx6XjIgeEGp",
+      "forma": "PIX",
+      "descricao": "Recebimento Andre Luis Lopes",
+      "data": "2026-07-27",
+      "contaId": "c2",
+      "criadoEm": 1785868458930,
+      "valor": 100,
+      "tipo": "credito"
+    },
+    {
+      "id": "UiWFMeYTODcJqmpCZsvk",
+      "tipo": "debito",
+      "criadoEm": 1790279869095,
+      "forma": "PIX",
+      "descricao": "Pagamento Ataide Siqueira",
+      "data": "2026-09-14",
+      "contaId": "c2",
+      "valor": 140
+    },
+    {
+      "id": "UkZgGfV5yfDDdcqHgBjn",
+      "forma": "PIX",
+      "data": "2026-07-15",
+      "criadoEm": 1784661084951,
+      "valor": 250,
+      "contaId": "c1",
+      "descricao": "Pagamento doação carne recanto menina",
+      "tipo": "debito"
+    },
+    {
+      "id": "UvqJchughOfBqMOEO5LY",
+      "contaId": "c3",
+      "descricao": "Recebimento de boleto",
+      "criadoEm": 1796646621667,
+      "tipo": "credito",
+      "valor": 763,
+      "data": "2026-11-24",
+      "forma": "Boleto"
+    },
+    {
+      "id": "UyitJyGF0FvW7CBKh9bZ",
+      "contaId": "c3",
+      "valor": 100,
+      "tipo": "credito",
+      "forma": "PIX",
+      "criadoEm": 1785867027974,
+      "data": "2026-07-28",
+      "descricao": "Recebimento Fabio Trevisoli"
+    },
+    {
+      "id": "UynJchdRPP4ILZLHBpU0",
+      "forma": "PIX",
+      "data": "2026-07-17",
+      "contaId": "c2",
+      "valor": 100,
+      "descricao": "Recebimento Eletrica Revoltis",
+      "tipo": "credito",
+      "criadoEm": 1784659329660
+    },
+    {
+      "id": "V26TUUi7FgVAtfCbsSo3",
+      "contaId": "c2",
+      "criadoEm": 1796651374874,
+      "descricao": "Depósito Cheque",
+      "valor": 1000,
+      "tipo": "credito",
+      "forma": "Cheque",
+      "data": "2026-11-24"
+    },
+    {
+      "id": "V5MtJbAluw1lbHWJwizB",
+      "descricao": "Recebimento Glaucia Maria Miki",
+      "tipo": "credito",
+      "valor": 100,
+      "criadoEm": 1784148411560,
+      "data": "2026-07-02",
+      "contaId": "c2",
+      "forma": "PIX"
+    },
+    {
+      "id": "VEqZcAn44R9SQxOD5q9j",
+      "forma": "PIX",
+      "data": "2026-11-03",
+      "contaId": "cmxg74yrs",
+      "descricao": "Pagamento tampões de olho",
+      "valor": 154.5,
+      "criadoEm": 1796825195247,
+      "tipo": "debito"
+    },
+    {
+      "id": "VFx4uhRIXzFIG9n695h5",
+      "data": "2026-11-24",
+      "forma": "PIX",
+      "criadoEm": 1796651312587,
+      "tipo": "credito",
+      "descricao": "Recebimento Thiago Silveira",
+      "contaId": "c2",
+      "valor": 2000
+    },
+    {
+      "id": "VJ75XU0H4YW1JEHbfxWz",
+      "data": "2026-09-22",
+      "descricao": "Pagamento placa árvore visita Governador",
+      "criadoEm": 1790189948293,
+      "forma": "PIX",
+      "tipo": "debito",
+      "valor": 90,
+      "contaId": "c3"
+    },
+    {
+      "id": "VKkQS7cQau0pEPtMi0aD",
+      "tipo": "debito",
+      "valor": 930,
+      "data": "2026-11-04",
+      "criadoEm": 1796647832397,
+      "descricao": "Pagamento pão Vila Vicentina",
+      "contaId": "c1",
+      "forma": "PIX"
+    },
+    {
+      "id": "VUjGmDx1UHnB82cLotAd",
+      "valor": 30,
+      "contaId": "c5",
+      "tipo": "credito",
+      "criadoEm": 1788285763224,
+      "forma": "PIX",
+      "descricao": "Recebimento pix",
+      "data": "2026-08-11"
+    },
+    {
+      "id": "VX6LubDWRRjHXsuBLUzT",
+      "descricao": "Pagamento doação pão Vila Vicentina Agosto",
+      "valor": 930,
+      "tipo": "debito",
+      "criadoEm": 1790277929202,
+      "forma": "PIX",
+      "contaId": "c1",
+      "data": "2026-09-01"
+    },
+    {
+      "id": "VZuf29WHMh1I9gzqkju3",
+      "contaId": "c3",
+      "valor": 100,
+      "descricao": "Recebimento João Antonio Real",
+      "criadoEm": 1785866642590,
+      "data": "2026-07-27",
+      "forma": "PIX",
+      "tipo": "credito"
+    },
+    {
+      "id": "VdOs7VbiRqJu06zrLkaj",
+      "valor": 465,
+      "data": "2026-09-10",
+      "descricao": "Recebimento de boleto",
+      "contaId": "c3",
+      "criadoEm": 1790189253752,
+      "tipo": "credito",
+      "forma": "Boleto"
+    },
+    {
+      "id": "VoS2kY7IwYjiDhmXe6FO",
+      "descricao": "Recebimento Lions",
+      "valor": 5958.49,
+      "tipo": "credito",
+      "contaId": "c1",
+      "forma": "PIX",
+      "criadoEm": 1785867910557,
+      "data": "2026-07-31"
+    },
+    {
+      "id": "Vp3Gt7uOtVrhsaoxiNhW",
+      "contaId": "c3",
+      "tipo": "credito",
+      "descricao": "Recebimento Rosangela Manelichi",
+      "forma": "PIX",
+      "data": "2026-09-02",
+      "criadoEm": 1790188733441,
+      "valor": 70
+    },
+    {
+      "id": "VvDJfv052c9hQUbkrQJN",
+      "tipo": "debito",
+      "contaId": "c2",
+      "valor": 600,
+      "criadoEm": 1784659408154,
+      "descricao": "Pagamento serviço churrasqueiro",
+      "data": "2026-07-20",
+      "forma": "PIX"
+    },
+    {
+      "id": "W8aAw4O092GyT2HVar10",
+      "contaId": "c3",
+      "valor": 1500,
+      "tipo": "debito",
+      "descricao": "Pix entre contas Lions",
+      "forma": "PIX",
+      "criadoEm": 1790626281844,
+      "data": "2026-09-28"
+    },
+    {
+      "id": "WHFGWPkyCxSdqqXYIE5Z",
+      "data": "2026-09-04",
+      "valor": 800,
+      "descricao": "Pagamento Elaine Cristina Felipe",
+      "contaId": "c5",
+      "criadoEm": 1790605701577,
+      "tipo": "debito",
+      "forma": "PIX"
+    },
+    {
+      "id": "WI7bKRtfW0NDQ4yaXTfv",
+      "contaId": "c2",
+      "data": "2026-07-21",
+      "forma": "PIX",
+      "criadoEm": 1784659826111,
+      "valor": 1700,
+      "tipo": "debito",
+      "descricao": "Pagamento transporte Lions Quitute"
+    },
+    {
+      "id": "WIRk71o0HuYQAHDtVJda",
+      "contaId": "c2",
+      "descricao": "Recebimento Lucas Padula",
+      "valor": 100,
+      "tipo": "credito",
+      "criadoEm": 1784148915262,
+      "data": "2026-07-06",
+      "forma": "PIX"
+    },
+    {
+      "id": "WJhjWOl7hYEVbT98g6AG",
+      "contaId": "c3",
+      "valor": 29,
+      "tipo": "debito",
+      "forma": "Outro",
+      "criadoEm": 1790189274043,
+      "descricao": "Tarifa Cesta",
+      "data": "2026-09-10"
+    },
+    {
+      "id": "WOaYqSW10E6BmL1BJ082",
+      "valor": 350,
+      "tipo": "credito",
+      "criadoEm": 1796826457274,
+      "forma": "PIX",
+      "contaId": "cmxg756k1",
+      "descricao": "Recebimento Tereza Castellane",
+      "data": "2026-11-26"
+    },
+    {
+      "id": "WQRdRBmtFdbAFxpSvWdx",
+      "data": "2026-09-01",
+      "forma": "Boleto",
+      "criadoEm": 1790188638839,
+      "tipo": "debito",
+      "descricao": "Pagamento aluguel Olga",
+      "valor": 1227.91,
+      "contaId": "c3"
+    },
+    {
+      "id": "WRWo4Y0fdIdpzR1pswvq",
+      "contaId": "c3",
+      "descricao": "Pagamento Supermercado Elzio",
+      "criadoEm": 1793990025618,
+      "forma": "PIX",
+      "tipo": "debito",
+      "valor": 995.01,
+      "data": "2026-10-02"
+    },
+    {
+      "id": "WTmPkrHhZgqlbEvftfoU",
+      "valor": 835,
+      "data": "2026-07-22",
+      "forma": "PIX",
+      "criadoEm": 1784834864830,
+      "contaId": "c2",
+      "descricao": "Pagamento Marccas Comunicação",
+      "tipo": "debito"
+    },
+    {
+      "id": "WUqX3AOlc9N5YDrqpJ9p",
+      "forma": "PIX",
+      "data": "2026-09-11",
+      "descricao": "Recebimento Helija",
+      "tipo": "credito",
+      "criadoEm": 1790279176990,
+      "valor": 500,
+      "contaId": "c2"
+    },
+    {
+      "id": "WZOIuAU8ldxMitv7zG4k",
+      "tipo": "credito",
+      "criadoEm": 1793992426752,
+      "descricao": "Recebimento pix variados",
+      "forma": "PIX",
+      "data": "2026-10-30",
+      "valor": 740,
+      "contaId": "c5"
+    },
+    {
+      "id": "Wa3eeFQ5PExdQlRZFs9h",
+      "valor": 6351.3,
+      "descricao": "Pagamento Alternativa",
+      "data": "2026-09-15",
+      "criadoEm": 1790280054615,
+      "contaId": "c2",
+      "forma": "PIX",
+      "tipo": "debito"
+    },
+    {
+      "id": "WcJ4w77l7D4uGkCnJ6dM",
+      "descricao": "Recebimento Ricardo Cesar",
+      "tipo": "credito",
+      "criadoEm": 1790278748664,
+      "contaId": "c2",
+      "forma": "PIX",
+      "data": "2026-09-08",
+      "valor": 1800
+    },
+    {
+      "id": "Wf3PFPUvF0X5hCBuuLBC",
+      "tipo": "debito",
+      "forma": "PIX",
+      "criadoEm": 1796646571981,
+      "data": "2026-11-23",
+      "contaId": "c3",
+      "descricao": "Pagamento Coffe beak FEJA na sede Lions",
+      "valor": 231.75
+    },
+    {
+      "id": "Wf62fpGBcnttzCyhrmG1",
+      "contaId": "c3",
+      "descricao": "Repasse conta Lions caixinha Julho",
+      "valor": 1560,
+      "criadoEm": 1788274669589,
+      "tipo": "debito",
+      "data": "2026-08-04",
+      "forma": "Transferência"
+    },
+    {
+      "id": "WlFm5lKldlJjXzMlWnnH",
+      "descricao": "Pagamento boleto internet",
+      "criadoEm": 1788275678447,
+      "valor": 159.9,
+      "data": "2026-08-20",
+      "contaId": "c3",
+      "tipo": "debito",
+      "forma": "Boleto"
+    },
+    {
+      "id": "WpMnaUWZAFlRW9kQgscA",
+      "contaId": "c2",
+      "descricao": "Recebimento Savan Tecnologia",
+      "tipo": "credito",
+      "forma": "PIX",
+      "criadoEm": 1796651036543,
+      "valor": 500,
+      "data": "2026-11-23"
+    },
+    {
+      "id": "WqHOPkEj1fByE1Iu6UgW",
+      "descricao": "Pix entre contas Lions",
+      "criadoEm": 1790605242342,
+      "forma": "PIX",
+      "data": "2026-09-21",
+      "contaId": "c4",
+      "valor": 4000,
+      "tipo": "debito"
+    },
+    {
+      "id": "WuDNplHtJAssotcvTiXW",
+      "criadoEm": 1790605105338,
+      "valor": 237,
+      "tipo": "debito",
+      "contaId": "c4",
+      "forma": "Outro",
+      "descricao": "Tarifa",
+      "data": "2026-09-10"
+    },
+    {
+      "id": "WvvbjhzlG7ZbT0Sxx0iL",
+      "descricao": "Recebimento Natalia Franchetto",
+      "criadoEm": 1796651614136,
+      "tipo": "credito",
+      "valor": 1000,
+      "data": "2026-11-26",
+      "contaId": "c2",
+      "forma": "PIX"
+    },
+    {
+      "id": "X2ZegqB7e8oGMYvwW1C9",
+      "valor": 9350,
+      "tipo": "debito",
+      "contaId": "c1",
+      "data": "2026-09-08",
+      "forma": "PIX",
+      "descricao": "Pagamento cadeira especial 01/02",
+      "criadoEm": 1790278239307
+    },
+    {
+      "id": "X3m0GQqGh2PDba3RUwtE",
+      "tipo": "debito",
+      "criadoEm": 1784149248139,
+      "valor": 465,
+      "data": "2026-07-15",
+      "descricao": "Restituição Daniel Tecnoinjet",
+      "contaId": "c2",
+      "forma": "PIX"
+    },
+    {
+      "id": "X5SvCp7cWHcuGpj6vmhc",
+      "valor": 183.71,
+      "contaId": "c4",
+      "data": "2026-11-19",
+      "descricao": "Débito Saaej",
+      "forma": "Débito automático",
+      "tipo": "debito",
+      "criadoEm": 1796644451660
+    },
+    {
+      "id": "X7qY0mdtHeNeG4pHepFy",
+      "valor": 350,
+      "data": "2026-08-14",
+      "contaId": "c5",
+      "criadoEm": 1788285877534,
+      "forma": "PIX",
+      "tipo": "debito",
+      "descricao": "Pix Poliana Padula"
+    },
+    {
+      "id": "X8soJkE2t2LsLV6OTqLC",
+      "tipo": "debito",
+      "forma": "PIX",
+      "data": "2026-08-17",
+      "criadoEm": 1788282649526,
+      "descricao": "Pagamento doação cesta básica Saulo",
+      "valor": 185,
+      "contaId": "c1"
+    },
+    {
+      "id": "XGiqWr8X7NPJP033Mhwe",
+      "valor": 300,
+      "descricao": "Pagamento aluguel toalhas festival 21 de agosto",
+      "data": "2026-08-24",
+      "forma": "PIX",
+      "criadoEm": 1788275858453,
+      "contaId": "c3",
+      "tipo": "debito"
+    },
+    {
+      "id": "XHeno1toaxhJMa8WS1gZ",
+      "contaId": "c2",
+      "tipo": "credito",
+      "descricao": "Recebimento Refrigerar",
+      "criadoEm": 1796651975383,
+      "valor": 1000,
+      "data": "2026-11-30",
+      "forma": "PIX"
+    },
+    {
+      "id": "XKaDhWBMNOZ6BvAsybEt",
+      "forma": "PIX",
+      "data": "2026-10-26",
+      "criadoEm": 1793991093225,
+      "contaId": "c3",
+      "tipo": "debito",
+      "valor": 461.37,
+      "descricao": "Pagamento bebidas festiva crianças - complemento"
+    },
+    {
+      "id": "XMcJ911ZVfwpyw2BjMXa",
+      "criadoEm": 1790278969523,
+      "valor": 1794,
+      "data": "2026-09-10",
+      "contaId": "c2",
+      "forma": "PIX",
+      "descricao": "Recebimento Refrigerar",
+      "tipo": "credito"
+    },
+    {
+      "id": "XRH6b1TAGVlBd0vFB42Z",
+      "criadoEm": 1796827093366,
+      "tipo": "credito",
+      "forma": "PIX",
+      "descricao": "Recebimento Alicia Correia",
+      "contaId": "cmxg756k1",
+      "data": "2026-11-30",
+      "valor": 70
+    },
+    {
+      "id": "XTNiTMAR2lZyM9IF2Gx9",
+      "data": "2026-11-30",
+      "valor": 90,
+      "descricao": "Pagamento Juliano Brevigliero",
+      "criadoEm": 1796652711941,
+      "tipo": "debito",
+      "forma": "PIX",
+      "contaId": "c2"
+    },
+    {
+      "id": "XUClawlzY1bjhVmvBPAT",
+      "forma": "PIX",
+      "criadoEm": 1785868520013,
+      "data": "2026-07-27",
+      "descricao": "Pagamento entrada evento noite Italiana Lions",
+      "valor": 10119,
+      "contaId": "c2",
+      "tipo": "debito"
+    },
+    {
+      "id": "XWJrjMcGDUnALHUEVStG",
+      "descricao": "Recebimento Carlos Alberto Alves",
+      "valor": 1000,
+      "tipo": "credito",
+      "criadoEm": 1796651400504,
+      "contaId": "c2",
+      "forma": "PIX",
+      "data": "2026-11-24"
+    },
+    {
+      "id": "XgaKMV81jSiJRIuKCOIe",
+      "criadoEm": 1784835367821,
+      "contaId": "c2",
+      "valor": 1280.76,
+      "descricao": "Pagamento bebidas barraca quitute",
+      "data": "2026-07-23",
+      "forma": "PIX",
+      "tipo": "debito"
+    },
+    {
+      "id": "XkQkDkp4WUoKuJnEwgpO",
+      "descricao": "Pagamento gastos quitute Petty",
+      "forma": "PIX",
+      "criadoEm": 1784918558656,
+      "contaId": "c2",
+      "tipo": "debito",
+      "valor": 14457.29,
+      "data": "2026-07-24"
+    },
+    {
+      "id": "Xs2cn3lOuX1KKXaKd9kO",
+      "forma": "PIX",
+      "data": "2026-07-27",
+      "criadoEm": 1785866726090,
+      "contaId": "c3",
+      "descricao": "Recebimento Flavia Gagliardi Spechoto",
+      "tipo": "credito",
+      "valor": 100
+    },
+    {
+      "id": "XvZly6TTeddSaU01hQ1Z",
+      "data": "2026-11-03",
+      "valor": 700,
+      "contaId": "c3",
+      "tipo": "debito",
+      "forma": "Dinheiro",
+      "descricao": "Pagamento caixa reunião Out e Nov pago em dinheiro",
+      "criadoEm": 1796645254337
+    },
+    {
+      "id": "YDNcTp1rsLPUegsYV2EM",
+      "valor": 615,
+      "descricao": "Recebimento Lions",
+      "contaId": "c6",
+      "criadoEm": 1785870912836,
+      "data": "2026-07-24",
+      "forma": "PIX",
+      "tipo": "credito"
+    },
+    {
+      "id": "YGlLyd73qTADtO7gfsDk",
+      "contaId": "c2",
+      "forma": "PIX",
+      "tipo": "debito",
+      "descricao": "Pagamento temperos churrasco quitute",
+      "criadoEm": 1784918799410,
+      "valor": 129,
+      "data": "2026-07-24"
+    },
+    {
+      "id": "YJ8TxpHlpbvOKxacSgHb",
+      "data": "2026-07-03",
+      "valor": 100,
+      "descricao": "Recebimento Luciano Amorin Bianco",
+      "contaId": "c2",
+      "forma": "PIX",
+      "tipo": "credito",
+      "criadoEm": 1784148732231
+    },
+    {
+      "id": "YNnaq1E6313NzwsLDjKS",
+      "valor": 2400,
+      "contaId": "c4",
+      "tipo": "credito",
+      "forma": "PIX",
+      "criadoEm": 1790604984194,
+      "descricao": "Recebimento Oxiquimica",
+      "data": "2026-09-03"
+    },
+    {
+      "id": "YeVBDCaOVKPYS4VY6w0M",
+      "contaId": "c3",
+      "valor": 445,
+      "data": "2026-08-19",
+      "forma": "PIX",
+      "criadoEm": 1788275489601,
+      "descricao": "Recebimento pix Tecnoinjet",
+      "tipo": "credito"
+    },
+    {
+      "id": "YmM7iIPqjczGtftMEeOr",
+      "contaId": "c4",
+      "descricao": "Tarifa pix",
+      "criadoEm": 1785875117861,
+      "valor": 9.9,
+      "tipo": "debito",
+      "forma": "Outro",
+      "data": "2026-08-03"
+    },
+    {
+      "id": "YsI40cUlVj1mcf5vXxTJ",
+      "contaId": "c3",
+      "tipo": "debito",
+      "valor": 1794,
+      "criadoEm": 1790189757224,
+      "forma": "Transferência",
+      "data": "2026-09-21",
+      "descricao": "Transferência entre contas Lions"
+    },
+    {
+      "id": "Z5NXx0zBBmx88afKL0Nq",
+      "contaId": "c3",
+      "tipo": "debito",
+      "valor": 500,
+      "descricao": "Pagamento aluguel estacionamento",
+      "data": "2026-10-13",
+      "criadoEm": 1793990508377,
+      "forma": "PIX"
+    },
+    {
+      "id": "Z7PEiy25c4TxGBgZR7l2",
+      "valor": 60,
+      "data": "2026-08-11",
+      "forma": "PIX",
+      "criadoEm": 1788285777357,
+      "descricao": "Recebimento pix",
+      "tipo": "credito",
+      "contaId": "c5"
+    },
+    {
+      "id": "ZChNvDbz1ayhQIUXfXKB",
+      "forma": "PIX",
+      "contaId": "c2",
+      "tipo": "credito",
+      "valor": 2000,
+      "descricao": "Recebimento Tecnoinjet",
+      "data": "2026-11-30",
+      "criadoEm": 1796652810506
+    },
+    {
+      "id": "ZCmCWjUutquRfsJkEfEw",
+      "tipo": "credito",
+      "descricao": "Recebimento Lucas Rodrigues",
+      "contaId": "cmxg756k1",
+      "criadoEm": 1796826501685,
+      "forma": "PIX",
+      "data": "2026-11-26",
+      "valor": 350
+    },
+    {
+      "id": "ZQYQ9kMJNlHAf2U1dzv1",
+      "contaId": "c3",
+      "valor": 9270,
+      "descricao": "Pagamento festiva visita governador",
+      "data": "2026-09-28",
+      "criadoEm": 1790626361345,
+      "forma": "PIX",
+      "tipo": "debito"
+    },
+    {
+      "id": "ZSUvi9jp96zROUFDkYxH",
+      "forma": "Boleto",
+      "tipo": "credito",
+      "criadoEm": 1793990678216,
+      "contaId": "c3",
+      "valor": 3950,
+      "descricao": "Recebimento de boleto",
+      "data": "2026-10-14"
+    },
+    {
+      "id": "ZTEeKlFQv3ECzLDKbVAa",
+      "criadoEm": 1793992004536,
+      "tipo": "credito",
+      "forma": "PIX",
+      "descricao": "Recebimento pix variados",
+      "contaId": "c5",
+      "data": "2026-10-15",
+      "valor": 740
+    },
+    {
+      "id": "ZVgNKBgiU2fJLDC0Rhm3",
+      "contaId": "c2",
+      "valor": 33355.23,
+      "tipo": "credito",
+      "descricao": "Repasse PagBank",
+      "forma": "PIX",
+      "criadoEm": 1784834951420,
+      "data": "2026-07-22"
+    },
+    {
+      "id": "ZYXdAcKyMe0n2aXMKmU4",
+      "forma": "Outro",
+      "descricao": "Tarifa",
+      "data": "2026-09-24",
+      "contaId": "c5",
+      "valor": 9.9,
+      "criadoEm": 1790626698778,
+      "tipo": "debito"
+    },
+    {
+      "id": "Za9PPSf6aaHxAPWBtEFH",
+      "criadoEm": 1793991663646,
+      "forma": "Outro",
+      "tipo": "debito",
+      "descricao": "Tarifa Cesta",
+      "contaId": "c1",
+      "valor": 29,
+      "data": "2026-10-13"
+    },
+    {
+      "id": "Ze67BcYCkaYijUgQrnQ7",
+      "contaId": "cmxg756k1",
+      "tipo": "credito",
+      "descricao": "Recebimento Alicia Correia",
+      "criadoEm": 1796826801504,
+      "valor": 350,
+      "data": "2026-11-30",
+      "forma": "PIX"
+    },
+    {
+      "id": "Zlaf2aVyFRRrvhG5nJi9",
+      "contaId": "c2",
+      "tipo": "credito",
+      "criadoEm": 1790278856839,
+      "valor": 5382,
+      "descricao": "Recebimento Carlos Leonardo",
+      "forma": "PIX",
+      "data": "2026-09-09"
+    },
+    {
+      "id": "ZlkW6314dQCcwcTkdX9p",
+      "tipo": "debito",
+      "descricao": "Transferência caixinha novembro",
+      "forma": "PIX",
+      "data": "2026-11-30",
+      "criadoEm": 1796647165210,
+      "contaId": "c3",
+      "valor": 1440
+    },
+    {
+      "id": "Zrd6C5sejyKOf7RSiBun",
+      "data": "2026-11-30",
+      "contaId": "c2",
+      "valor": 570,
+      "criadoEm": 1796653008854,
+      "tipo": "debito",
+      "forma": "PIX",
+      "descricao": "Pagamento temperos porco a paraguaia"
+    },
+    {
+      "id": "a5BpwDLTCLirfDIt8P5K",
+      "valor": 1335,
+      "tipo": "credito",
+      "contaId": "c3",
+      "descricao": "Recebimento boleto",
+      "data": "2026-08-17",
+      "forma": "Boleto",
+      "criadoEm": 1788275288188
+    },
+    {
+      "id": "a61oZkPTd9O24oBjTKap",
+      "valor": 460,
+      "data": "2026-07-21",
+      "descricao": "Pagamento cebola quitute",
+      "contaId": "c2",
+      "criadoEm": 1784659574748,
+      "forma": "PIX",
+      "tipo": "debito"
+    },
+    {
+      "id": "a7maHVqbWFd87TtzCeo5",
+      "tipo": "credito",
+      "forma": "PIX",
+      "contaId": "c5",
+      "data": "2026-10-28",
+      "valor": 6270.01,
+      "descricao": "Recebimento pix variados",
+      "criadoEm": 1793992372344
+    },
+    {
+      "id": "aCDQHUnmfxarL3iT7wLp",
+      "contaId": "c4",
+      "tipo": "debito",
+      "valor": 159.23,
+      "data": "2026-10-20",
+      "descricao": "Débito SAAEJ",
+      "criadoEm": 1793992643420,
+      "forma": "Débito automático"
+    },
+    {
+      "id": "aIVTKZ0PfNOm6nGcCZ7p",
+      "criadoEm": 1784834993719,
+      "tipo": "debito",
+      "valor": 250,
+      "contaId": "c2",
+      "descricao": "Pagamento churrasco funcionários quitute em dinheiro",
+      "data": "2026-07-22",
+      "forma": "PIX"
+    },
+    {
+      "id": "aKv6F6FjZMAtQZfFt1mw",
+      "tipo": "debito",
+      "contaId": "c2",
+      "descricao": "Pagamento Martin Francisco",
+      "valor": 1485,
+      "data": "2026-09-14",
+      "forma": "PIX",
+      "criadoEm": 1790279802522
+    },
+    {
+      "id": "aOJjK8aUE6AIIQzYVS7N",
+      "forma": "Outro",
+      "criadoEm": 1793910378568,
+      "descricao": "Tarifa cesta",
+      "data": "2026-10-13",
+      "valor": 29,
+      "tipo": "debito",
+      "contaId": "c2"
+    },
+    {
+      "id": "aZsfaChrHFaRNaELhTdc",
+      "tipo": "debito",
+      "valor": 1886.35,
+      "contaId": "c2",
+      "data": "2026-07-15",
+      "criadoEm": 1784149269335,
+      "descricao": "Reembolso Jose Ferrari",
+      "forma": "PIX"
+    },
+    {
+      "id": "aeJxQTQPLosWKWf0tw9w",
+      "tipo": "debito",
+      "valor": 280.03,
+      "criadoEm": 1793990572811,
+      "data": "2026-10-13",
+      "descricao": "Pagamento Petty NFs 816188 e 817325",
+      "contaId": "c3",
+      "forma": "PIX"
+    },
+    {
+      "id": "alMCf1E0XuI3QmeESfdq",
+      "contaId": "c5",
+      "valor": 650,
+      "data": "2026-09-18",
+      "descricao": "Pix entre contas Lions",
+      "forma": "PIX",
+      "tipo": "credito",
+      "criadoEm": 1790605858983
+    },
+    {
+      "id": "aoMyNB7PmXRQ1o1AKbsE",
+      "contaId": "c3",
+      "valor": 400,
+      "tipo": "debito",
+      "criadoEm": 1784307345451,
+      "descricao": "Pagamento floricultura",
+      "forma": "PIX",
+      "data": "2026-07-15"
+    },
+    {
+      "id": "aqEldunK2NIamC8pknNV",
+      "data": "2026-09-14",
+      "forma": "PIX",
+      "contaId": "c2",
+      "tipo": "credito",
+      "valor": 300,
+      "descricao": "Recebimento Neolaser Personal",
+      "criadoEm": 1790279395722
+    },
+    {
+      "id": "as4gJlDrtimuXHUHovUD",
+      "criadoEm": 1793990879855,
+      "data": "2026-10-22",
+      "contaId": "c3",
+      "forma": "Boleto",
+      "descricao": "Recebimento de boleto",
+      "tipo": "credito",
+      "valor": 395
+    },
+    {
+      "id": "asOTBsEUSszzsyDsK1lR",
+      "contaId": "c2",
+      "tipo": "credito",
+      "valor": 700,
+      "descricao": "Recebimento Marcos Antonio Label",
+      "forma": "PIX",
+      "criadoEm": 1796652225202,
+      "data": "2026-11-30"
+    },
+    {
+      "id": "au8inItsYJh9tAXO7VyB",
+      "contaId": "c3",
+      "valor": 465,
+      "data": "2026-09-18",
+      "forma": "Boleto",
+      "criadoEm": 1790189591983,
+      "tipo": "credito",
+      "descricao": "Recebimento de boleto"
+    },
+    {
+      "id": "azs1dDVVop2UkoDiIJkj",
+      "tipo": "credito",
+      "descricao": "Recebimento Adriano de Carvalho",
+      "contaId": "c2",
+      "valor": 237,
+      "data": "2026-07-27",
+      "criadoEm": 1785868370901,
+      "forma": "PIX"
+    },
+    {
+      "id": "b9VWtmEGV6D3x4GpOFhc",
+      "criadoEm": 1793990652437,
+      "valor": 157.14,
+      "tipo": "debito",
+      "contaId": "c3",
+      "descricao": "Tarifa cobrança de títulos",
+      "forma": "Outro",
+      "data": "2026-10-13"
+    },
+    {
+      "id": "bFq8U2L7ZhqbH6BzQ9dQ",
+      "contaId": "c3",
+      "forma": "Boleto",
+      "tipo": "debito",
+      "criadoEm": 1784834615698,
+      "valor": 1044,
+      "descricao": "Pagamento de boleto Mútua Julho 2027",
+      "data": "2026-07-23"
+    },
+    {
+      "id": "bYSPcnHoOaIhfm4je701",
+      "data": "2026-08-12",
+      "forma": "PIX",
+      "tipo": "debito",
+      "criadoEm": 1788282467730,
+      "valor": 2000,
+      "descricao": "Pagamento doação prótese (entrada)",
+      "contaId": "c1"
+    },
+    {
+      "id": "bYou4ZGnVw9yA1BIH0iF",
+      "contaId": "c5",
+      "valor": 740,
+      "tipo": "credito",
+      "descricao": "Recebimento pix variados",
+      "forma": "PIX",
+      "data": "2026-10-29",
+      "criadoEm": 1793992399045
+    },
+    {
+      "id": "bc2gKwoefcBFLdmnrsx2",
+      "valor": 210,
+      "contaId": "c3",
+      "data": "2026-07-27",
+      "forma": "PIX",
+      "criadoEm": 1785866960747,
+      "descricao": "Pagamento rifa Melvin Jones Convenção Lions",
+      "tipo": "debito"
+    },
+    {
+      "id": "bso0cI4WZiBDPC6Q1toP",
+      "descricao": "Débito CPFL",
+      "criadoEm": 1793990051899,
+      "tipo": "debito",
+      "forma": "Débito automático",
+      "contaId": "c3",
+      "data": "2026-10-07",
+      "valor": 515.7
+    },
+    {
+      "id": "bum8VCHqKxek8VptAOgx",
+      "data": "2026-09-21",
+      "criadoEm": 1790280128306,
+      "valor": 2300,
+      "contaId": "c2",
+      "descricao": "Recebimento Sandro Carvalho",
+      "tipo": "credito",
+      "forma": "PIX"
+    },
+    {
+      "id": "c9W4k0HQ015ZQb0N0PB3",
+      "descricao": "Pagamento doação mussarela São Roque",
+      "tipo": "debito",
+      "contaId": "c1",
+      "forma": "PIX",
+      "data": "2026-09-24",
+      "criadoEm": 1790626529410,
+      "valor": 312.43
+    },
+    {
+      "id": "cJd95Mgw5qkfQgJKbIZH",
+      "descricao": "Repasse presente DM",
+      "criadoEm": 1785875892927,
+      "forma": "PIX",
+      "data": "2026-07-06",
+      "tipo": "debito",
+      "valor": 350,
+      "contaId": "c5"
+    },
+    {
+      "id": "cP3u25oYLirUKMiPjCU9",
+      "data": "2026-11-27",
+      "forma": "PIX",
+      "criadoEm": 1796826559831,
+      "valor": 350,
+      "contaId": "cmxg756k1",
+      "tipo": "credito",
+      "descricao": "Recebimento Corina Peixinho"
+    },
+    {
+      "id": "cW13kmpjNC8vRF86tPmx",
+      "forma": "PIX",
+      "tipo": "debito",
+      "contaId": "c3",
+      "criadoEm": 1788275898538,
+      "valor": 140,
+      "data": "2026-08-24",
+      "descricao": "Pagamento festival 21 de agosto"
+    },
+    {
+      "id": "cXz9TcnGN0WxOmW6S0Nd",
+      "tipo": "credito",
+      "forma": "PIX",
+      "criadoEm": 1796652352212,
+      "data": "2026-11-30",
+      "descricao": "Recebimento Leandro Jose",
+      "contaId": "c2",
+      "valor": 100
+    },
+    {
+      "id": "cozbbf3wj6afjTFZlrnV",
+      "criadoEm": 1790605161935,
+      "valor": 280,
+      "data": "2026-09-18",
+      "contaId": "c4",
+      "descricao": "Pagamento Valdelina Biazzotti",
+      "tipo": "debito",
+      "forma": "PIX"
+    },
+    {
+      "id": "cpl1uKP4pIoNM2iefBp8",
+      "descricao": "Pagamento bolo visita governador",
+      "criadoEm": 1790625927320,
+      "valor": 105,
+      "tipo": "debito",
+      "contaId": "c3",
+      "forma": "PIX",
+      "data": "2026-09-24"
+    },
+    {
+      "id": "csiDQ6wYzvrOhoJYJUPs",
+      "descricao": "Pagamento Sistel",
+      "valor": 159.9,
+      "data": "2026-10-13",
+      "criadoEm": 1793990351476,
+      "forma": "Boleto",
+      "contaId": "c3",
+      "tipo": "debito"
+    },
+    {
+      "id": "cxNB5OmJudKbVFg6cPzN",
+      "contaId": "c2",
+      "descricao": "Recebimento Ciro Mendes Sitta",
+      "criadoEm": 1784148555456,
+      "valor": 100,
+      "tipo": "credito",
+      "forma": "PIX",
+      "data": "2026-07-03"
+    },
+    {
+      "id": "cxX5GxZde5GexLwBbil3",
+      "descricao": "Recebimento Suhail Sallum",
+      "criadoEm": 1796651893265,
+      "forma": "PIX",
+      "data": "2026-11-27",
+      "valor": 100,
+      "contaId": "c2",
+      "tipo": "credito"
+    },
+    {
+      "id": "d06YcwNm2FaiIYJ0BMcZ",
+      "descricao": "Pagamento carnes quitute",
+      "criadoEm": 1784918452524,
+      "tipo": "debito",
+      "valor": 30386.09,
+      "data": "2026-07-24",
+      "forma": "PIX",
+      "contaId": "c2"
+    },
+    {
+      "id": "d2LdYIHJ6pnnpsr1a5ZZ",
+      "forma": "Boleto",
+      "data": "2026-09-17",
+      "descricao": "Recebimento de boleto",
+      "valor": 465,
+      "criadoEm": 1790189572840,
+      "tipo": "credito",
+      "contaId": "c3"
+    },
+    {
+      "id": "dBwq9jg1mKUaUhxjfxHY",
+      "contaId": "c2",
+      "valor": 1000,
+      "data": "2026-11-30",
+      "criadoEm": 1796652091145,
+      "tipo": "credito",
+      "descricao": "Recebimento Alexandre Sallum",
+      "forma": "PIX"
+    },
+    {
+      "id": "dU0xNEQhNnfj2CpUanSM",
+      "descricao": "Débito CPFL",
+      "criadoEm": 1790189303952,
+      "data": "2026-09-11",
+      "valor": 204.11,
+      "contaId": "c3",
+      "tipo": "debito",
+      "forma": "Débito automático"
+    },
+    {
+      "id": "dZuRluV69235W2EBfCmf",
+      "descricao": "Recebimento Juliano B. Lazaretti",
+      "tipo": "credito",
+      "criadoEm": 1785866478135,
+      "forma": "PIX",
+      "contaId": "c3",
+      "data": "2026-07-27",
+      "valor": 100
+    },
+    {
+      "id": "dfq1thPx1S7JNqCBXnJQ",
+      "valor": 788.12,
+      "descricao": "Pagamento material de limpeza Petty",
+      "contaId": "c3",
+      "data": "2026-09-24",
+      "criadoEm": 1790626034576,
+      "forma": "PIX",
+      "tipo": "debito"
+    },
+    {
+      "id": "dgFwNNTKgeIeREGoYT9A",
+      "criadoEm": 1796826693767,
+      "tipo": "credito",
+      "forma": "PIX",
+      "descricao": "Recebimento Luciano Gaspardo",
+      "data": "2026-11-27",
+      "valor": 350,
+      "contaId": "cmxg756k1"
+    },
+    {
+      "id": "dmhSCp9IEqJ6GKJVWCxc",
+      "forma": "PIX",
+      "criadoEm": 1788275516373,
+      "tipo": "credito",
+      "valor": 445,
+      "descricao": "Recebimento pix Mateus Gonçalves",
+      "data": "2026-08-19",
+      "contaId": "c3"
+    },
+    {
+      "id": "dqPHN53p9Q0dD5ZRy8vB",
+      "forma": "PIX",
+      "criadoEm": 1784147760037,
+      "data": "2026-07-01",
+      "descricao": "Recebimento Antonio Carlos Ijanc",
+      "valor": 100,
+      "contaId": "c2",
+      "tipo": "credito"
+    },
+    {
+      "id": "dqxEix1x5IUKHdsunnxn",
+      "descricao": "Recebimento Wladmir Morgatto",
+      "valor": 100,
+      "contaId": "c2",
+      "tipo": "credito",
+      "criadoEm": 1784148692396,
+      "forma": "PIX",
+      "data": "2026-07-03"
+    },
+    {
+      "id": "dxiNI6Y2mshwH5TEakH6",
+      "data": "2026-09-01",
+      "forma": "Boleto",
+      "criadoEm": 1790604914361,
+      "descricao": "Pagamento Allians Seguros",
+      "tipo": "debito",
+      "valor": 895.37,
+      "contaId": "c4"
+    },
+    {
+      "id": "e14kHut9UpoH6fMHaxYb",
+      "tipo": "debito",
+      "forma": "PIX",
+      "descricao": "Pagamento segurança reunião administrativa",
+      "data": "2026-10-09",
+      "contaId": "c3",
+      "valor": 140,
+      "criadoEm": 1793990228530
+    },
+    {
+      "id": "e6h6Ka5uA8yIxwa65eOm",
+      "tipo": "credito",
+      "criadoEm": 1790278795887,
+      "valor": 300,
+      "data": "2026-09-08",
+      "descricao": "Recebimento pix João Antonio Real",
+      "contaId": "c2",
+      "forma": "PIX"
+    },
+    {
+      "id": "eEBDffUpC3leAnT0rpK5",
+      "contaId": "c2",
+      "tipo": "debito",
+      "valor": 500,
+      "criadoEm": 1784835342879,
+      "descricao": "Pagamento mídia social fotógrafa",
+      "data": "2026-07-23",
+      "forma": "PIX"
+    },
+    {
+      "id": "eLhGSrMDc3mPtXJjc4ok",
+      "criadoEm": 1784835235831,
+      "tipo": "debito",
+      "forma": "Boleto",
+      "descricao": "Pagamento picanha quitute entrega 10/07",
+      "data": "2026-07-23",
+      "valor": 8726.31,
+      "contaId": "c2"
+    },
+    {
+      "id": "eNZ1C9jfEZ3lKrDUTuOu",
+      "descricao": "Recebimento Jose Francisco",
+      "contaId": "c2",
+      "tipo": "credito",
+      "forma": "PIX",
+      "criadoEm": 1784148751986,
+      "data": "2026-07-06",
+      "valor": 100
+    },
+    {
+      "id": "eSLk9P6vpCUmUU5lwCwZ",
+      "valor": 1005.7,
+      "data": "2026-09-21",
+      "criadoEm": 1790278335926,
+      "contaId": "c1",
+      "forma": "PIX",
+      "descricao": "Doações linguiça para 2 instituições",
+      "tipo": "debito"
+    },
+    {
+      "id": "eYe5R0X77AD6fEuLgIqY",
+      "tipo": "debito",
+      "descricao": "Débito automático CPFL",
+      "forma": "Débito automático",
+      "data": "2026-11-11",
+      "criadoEm": 1796645761562,
+      "contaId": "c3",
+      "valor": 214.8
+    },
+    {
+      "id": "eb1AUfAPX2qZhNE7A3Tp",
+      "forma": "Dinheiro",
+      "tipo": "credito",
+      "contaId": "c2",
+      "criadoEm": 1784659546800,
+      "data": "2026-07-20",
+      "valor": 40441,
+      "descricao": "Depósito dinheiro Lions"
+    },
+    {
+      "id": "eiKLAkjp0xNgjM780MM9",
+      "data": "2026-08-06",
+      "valor": 154.23,
+      "tipo": "debito",
+      "criadoEm": 1788274777075,
+      "forma": "Outro",
+      "contaId": "c3",
+      "descricao": "Tarifa"
+    },
+    {
+      "id": "el7jBEflc4TMBiMXhOyi",
+      "valor": 5,
+      "descricao": "Tarifa",
+      "data": "2026-09-22",
+      "forma": "Outro",
+      "criadoEm": 1790189858276,
+      "contaId": "c3",
+      "tipo": "debito"
+    },
+    {
+      "id": "ewhhJTH8n0wstEdcW3ws",
+      "data": "2026-09-14",
+      "forma": "PIX",
+      "contaId": "c2",
+      "descricao": "Pagamento Ana Claudia Vitorino",
+      "criadoEm": 1790279897456,
+      "tipo": "debito",
+      "valor": 1663.13
+    },
+    {
+      "id": "fEIigDOmFJgbatQWAaFl",
+      "data": "2026-10-26",
+      "criadoEm": 1793991181450,
+      "forma": "PIX",
+      "tipo": "debito",
+      "valor": 6580,
+      "descricao": "Pagamento comidas festiva crianças",
+      "contaId": "c3"
+    },
+    {
+      "id": "fFs21ePTQRKPPi6N1OVq",
+      "tipo": "debito",
+      "contaId": "c1",
+      "forma": "PIX",
+      "descricao": "Pagamento cesta solidária São Judas e embalagens",
+      "data": "2026-11-30",
+      "valor": 532.89,
+      "criadoEm": 1796648692907
+    },
+    {
+      "id": "fFslbFB6IxIOZE0BaRCG",
+      "tipo": "credito",
+      "descricao": "Recebimento Marcus Giuliano",
+      "valor": 100,
+      "criadoEm": 1796652556790,
+      "contaId": "c2",
+      "data": "2026-11-30",
+      "forma": "PIX"
+    },
+    {
+      "id": "fRzcQEFDBc0Tw1w3texn",
+      "forma": "PIX",
+      "descricao": "Recebimento Nelson Aparecido",
+      "data": "2026-07-01",
+      "contaId": "c2",
+      "criadoEm": 1784147838405,
+      "valor": 100,
+      "tipo": "credito"
+    },
+    {
+      "id": "fW2ZfHTimCMtbBsSu5JO",
+      "tipo": "debito",
+      "contaId": "c3",
+      "forma": "PIX",
+      "data": "2026-09-18",
+      "criadoEm": 1790189616958,
+      "valor": 174.95,
+      "descricao": "Pagamento presente Governadora"
+    },
+    {
+      "id": "fd2wfmSIXuq7Xy3SoH8n",
+      "valor": 100,
+      "descricao": "Recebimento Mateus Goncalves",
+      "data": "2026-07-02",
+      "forma": "PIX",
+      "criadoEm": 1784148332659,
+      "contaId": "c2",
+      "tipo": "credito"
+    },
+    {
+      "id": "ff2PeiB8a6t1JB0jQt4r",
+      "data": "2026-07-06",
+      "forma": "PIX",
+      "descricao": "Recebimento Rafaela Priscila",
+      "contaId": "c2",
+      "criadoEm": 1784148872367,
+      "tipo": "credito",
+      "valor": 100
+    },
+    {
+      "id": "flAReMaGzyAnrbELxZcM",
+      "forma": "PIX",
+      "contaId": "c2",
+      "descricao": "Recebimento Marcelo Ottoni Amaral",
+      "criadoEm": 1796651700946,
+      "data": "2026-11-26",
+      "valor": 1000,
+      "tipo": "credito"
+    },
+    {
+      "id": "fni7TJc9mc1XItzM9Kpn",
+      "data": "2026-07-20",
+      "contaId": "c4",
+      "descricao": "Débito SAAEJ",
+      "valor": 73.76,
+      "criadoEm": 1785874897404,
+      "tipo": "debito",
+      "forma": "Débito automático"
+    },
+    {
+      "id": "g0wkouiVdQjERxf3RieZ",
+      "tipo": "credito",
+      "contaId": "c3",
+      "forma": "PIX",
+      "descricao": "Recebimento Brendo Rafael da Silva",
+      "data": "2026-07-31",
+      "criadoEm": 1785867162305,
+      "valor": 1
+    },
+    {
+      "id": "g9YO60ebhqpOUzpxCJLc",
+      "tipo": "credito",
+      "descricao": "Pix entre contas Lions",
+      "forma": "PIX",
+      "criadoEm": 1790278166359,
+      "data": "2026-09-02",
+      "valor": 4738.38,
+      "contaId": "c1"
+    },
+    {
+      "id": "gCiCsrtO7GBf6N4pBzX7",
+      "criadoEm": 1790279330671,
+      "tipo": "credito",
+      "valor": 1794,
+      "descricao": "Recebimento Carlos Alberto Alves",
+      "contaId": "c2",
+      "data": "2026-09-14",
+      "forma": "PIX"
+    },
+    {
+      "id": "gJsjNPgnrS88FEZFo1Q2",
+      "descricao": "Pagamento reunião DDMM 04/11 e Adm 06/11",
+      "forma": "PIX",
+      "criadoEm": 1796645409076,
+      "data": "2026-11-06",
+      "valor": 260,
+      "tipo": "debito",
+      "contaId": "c3"
+    },
+    {
+      "id": "gMLLTk7adULqsjcmxjV2",
+      "tipo": "credito",
+      "descricao": "Recebimento pix Lions",
+      "forma": "PIX",
+      "data": "2026-08-28",
+      "contaId": "c2",
+      "criadoEm": 1788283656362,
+      "valor": 500
+    },
+    {
+      "id": "gY7AFJGKbt716xS2TvKT",
+      "forma": "Boleto",
+      "data": "2026-10-23",
+      "contaId": "c3",
+      "criadoEm": 1793990907964,
+      "valor": 57.49,
+      "descricao": "Pagamento Darf",
+      "tipo": "debito"
+    },
+    {
+      "id": "ggzFC8EQaAyTHI9tZKMG",
+      "contaId": "c3",
+      "criadoEm": 1788275271245,
+      "valor": 385,
+      "tipo": "credito",
+      "descricao": "Recebimento boleto",
+      "data": "2026-08-14",
+      "forma": "Boleto"
+    },
+    {
+      "id": "ghTVhMszkmNQC21OGQug",
+      "contaId": "c6",
+      "data": "2026-09-18",
+      "valor": 216,
+      "criadoEm": 1790604701463,
+      "tipo": "debito",
+      "descricao": "Pagamento Miguel Francisco Oliveira",
+      "forma": "PIX"
+    },
+    {
+      "id": "gmoo6CJ3skPfTRKZvpaZ",
+      "tipo": "credito",
+      "forma": "PIX",
+      "data": "2026-08-11",
+      "descricao": "Recebimento pix",
+      "contaId": "c5",
+      "criadoEm": 1788285750161,
+      "valor": 30
+    },
+    {
+      "id": "gnWpnjlckJtZSVBa2jop",
+      "valor": 50,
+      "criadoEm": 1793990190522,
+      "data": "2026-10-07",
+      "forma": "PIX",
+      "descricao": "Pagamento honorários Setembro",
+      "contaId": "c3",
+      "tipo": "debito"
+    },
+    {
+      "id": "gqPYmBNzFDEvUIcYvrbC",
+      "forma": "PIX",
+      "tipo": "debito",
+      "contaId": "c1",
+      "descricao": "Pagamento doação carne Caridade e Fé",
+      "criadoEm": 1788282507966,
+      "valor": 250,
+      "data": "2026-08-14"
+    },
+    {
+      "id": "h5Qg6TRp9DphQ5UeNSH2",
+      "tipo": "credito",
+      "descricao": "Recebimento Andre Luis Lopes",
+      "forma": "PIX",
+      "contaId": "c2",
+      "criadoEm": 1790280030093,
+      "data": "2026-09-15",
+      "valor": 1794
+    },
+    {
+      "id": "hLPZHjFPYYvroxCT9HwX",
+      "contaId": "c4",
+      "data": "2026-09-04",
+      "valor": 800,
+      "descricao": "Pagamento Elaine Cristina Felipe",
+      "tipo": "debito",
+      "forma": "PIX",
+      "criadoEm": 1790605057366
+    },
+    {
+      "id": "hLniUDdOZCODSZSUWvaW",
+      "forma": "Boleto",
+      "data": "2026-11-12",
+      "contaId": "c3",
+      "tipo": "credito",
+      "valor": 447,
+      "criadoEm": 1796645845596,
+      "descricao": "Recebimento de boleto"
+    },
+    {
+      "id": "hQZWWnRvXzSTIhsS9xes",
+      "criadoEm": 1793991612550,
+      "tipo": "debito",
+      "forma": "PIX",
+      "descricao": "Pagamento brinquedo escola Nobre Rosa Luciano",
+      "valor": 830,
+      "data": "2026-10-07",
+      "contaId": "c1"
+    },
+    {
+      "id": "hT07iSc9eegbOBBCQXhJ",
+      "data": "2026-07-22",
+      "valor": 4720,
+      "criadoEm": 1784835033132,
+      "tipo": "debito",
+      "contaId": "c2",
+      "forma": "PIX",
+      "descricao": "Pagamento lanches quitute"
+    },
+    {
+      "id": "hb5GZgPoMYZl69V3CI8O",
+      "valor": 400,
+      "data": "2026-09-14",
+      "forma": "PIX",
+      "criadoEm": 1790279926558,
+      "descricao": "Pagamento Livia Araujo",
+      "tipo": "debito",
+      "contaId": "c2"
+    },
+    {
+      "id": "hbYeX2pNCfy02dEKUVD9",
+      "tipo": "debito",
+      "forma": "PIX",
+      "contaId": "c2",
+      "valor": 16800,
+      "data": "2026-07-22",
+      "descricao": "Pagamento batatas quitute",
+      "criadoEm": 1784834809029
+    },
+    {
+      "id": "hfxCPZPPhI4lBTNyaP2E",
+      "forma": "PIX",
+      "descricao": "Recebimento Realiza Negocios",
+      "tipo": "credito",
+      "criadoEm": 1796650797310,
+      "valor": 500,
+      "data": "2026-11-18",
+      "contaId": "c2"
+    },
+    {
+      "id": "hi0NlX1LFjOO4De7CPye",
+      "forma": "Transferência",
+      "criadoEm": 1788283428167,
+      "data": "2026-08-04",
+      "valor": 1018.4,
+      "descricao": "Transferência entre contas Lions",
+      "tipo": "debito",
+      "contaId": "c2"
+    },
+    {
+      "id": "hmMayqWoAS4MES4DAYBf",
+      "forma": "Outro",
+      "criadoEm": 1796648643037,
+      "data": "2026-11-23",
+      "contaId": "c1",
+      "valor": 50000,
+      "tipo": "debito",
+      "descricao": "Aplicação financeira"
+    },
+    {
+      "id": "hmbGxc4d5Sg4TDiVSizp",
+      "descricao": "Recebimento de boleto",
+      "contaId": "c3",
+      "criadoEm": 1790188496388,
+      "tipo": "credito",
+      "forma": "Boleto",
+      "data": "2026-09-01",
+      "valor": 415
+    },
+    {
+      "id": "hoUQTAdtvBSJznXC4OIV",
+      "criadoEm": 1796651062330,
+      "valor": 1000,
+      "data": "2026-11-23",
+      "descricao": "Recebimento Eldino Zeli",
+      "forma": "PIX",
+      "tipo": "credito",
+      "contaId": "c2"
+    },
+    {
+      "id": "hsaSWIIXLBQLEc4tc0Hq",
+      "contaId": "c5",
+      "criadoEm": 1790605998619,
+      "valor": 36000,
+      "data": "2026-09-23",
+      "descricao": "Pix entre contas Lions",
+      "tipo": "debito",
+      "forma": "PIX"
+    },
+    {
+      "id": "hslybaepn6LvikYy5MRJ",
+      "data": "2026-09-04",
+      "contaId": "c3",
+      "valor": 1290,
+      "tipo": "debito",
+      "forma": "PIX",
+      "criadoEm": 1790189057438,
+      "descricao": "Pagamento jantar comitê consultivo"
+    },
+    {
+      "id": "huAMFXpD1HaMviwhIqRj",
+      "descricao": "Saldo vendas bolacha quitute",
+      "forma": "PIX",
+      "criadoEm": 1784918920562,
+      "tipo": "debito",
+      "valor": 615,
+      "contaId": "c2",
+      "data": "2026-07-24"
+    },
+    {
+      "id": "hviusMs8FlivxQw22amg",
+      "forma": "PIX",
+      "data": "2026-09-11",
+      "descricao": "Recebimento pix",
+      "valor": 1794,
+      "criadoEm": 1790605131542,
+      "tipo": "credito",
+      "contaId": "c4"
+    },
+    {
+      "id": "hvx5XyAioUF9ZSVkW7PX",
+      "contaId": "c2",
+      "tipo": "credito",
+      "forma": "PIX",
+      "descricao": "Recebimento Marcus Giuliano",
+      "criadoEm": 1796652285519,
+      "valor": 1000,
+      "data": "2026-11-30"
+    },
+    {
+      "id": "i3Gs4NAqioyMqBd2f3VV",
+      "contaId": "c5",
+      "criadoEm": 1790605836304,
+      "valor": 9350,
+      "tipo": "debito",
+      "descricao": "Pagamento Cavenaghi Industria",
+      "data": "2026-09-18",
+      "forma": "Boleto"
+    },
+    {
+      "id": "iDNj5FRvEP9AIKcWkY44",
+      "contaId": "c3",
+      "valor": 714,
+      "descricao": "Pagamento boleto Mútua",
+      "criadoEm": 1796646923894,
+      "data": "2026-11-30",
+      "forma": "Boleto",
+      "tipo": "debito"
+    },
+    {
+      "id": "iQMFd9iVqPGPIfx3PzTr",
+      "valor": 1000,
+      "tipo": "credito",
+      "criadoEm": 1796651846767,
+      "descricao": "Recebimento Jose Antonio de Souza",
+      "forma": "PIX",
+      "contaId": "c2",
+      "data": "2026-11-27"
+    },
+    {
+      "id": "iR0baBsqIx8kZIkcC7DW",
+      "tipo": "credito",
+      "valor": 102,
+      "contaId": "c2",
+      "criadoEm": 1785868419454,
+      "data": "2026-07-27",
+      "descricao": "Recebimento Tercilio Gabriel",
+      "forma": "PIX"
+    },
+    {
+      "id": "iSMVXTzZgSLNH8ZQ4HH5",
+      "tipo": "debito",
+      "criadoEm": 1796652857647,
+      "descricao": "Pagamento Jonas Churrasqueiro porco a paraguaia",
+      "valor": 5422,
+      "contaId": "c2",
+      "data": "2026-11-30",
+      "forma": "PIX"
+    },
+    {
+      "id": "iXPOQuLsDlNVewsgBv9y",
+      "forma": "PIX",
+      "descricao": "Recebimento Jose Ferrari",
+      "criadoEm": 1785866704267,
+      "data": "2026-07-27",
+      "valor": 100,
+      "contaId": "c3",
+      "tipo": "credito"
+    },
+    {
+      "id": "icZP2dWltYau2wDwNym1",
+      "data": "2026-09-01",
+      "contaId": "c1",
+      "forma": "PIX",
+      "valor": 984.4,
+      "tipo": "debito",
+      "criadoEm": 1790278091541,
+      "descricao": "Doações Recanto, ABC Down e Car. Fé"
+    },
+    {
+      "id": "iox4ZAG3m9aPvJKfla5O",
+      "forma": "PIX",
+      "data": "2026-10-14",
+      "valor": 1500,
+      "criadoEm": 1793991693597,
+      "descricao": "Pagamento aluguel brinquedos para escola",
+      "contaId": "c1",
+      "tipo": "debito"
+    },
+    {
+      "id": "ipKBD2D5voWRirBCXDWV",
+      "data": "2026-09-24",
+      "forma": "Outro",
+      "contaId": "c5",
+      "criadoEm": 1790626886092,
+      "tipo": "credito",
+      "valor": 16872.01,
+      "descricao": "Resgate Poupança"
+    },
+    {
+      "id": "ixhjYRYSCw1ifqSoVJ1V",
+      "forma": "PIX",
+      "data": "2026-07-06",
+      "contaId": "c2",
+      "criadoEm": 1784148848387,
+      "valor": 500,
+      "descricao": "Recebimento Ricardo Cesar",
+      "tipo": "credito"
+    },
+    {
+      "id": "iyzrX1Xo1yaiczSKliQE",
+      "contaId": "cmxg74yrs",
+      "valor": 13559.5,
+      "descricao": "compra de 577 esfirras",
+      "tipo": "debito",
+      "forma": "PIX",
+      "criadoEm": 1796825429696,
+      "data": "2026-11-11"
+    },
+    {
+      "id": "j0MjmxhgFvOLwXcQhOKG",
+      "criadoEm": 1790189730933,
+      "forma": "Boleto",
+      "tipo": "credito",
+      "descricao": "Recebimento de boleto",
+      "data": "2026-09-21",
+      "valor": 465,
+      "contaId": "c3"
+    },
+    {
+      "id": "j2HPPM9XxmxFd3vmJUQu",
+      "forma": "PIX",
+      "tipo": "debito",
+      "criadoEm": 1788276089506,
+      "descricao": "Pagamento jantar festival 21 de agosto",
+      "data": "2026-08-25",
+      "valor": 7200,
+      "contaId": "c3"
+    },
+    {
+      "id": "j9ZFJNi8tNEFClfW14i0",
+      "criadoEm": 1793990253543,
+      "data": "2026-10-13",
+      "contaId": "c3",
+      "forma": "Outro",
+      "descricao": "Tarifa baixa de títulos",
+      "tipo": "debito",
+      "valor": 8.73
+    },
+    {
+      "id": "jEakN6cldZ0nJBB9lYaH",
+      "descricao": "Débito Saaej",
+      "data": "2026-09-21",
+      "criadoEm": 1790605220569,
+      "valor": 152.27,
+      "tipo": "debito",
+      "forma": "Débito automático",
+      "contaId": "c4"
+    },
+    {
+      "id": "jIixgVvchIePWXn7DByA",
+      "contaId": "c2",
+      "criadoEm": 1796650713517,
+      "valor": 500,
+      "tipo": "credito",
+      "descricao": "Recebimento Welington Rodrigo",
+      "forma": "PIX",
+      "data": "2026-11-17"
+    },
+    {
+      "id": "jM2uMWjU8oOwYDQ52wxz",
+      "data": "2026-11-17",
+      "valor": 500,
+      "descricao": "Recebimento Marcio Machado",
+      "criadoEm": 1796650679251,
+      "contaId": "c2",
+      "forma": "PIX",
+      "tipo": "credito"
+    },
+    {
+      "id": "jPT3f1XpwcsK3RFAVRAM",
+      "valor": 720,
+      "data": "2026-11-18",
+      "descricao": "Pagamento salgadinhos Cartaz da Paz",
+      "forma": "PIX",
+      "contaId": "c1",
+      "criadoEm": 1796648281841,
+      "tipo": "debito"
+    },
+    {
+      "id": "jRMfXrFzmQ0VMR3Bzhcs",
+      "forma": "Outro",
+      "tipo": "debito",
+      "criadoEm": 1788284034556,
+      "valor": 237,
+      "contaId": "c4",
+      "descricao": "Tarifa mensalidade Julho",
+      "data": "2026-08-10"
+    },
+    {
+      "id": "jTbF79NZM5URi5XAIfpr",
+      "contaId": "c5",
+      "forma": "PIX",
+      "tipo": "debito",
+      "criadoEm": 1790626908666,
+      "descricao": "Pix entre contas Lions",
+      "data": "2026-09-24",
+      "valor": 58200
+    },
+    {
+      "id": "jWJicya4MUnVgLBiJKCJ",
+      "valor": 8509.5,
+      "contaId": "c2",
+      "tipo": "debito",
+      "criadoEm": 1784835158710,
+      "descricao": "Pagamento picanha quitute entrega 07/07",
+      "forma": "Boleto",
+      "data": "2026-07-23"
+    },
+    {
+      "id": "jcCe8ISDkNEg34NnEqeG",
+      "tipo": "credito",
+      "forma": "PIX",
+      "criadoEm": 1796651558830,
+      "data": "2026-11-25",
+      "descricao": "Recebimento Joao Antonio Real",
+      "valor": 1000,
+      "contaId": "c2"
+    },
+    {
+      "id": "jhzGyeXAiq6OJVqoH8YN",
+      "forma": "PIX",
+      "data": "2026-11-30",
+      "descricao": "Recebimento Daniele Marques",
+      "tipo": "credito",
+      "criadoEm": 1796826902770,
+      "valor": 15,
+      "contaId": "cmxg756k1"
+    },
+    {
+      "id": "jidqUhKWUW9BtrGqX6mG",
+      "data": "2026-07-27",
+      "valor": 200,
+      "descricao": "Recebimento Sandro Carvalho",
+      "tipo": "credito",
+      "forma": "PIX",
+      "criadoEm": 1785866686781,
+      "contaId": "c3"
+    },
+    {
+      "id": "k8raZGoaxvo9s5v1bRtX",
+      "descricao": "Recebimento Gustavo dos Santos",
+      "criadoEm": 1796826929951,
+      "contaId": "cmxg756k1",
+      "valor": 15,
+      "tipo": "credito",
+      "forma": "PIX",
+      "data": "2026-11-30"
+    },
+    {
+      "id": "kFCAj7r6o8DbPyxr6wlT",
+      "data": "2026-07-28",
+      "forma": "Transferência",
+      "contaId": "c6",
+      "descricao": "Recebimento Ong Fenix",
+      "tipo": "credito",
+      "valor": 4738.38,
+      "criadoEm": 1785870996137
+    },
+    {
+      "id": "kMbLLWdBwbJtbZFuk65t",
+      "data": "2026-11-11",
+      "criadoEm": 1796645824501,
+      "forma": "PIX",
+      "descricao": "Pagamento lavagem de toalhas",
+      "tipo": "debito",
+      "contaId": "c3",
+      "valor": 150
+    },
+    {
+      "id": "keJrt2t4b1rdYLVwxg6A",
+      "data": "2026-11-30",
+      "forma": "PIX",
+      "criadoEm": 1796652458284,
+      "tipo": "credito",
+      "valor": 200,
+      "contaId": "c2",
+      "descricao": "Recebimento Andrea Aparecida"
+    },
+    {
+      "id": "kgpL4b5Udp1mEBEjEWA6",
+      "valor": 110,
+      "data": "2026-10-13",
+      "descricao": "Pagamento reforma Totem Lions",
+      "forma": "PIX",
+      "tipo": "debito",
+      "contaId": "c3",
+      "criadoEm": 1793990469811
+    },
+    {
+      "id": "kqJhVZQpqy1QZAFNPfZc",
+      "forma": "PIX",
+      "data": "2026-09-25",
+      "contaId": "c3",
+      "valor": 2425,
+      "descricao": "Pagamento locação festiva crianças",
+      "tipo": "debito",
+      "criadoEm": 1790626110152
+    },
+    {
+      "id": "kuSkWnl1yB4L4E03UxLb",
+      "tipo": "debito",
+      "valor": 120,
+      "contaId": "c2",
+      "criadoEm": 1790279987110,
+      "data": "2026-09-14",
+      "descricao": "Pagamento Ataide Siqueira",
+      "forma": "PIX"
+    },
+    {
+      "id": "kvW6TTb1Q40RtrTM4q36",
+      "forma": "Boleto",
+      "descricao": "Recebimento de boleto",
+      "contaId": "c3",
+      "tipo": "credito",
+      "criadoEm": 1785867305504,
+      "valor": 2275,
+      "data": "2026-08-03"
+    },
+    {
+      "id": "kwDcwcaHaXxvhIvNuaTF",
+      "forma": "PIX",
+      "data": "2026-09-10",
+      "contaId": "c2",
+      "valor": 1800,
+      "descricao": "Recebimento Sandra Helena",
+      "tipo": "credito",
+      "criadoEm": 1790279017093
+    },
+    {
+      "id": "l0BVxgF4Wbmzyk9GytgY",
+      "contaId": "c4",
+      "forma": "PIX",
+      "data": "2026-07-15",
+      "descricao": "Pagamento gastos secretaria (envelopes posse e registro ata)",
+      "tipo": "debito",
+      "criadoEm": 1785874720333,
+      "valor": 254.36
+    },
+    {
+      "id": "l6hWjKOAscbfX1f27Imi",
+      "data": "2026-11-25",
+      "forma": "Outro",
+      "contaId": "c2",
+      "valor": 1000,
+      "tipo": "credito",
+      "criadoEm": 1796651589570,
+      "descricao": "Crédito Sicredi Costa Oeste"
+    },
+    {
+      "id": "lA4y6YHXOz74mh5Tm87U",
+      "tipo": "credito",
+      "descricao": "Recebimento Jose M Dias Guimaraes",
+      "valor": 300,
+      "contaId": "c2",
+      "criadoEm": 1784148219153,
+      "data": "2026-07-02",
+      "forma": "PIX"
+    },
+    {
+      "id": "lOiJoUSH9FtersEi0N3y",
+      "forma": "PIX",
+      "contaId": "c2",
+      "data": "2026-08-28",
+      "valor": 500,
+      "descricao": "Recebimento pix Loteamento Montebelo",
+      "tipo": "credito",
+      "criadoEm": 1788283616981
+    },
+    {
+      "id": "lSUkupjfQqX8AA6HWHlX",
+      "criadoEm": 1790189678552,
+      "descricao": "Pagamento Sistel",
+      "valor": 159.9,
+      "data": "2026-09-18",
+      "contaId": "c3",
+      "tipo": "debito",
+      "forma": "Boleto"
+    },
+    {
+      "id": "lX8dkrTO9i7ET5hwvkO1",
+      "descricao": "Transferência energia solar",
+      "contaId": "cmxg6qafe",
+      "tipo": "debito",
+      "forma": "Transferência",
+      "criadoEm": 1796824346693,
+      "valor": 2000,
+      "data": "2026-11-18"
+    },
+    {
+      "id": "lbP5NVmRNz2ORYHhoWlC",
+      "forma": "PIX",
+      "data": "2026-11-27",
+      "contaId": "c2",
+      "criadoEm": 1796651826342,
+      "valor": 1000,
+      "descricao": "Recebimento Organização Contábil",
+      "tipo": "credito"
+    },
+    {
+      "id": "les1quV8ek1ykwG6kyOj",
+      "valor": 100,
+      "data": "2026-07-27",
+      "descricao": "Recebimento Marcelo Ottoni Amaral",
+      "contaId": "c2",
+      "forma": "PIX",
+      "tipo": "credito",
+      "criadoEm": 1785868441987
+    },
+    {
+      "id": "lhi5I4iWLVkxlqssi8H3",
+      "valor": 177.75,
+      "contaId": "c5",
+      "tipo": "debito",
+      "forma": "Outro",
+      "criadoEm": 1788285664691,
+      "data": "2026-08-10",
+      "descricao": "Tarifa Mensalidade Julho"
+    },
+    {
+      "id": "liOCOjtVkczpyoaJ52lQ",
+      "descricao": "Recebimento Andre Garcia Neto",
+      "criadoEm": 1784148358169,
+      "forma": "PIX",
+      "tipo": "credito",
+      "valor": 100,
+      "data": "2026-07-02",
+      "contaId": "c2"
+    },
+    {
+      "id": "ljqLNAMs1SBwHRBeGHfD",
+      "descricao": "Recebimento de boleto",
+      "contaId": "c3",
+      "valor": 3275,
+      "tipo": "credito",
+      "criadoEm": 1784307310026,
+      "forma": "Boleto",
+      "data": "2026-07-15"
+    },
+    {
+      "id": "lqFLkFElI3ljBxTqpgDC",
+      "criadoEm": 1785870810990,
+      "valor": 237,
+      "tipo": "debito",
+      "contaId": "c6",
+      "descricao": "Tarifa mensalidade",
+      "forma": "Outro",
+      "data": "2026-07-10"
+    },
+    {
+      "id": "lr3EtYLgLRzrCggxZYng",
+      "criadoEm": 1790189326377,
+      "tipo": "credito",
+      "forma": "Boleto",
+      "descricao": "Recebimento de boleto",
+      "data": "2026-09-11",
+      "contaId": "c3",
+      "valor": 930
+    },
+    {
+      "id": "luOk5E5Z4FaIz45PHGrO",
+      "tipo": "credito",
+      "criadoEm": 1796652482635,
+      "forma": "PIX",
+      "contaId": "c2",
+      "data": "2026-11-30",
+      "descricao": "Recebimento Paulo André Simieli",
+      "valor": 200
+    },
+    {
+      "id": "lvqCp4WYGs8SPge8y8uW",
+      "criadoEm": 1796652931696,
+      "tipo": "debito",
+      "valor": 100,
+      "descricao": "Pagamento tensionado para tenda porco a paraguaia",
+      "contaId": "c2",
+      "forma": "PIX",
+      "data": "2026-11-30"
+    },
+    {
+      "id": "m0N3hNwAiNbuGgkRvOiY",
+      "descricao": "Recebimento Mauro H Cenco Junior",
+      "contaId": "c2",
+      "criadoEm": 1796652662643,
+      "valor": 1000,
+      "tipo": "credito",
+      "data": "2026-11-30",
+      "forma": "PIX"
+    },
+    {
+      "id": "m3SSUuSRuPgMaBbCiQ3m",
+      "criadoEm": 1790278258765,
+      "tipo": "debito",
+      "contaId": "c1",
+      "valor": 29,
+      "descricao": "Tarifa cesta",
+      "data": "2026-09-10",
+      "forma": "Outro"
+    },
+    {
+      "id": "mDm3B8MNGV1PmtQWLdZP",
+      "data": "2026-08-04",
+      "valor": 1018.4,
+      "criadoEm": 1788282069080,
+      "descricao": "Transferência entre contas Lions",
+      "tipo": "credito",
+      "contaId": "c1",
+      "forma": "Transferência"
+    },
+    {
+      "id": "mMWwgJjGcKVwMKrt4nCE",
+      "criadoEm": 1784659440079,
+      "valor": 600,
+      "data": "2026-07-20",
+      "forma": "PIX",
+      "contaId": "c2",
+      "descricao": "Pagamento serviço churrasqueiro",
+      "tipo": "debito"
+    },
+    {
+      "id": "mR2jOUPClBFM3VZSnbbS",
+      "data": "2026-11-26",
+      "contaId": "cmxg756k1",
+      "descricao": "Recebimento Jurandir Silveira",
+      "valor": 350,
+      "criadoEm": 1796825839085,
+      "tipo": "credito",
+      "forma": "PIX"
+    },
+    {
+      "id": "mRuQw9lTV7OBWZqAOcPD",
+      "contaId": "cmxg756k1",
+      "data": "2026-11-30",
+      "valor": 16,
+      "criadoEm": 1796826721088,
+      "forma": "PIX",
+      "descricao": "Recebimento Paulo Lanzotti",
+      "tipo": "credito"
+    },
+    {
+      "id": "mYiYb3a0p5uBlf6l9ViP",
+      "data": "2026-11-09",
+      "valor": 21349,
+      "criadoEm": 1796825248834,
+      "contaId": "cmxg74yrs",
+      "tipo": "credito",
+      "forma": "PIX",
+      "descricao": "Pix entre contas Lions"
+    },
+    {
+      "id": "mehu33JSAR527yqIReU5",
+      "contaId": "c1",
+      "forma": "PIX",
+      "tipo": "credito",
+      "descricao": "Recebimento conta Eventos para doação Guariba",
+      "criadoEm": 1785868031269,
+      "data": "2026-07-31",
+      "valor": 500
+    },
+    {
+      "id": "mrZyfWJMko9tYDcYICAN",
+      "forma": "Transferência",
+      "data": "2026-09-02",
+      "contaId": "c6",
+      "criadoEm": 1790604567439,
+      "tipo": "credito",
+      "descricao": "Transferência entre contas Lions",
+      "valor": 711
+    },
+    {
+      "id": "mxtXE4m50pL27tuuvnnM",
+      "descricao": "Pagamento convites Imero 85 a 90",
+      "tipo": "debito",
+      "forma": "PIX",
+      "criadoEm": 1788281268085,
+      "contaId": "c3",
+      "valor": 1794,
+      "data": "2026-08-28"
+    },
+    {
+      "id": "n0msgqqASzdweLZXCEVH",
+      "forma": "PIX",
+      "descricao": "Recebimento pix",
+      "data": "2026-08-24",
+      "valor": 2700,
+      "criadoEm": 1788284746012,
+      "contaId": "c4",
+      "tipo": "credito"
+    },
+    {
+      "id": "n2H11lEewmkjQ0S6db58",
+      "tipo": "credito",
+      "valor": 11246.6,
+      "contaId": "c5",
+      "descricao": "Resgate CDB",
+      "data": "2026-09-24",
+      "criadoEm": 1790626764135,
+      "forma": "Outro"
+    },
+    {
+      "id": "n9QLmzQ0zyaoSmue2yFC",
+      "tipo": "debito",
+      "forma": "PIX",
+      "criadoEm": 1788284722286,
+      "descricao": "Pix entre contas Lions",
+      "data": "2026-08-21",
+      "valor": 300,
+      "contaId": "c4"
+    },
+    {
+      "id": "nDWW2L4KeOJQ8TIKpS5p",
+      "tipo": "debito",
+      "descricao": "Transferência entre contas Lions",
+      "forma": "Transferência",
+      "data": "2026-07-24",
+      "criadoEm": 1785868285274,
+      "contaId": "c2",
+      "valor": 3410.57
+    },
+    {
+      "id": "nFAqHFzmbQvrhvxazJUW",
+      "data": "2026-07-21",
+      "valor": 152.5,
+      "contaId": "c2",
+      "criadoEm": 1784659925385,
+      "forma": "PIX",
+      "descricao": "Pagamento marmitas barraqueiro",
+      "tipo": "debito"
+    },
+    {
+      "id": "nMzUv35ErbfcrajbjnEj",
+      "descricao": "Pagamento ISS Lions",
+      "tipo": "debito",
+      "valor": 5.75,
+      "criadoEm": 1796645982619,
+      "data": "2026-11-16",
+      "contaId": "c3",
+      "forma": "Boleto"
+    },
+    {
+      "id": "nQFvyBAIUpCP7dw47ybh",
+      "criadoEm": 1784149068157,
+      "forma": "PIX",
+      "tipo": "credito",
+      "contaId": "c2",
+      "descricao": "Recebimento Antonia Regina",
+      "valor": 100,
+      "data": "2026-07-08"
+    },
+    {
+      "id": "nRYZbtZivcHnCUhVbw0T",
+      "criadoEm": 1796826536984,
+      "forma": "PIX",
+      "tipo": "credito",
+      "descricao": "Recebimento Maria Chioda",
+      "valor": 350,
+      "data": "2026-11-27",
+      "contaId": "cmxg756k1"
+    },
+    {
+      "id": "nRegnIQpiQRaeJUsFgXH",
+      "forma": "PIX",
+      "contaId": "cmxg74yrs",
+      "descricao": "Pagamento doação colchão",
+      "data": "2026-11-03",
+      "criadoEm": 1796825222713,
+      "valor": 178.38,
+      "tipo": "debito"
+    },
+    {
+      "id": "nbIH9bMgNKgJHd8DoARo",
+      "contaId": "c2",
+      "tipo": "debito",
+      "descricao": "Pagamento Juliana Volpe",
+      "forma": "PIX",
+      "data": "2026-09-14",
+      "criadoEm": 1790279685161,
+      "valor": 877.5
+    },
+    {
+      "id": "nkOU67YrqUZNWP3C9gBy",
+      "valor": 315,
+      "descricao": "Recebimento Felipe Marques",
+      "criadoEm": 1796826879171,
+      "data": "2026-11-30",
+      "forma": "PIX",
+      "contaId": "cmxg756k1",
+      "tipo": "credito"
+    },
+    {
+      "id": "nvceCra0K2e1T8VdmHJo",
+      "data": "2026-08-20",
+      "valor": 82.52,
+      "contaId": "c4",
+      "forma": "Débito automático",
+      "criadoEm": 1788284623341,
+      "tipo": "debito",
+      "descricao": "Débito SAAEJ"
+    },
+    {
+      "id": "o0jWgyldvgLowKreJVf5",
+      "tipo": "debito",
+      "forma": "PIX",
+      "contaId": "c5",
+      "descricao": "Pagamento Elzio",
+      "valor": 1670.81,
+      "data": "2026-08-04",
+      "criadoEm": 1785876131261
+    },
+    {
+      "id": "o871hR11nQ794pYNXFP3",
+      "tipo": "debito",
+      "valor": 3410.57,
+      "descricao": "Transferência entre contas Lions",
+      "contaId": "c2",
+      "criadoEm": 1785868345279,
+      "forma": "Transferência",
+      "data": "2026-07-24"
+    },
+    {
+      "id": "oEezuLKxS4cYtLRtM9vo",
+      "forma": "PIX",
+      "criadoEm": 1790278702331,
+      "data": "2026-09-01",
+      "valor": 600,
+      "tipo": "credito",
+      "descricao": "Recebimento Rosangela Tomazina",
+      "contaId": "c2"
+    },
+    {
+      "id": "oIaEgEthSa1gQgHH5zHY",
+      "contaId": "c4",
+      "tipo": "debito",
+      "forma": "Boleto",
+      "data": "2026-07-15",
+      "criadoEm": 1785874777082,
+      "valor": 31.59,
+      "descricao": "Pagamento guia Receita Federal"
+    },
+    {
+      "id": "oJg1DbO7XgBzwjJcUCr4",
+      "tipo": "credito",
+      "forma": "PIX",
+      "contaId": "c2",
+      "valor": 1200,
+      "data": "2026-09-08",
+      "descricao": "Recebimento Antonio Carlos Ijanc",
+      "criadoEm": 1790278816819
+    },
+    {
+      "id": "oQDgqaBOnMxi8a5mssf4",
+      "descricao": "Pagamento festival 21 de agosto",
+      "criadoEm": 1788275999672,
+      "data": "2026-08-24",
+      "forma": "PIX",
+      "contaId": "c3",
+      "tipo": "debito",
+      "valor": 1726.7
+    },
+    {
+      "id": "oQYPrr3Wv2ZZ1McGu7s3",
+      "criadoEm": 1788281639813,
+      "forma": "PIX",
+      "tipo": "debito",
+      "contaId": "c3",
+      "descricao": "Repasse pix conta Lions",
+      "data": "2026-08-28",
+      "valor": 500
+    },
+    {
+      "id": "oY1O9fRZnHtxjUlqIhpF",
+      "descricao": "Pagamento segurança festiva crianças",
+      "contaId": "c3",
+      "tipo": "debito",
+      "criadoEm": 1793991204153,
+      "forma": "PIX",
+      "data": "2026-10-26",
+      "valor": 140
+    },
+    {
+      "id": "oZOfRe0Hr6H6fMxYQWMl",
+      "descricao": "Recebimento Claudio Antonio Mila",
+      "contaId": "c3",
+      "forma": "PIX",
+      "criadoEm": 1790188756343,
+      "tipo": "credito",
+      "valor": 140,
+      "data": "2026-09-02"
+    },
+    {
+      "id": "oaMwJRswL40ipiI1gYNW",
+      "tipo": "credito",
+      "contaId": "c5",
+      "descricao": "Recebimento pix variados",
+      "valor": 740,
+      "data": "2026-10-26",
+      "forma": "PIX",
+      "criadoEm": 1793992104561
+    },
+    {
+      "id": "oekW50iHx7w8TJhPxpKw",
+      "data": "2026-07-28",
+      "descricao": "Recebimento Paulo Cesar Polachin",
+      "forma": "PIX",
+      "contaId": "c3",
+      "criadoEm": 1785867052696,
+      "valor": 100,
+      "tipo": "credito"
+    },
+    {
+      "id": "ois1qfVEAinUTghGUMrQ",
+      "tipo": "debito",
+      "contaId": "c3",
+      "descricao": "Pagamento salgados visita Governador",
+      "forma": "PIX",
+      "data": "2026-09-21",
+      "valor": 630,
+      "criadoEm": 1790189812904
+    },
+    {
+      "id": "oqsZiyp6RMBV0e0eNdXO",
+      "data": "2026-11-17",
+      "valor": 500,
+      "contaId": "c2",
+      "criadoEm": 1796650758138,
+      "tipo": "credito",
+      "forma": "PIX",
+      "descricao": "Recebimento Jose Antonio de Souza"
+    },
+    {
+      "id": "orQFjcKZLpy3kn4CHJBm",
+      "criadoEm": 1785875062767,
+      "tipo": "debito",
+      "forma": "PIX",
+      "descricao": "Repasse Sicredi",
+      "contaId": "c4",
+      "valor": 5958.49,
+      "data": "2026-07-31"
+    },
+    {
+      "id": "p0Zc7qqFMRGEhc1XYflp",
+      "descricao": "Pagamento bolo café Ong Fenix",
+      "tipo": "debito",
+      "criadoEm": 1790626305065,
+      "forma": "PIX",
+      "data": "2026-09-28",
+      "valor": 60,
+      "contaId": "c3"
+    },
+    {
+      "id": "p3qPlNkoCzBdShpxrlC4",
+      "tipo": "credito",
+      "descricao": "Resgate CDB",
+      "forma": "Outro",
+      "criadoEm": 1790626856516,
+      "contaId": "c5",
+      "data": "2026-09-24",
+      "valor": 319.8
+    },
+    {
+      "id": "pPEbAJs0l1bbqhfKIZPe",
+      "forma": "PIX",
+      "contaId": "c2",
+      "tipo": "debito",
+      "valor": 240,
+      "data": "2026-09-14",
+      "descricao": "Pagamento Ana Beatriz Jacinto",
+      "criadoEm": 1790279764161
+    },
+    {
+      "id": "pT2kj44eNfehUqQKxEql",
+      "forma": "PIX",
+      "tipo": "credito",
+      "valor": 200,
+      "descricao": "Recebimento Edna Ferreira Alves",
+      "criadoEm": 1796650822526,
+      "contaId": "c2",
+      "data": "2026-11-19"
+    },
+    {
+      "id": "pTOxBHPPbYyJ6eqOhdpy",
+      "data": "2026-08-21",
+      "criadoEm": 1788275818178,
+      "valor": 300,
+      "tipo": "debito",
+      "forma": "Transferência",
+      "descricao": "Transferência Lions",
+      "contaId": "c3"
+    },
+    {
+      "id": "pWFq7uOOE5WasOehm8Ez",
+      "forma": "Boleto",
+      "descricao": "Pagamento boleto de Mútua",
+      "criadoEm": 1788275649388,
+      "tipo": "debito",
+      "valor": 1071,
+      "data": "2026-08-20",
+      "contaId": "c3"
+    },
+    {
+      "id": "pYFjccyvwVNUNo2RkZkf",
+      "forma": "PIX",
+      "contaId": "c2",
+      "descricao": "Recebimento Paulo Henrique Lanzo",
+      "tipo": "credito",
+      "valor": 2000,
+      "data": "2026-11-30",
+      "criadoEm": 1796652374468
+    },
+    {
+      "id": "pi290zh50yptSOsaOn8l",
+      "data": "2026-11-30",
+      "descricao": "Recebimento Thiago Silveira",
+      "contaId": "cmxg756k1",
+      "valor": 15,
+      "criadoEm": 1796826959131,
+      "tipo": "credito",
+      "forma": "PIX"
+    },
+    {
+      "id": "q3njXci3o3gKTbFDlV02",
+      "criadoEm": 1788285819601,
+      "valor": 65,
+      "data": "2026-08-14",
+      "forma": "PIX",
+      "descricao": "Pix Helenita Sonia Pinelli",
+      "contaId": "c5",
+      "tipo": "debito"
+    },
+    {
+      "id": "q7pqU2nempMtE7AGNsOB",
+      "valor": 1895.94,
+      "forma": "PIX",
+      "descricao": "Pagamento mercado Elzio",
+      "criadoEm": 1790605629041,
+      "data": "2026-09-01",
+      "tipo": "debito",
+      "contaId": "c5"
+    },
+    {
+      "id": "qDbhVLndTytXsvEKKUzY",
+      "criadoEm": 1790189965633,
+      "data": "2026-09-23",
+      "valor": 930,
+      "tipo": "credito",
+      "descricao": "Recebimento de boleto",
+      "contaId": "c3",
+      "forma": "Boleto"
+    },
+    {
+      "id": "qFnwNv6C1MNZps6SkTIV",
+      "data": "2026-08-10",
+      "tipo": "debito",
+      "criadoEm": 1788275069737,
+      "valor": 20,
+      "descricao": "Tarifa Cesta",
+      "contaId": "c3",
+      "forma": "Outro"
+    },
+    {
+      "id": "qLkBOgMBTbBNqkcSU9gM",
+      "forma": "Boleto",
+      "descricao": "Recebimento de boleto",
+      "tipo": "credito",
+      "contaId": "c3",
+      "valor": 1840,
+      "criadoEm": 1790189104317,
+      "data": "2026-09-08"
+    },
+    {
+      "id": "qMpfoHVE41NgAXVPsZPq",
+      "data": "2026-11-30",
+      "criadoEm": 1796827002202,
+      "valor": 15,
+      "contaId": "cmxg756k1",
+      "tipo": "credito",
+      "forma": "PIX",
+      "descricao": "Recebimento Fernanda Ijanc Calarota"
+    },
+    {
+      "id": "qSbuW2539NdKweNXvvJG",
+      "forma": "Boleto",
+      "tipo": "credito",
+      "valor": 395,
+      "criadoEm": 1796645343735,
+      "data": "2026-11-05",
+      "contaId": "c3",
+      "descricao": "Recebimento de boleto"
+    },
+    {
+      "id": "qpfbRrT8jMZ5POTAN87S",
+      "forma": "PIX",
+      "tipo": "credito",
+      "valor": 500,
+      "contaId": "c3",
+      "criadoEm": 1788276263888,
+      "data": "2026-08-28",
+      "descricao": "Recebimento doação Oxiquimica"
+    },
+    {
+      "id": "qq4WUs3ATKKz9dvR4NXg",
+      "tipo": "credito",
+      "criadoEm": 1784148970684,
+      "data": "2026-07-06",
+      "forma": "PIX",
+      "descricao": "Recebimento Ichem Formulation",
+      "valor": 100,
+      "contaId": "c2"
+    },
+    {
+      "id": "qvYctXtcoZbEMDCm7Hgs",
+      "contaId": "c5",
+      "data": "2026-09-25",
+      "valor": 9.9,
+      "tipo": "debito",
+      "criadoEm": 1790626926596,
+      "descricao": "Tarifa",
+      "forma": "Outro"
+    },
+    {
+      "id": "rNFcEYFzBAtU8TB9TtXG",
+      "forma": "Outro",
+      "tipo": "credito",
+      "criadoEm": 1790626723693,
+      "valor": 25315.77,
+      "data": "2026-09-24",
+      "contaId": "c5",
+      "descricao": "Resgate CDB"
+    },
+    {
+      "id": "rPAybyYNVl2J4LuHw8Sl",
+      "valor": 100,
+      "forma": "PIX",
+      "data": "2026-07-27",
+      "criadoEm": 1785866882284,
+      "tipo": "credito",
+      "contaId": "c3",
+      "descricao": "Recebimento Andrigo Barboza"
+    },
+    {
+      "id": "rPtsvVvZFTqAknvvP8i0",
+      "criadoEm": 1784835269402,
+      "descricao": "Pagamento requeijão batata quitute",
+      "tipo": "debito",
+      "forma": "Boleto",
+      "data": "2026-07-23",
+      "valor": 11874,
+      "contaId": "c2"
+    },
+    {
+      "id": "rYsDphsV5urooBrL0dFL",
+      "valor": 119.7,
+      "forma": "PIX",
+      "data": "2026-08-25",
+      "criadoEm": 1788276117091,
+      "tipo": "debito",
+      "contaId": "c3",
+      "descricao": "Pagamento vasos festival 21 de agosto"
+    },
+    {
+      "id": "rgofGgqwQ0pdPT5qdAaJ",
+      "forma": "Boleto",
+      "contaId": "c3",
+      "tipo": "debito",
+      "valor": 75.26,
+      "descricao": "Pagamento Darf Cofins",
+      "data": "2026-08-25",
+      "criadoEm": 1788276048261
+    },
+    {
+      "id": "rkCDOGn0R91HpOzzvCdc",
+      "criadoEm": 1788282608063,
+      "valor": 930,
+      "data": "2026-08-17",
+      "forma": "PIX",
+      "contaId": "c1",
+      "descricao": "Pagamento pão vila vicentina Frederico Ozanan",
+      "tipo": "debito"
+    },
+    {
+      "id": "rrFFPDUAU4BZw9gsjITb",
+      "descricao": "Recebimento de boleto",
+      "forma": "Boleto",
+      "contaId": "c3",
+      "tipo": "credito",
+      "criadoEm": 1788274804718,
+      "valor": 445,
+      "data": "2026-08-07"
+    },
+    {
+      "id": "rvzDS8JXqYNBacttdtaA",
+      "criadoEm": 1793991803247,
+      "data": "2026-10-13",
+      "descricao": "Tarifa mensalidade",
+      "valor": 237,
+      "tipo": "debito",
+      "contaId": "c6",
+      "forma": "Outro"
+    },
+    {
+      "id": "ryQTHE9VxFSYcWPj8qqZ",
+      "contaId": "c1",
+      "tipo": "debito",
+      "data": "2026-10-07",
+      "forma": "PIX",
+      "descricao": "Pagamento Pão Vila Vicentina",
+      "criadoEm": 1793991588491,
+      "valor": 900
+    },
+    {
+      "id": "s5dR0CoJvUpim8VnleM9",
+      "descricao": "Tarifa Cesta",
+      "forma": "Outro",
+      "criadoEm": 1796645738104,
+      "tipo": "debito",
+      "valor": 29,
+      "data": "2026-11-10",
+      "contaId": "c3"
+    },
+    {
+      "id": "s6VhL6qHG4yytU7dgX6h",
+      "criadoEm": 1796652509292,
+      "descricao": "Recebimento Luiz Carlos Borba",
+      "data": "2026-11-30",
+      "tipo": "credito",
+      "valor": 1000,
+      "contaId": "c2",
+      "forma": "PIX"
+    },
+    {
+      "id": "s92oV7FUz5EBQCKgFtFl",
+      "descricao": "Recebimento Enzo de Nardi",
+      "data": "2026-11-26",
+      "valor": 245,
+      "forma": "PIX",
+      "tipo": "credito",
+      "contaId": "cmxg756k1",
+      "criadoEm": 1796826413133
+    },
+    {
+      "id": "sD5MhSB2Q3gbI470zFiO",
+      "descricao": "Pagamento bebidas cartaz da paz",
+      "contaId": "c3",
+      "data": "2026-11-23",
+      "valor": 226.88,
+      "criadoEm": 1796646507600,
+      "forma": "PIX",
+      "tipo": "debito"
+    },
+    {
+      "id": "sFmOIayL8U227LJRfX4y",
+      "criadoEm": 1788283798348,
+      "descricao": "Recebimento pix Jose Avelino Moretto",
+      "data": "2026-08-31",
+      "valor": 600,
+      "contaId": "c2",
+      "tipo": "credito",
+      "forma": "PIX"
+    },
+    {
+      "id": "sHD0HTpqOo5x6RAgeRKC",
+      "forma": "PIX",
+      "tipo": "credito",
+      "contaId": "c2",
+      "valor": 1000,
+      "criadoEm": 1796653091120,
+      "descricao": "Recebimento Roberto Antonio",
+      "data": "2026-11-30"
+    },
+    {
+      "id": "sLLeXPCeSwirqfMBsG2o",
+      "criadoEm": 1796644433254,
+      "tipo": "debito",
+      "data": "2026-11-19",
+      "forma": "Débito automático",
+      "descricao": "Débito Saaej",
+      "contaId": "c4",
+      "valor": 78.72
+    },
+    {
+      "id": "sY8D3EAF7awmxjGFcr4n",
+      "data": "2026-11-11",
+      "valor": 5000,
+      "criadoEm": 1796825486378,
+      "forma": "Outro",
+      "descricao": "Resgate aplicação",
+      "contaId": "cmxg74yrs",
+      "tipo": "credito"
+    },
+    {
+      "id": "sa5n9YfC8h9vRP1myDIh",
+      "forma": "Débito automático",
+      "contaId": "c4",
+      "tipo": "debito",
+      "valor": 115.96,
+      "data": "2026-07-20",
+      "descricao": "Débito SAAEJ",
+      "criadoEm": 1785874922944
+    },
+    {
+      "id": "sigr0pnvHAMN5yZHWsdU",
+      "contaId": "c2",
+      "valor": 500,
+      "descricao": "Recebimento Juliano Lazaretti",
+      "forma": "PIX",
+      "data": "2026-11-25",
+      "tipo": "credito",
+      "criadoEm": 1796651450625
+    },
+    {
+      "id": "sjJxuHFMc59N0sGniemL",
+      "descricao": "Recebimento Pix Marcio Machado Cera",
+      "tipo": "credito",
+      "contaId": "c2",
+      "data": "2026-07-02",
+      "forma": "PIX",
+      "valor": 100,
+      "criadoEm": 1784148388252
+    },
+    {
+      "id": "sji0jFavT0cEoxwEI170",
+      "criadoEm": 1784148644884,
+      "data": "2026-07-03",
+      "valor": 100,
+      "tipo": "credito",
+      "descricao": "Recebimento Danielle Bellodi",
+      "forma": "PIX",
+      "contaId": "c2"
+    },
+    {
+      "id": "t3fmDOoxqT4XxpAu4WWA",
+      "tipo": "credito",
+      "criadoEm": 1796827059723,
+      "forma": "PIX",
+      "descricao": "Recebimento Daniele Marques",
+      "contaId": "cmxg756k1",
+      "valor": 742,
+      "data": "2026-11-30"
+    },
+    {
+      "id": "tMZzhuHgtwggtZCjBUzf",
+      "criadoEm": 1785866798657,
+      "descricao": "Recebimento Rogerio Pinto Ferreira",
+      "data": "2026-07-27",
+      "valor": 100,
+      "contaId": "c3",
+      "tipo": "credito",
+      "forma": "PIX"
+    },
+    {
+      "id": "tWN8kyKDsjEMr58ZPOyP",
+      "data": "2026-08-11",
+      "contaId": "c3",
+      "criadoEm": 1788275149481,
+      "descricao": "Recebimento de boleto",
+      "valor": 5070,
+      "tipo": "credito",
+      "forma": "Boleto"
+    },
+    {
+      "id": "tnpnB6ZhZajtVpmk59Um",
+      "contaId": "c2",
+      "data": "2026-08-31",
+      "tipo": "credito",
+      "valor": 600,
+      "descricao": "Recebimento pix Marisa Helena Enoki",
+      "forma": "PIX",
+      "criadoEm": 1788283701770
+    },
+    {
+      "id": "tqvgI76xjxnNUWzcaunb",
+      "tipo": "credito",
+      "contaId": "c4",
+      "criadoEm": 1788284072146,
+      "forma": "PIX",
+      "descricao": "Recebimento pix",
+      "valor": 450,
+      "data": "2026-08-10"
+    },
+    {
+      "id": "ttjAFTAE9bvXg204sJ6K",
+      "data": "2026-07-03",
+      "contaId": "c2",
+      "criadoEm": 1784148580131,
+      "descricao": "Recebimento Luis Gustavo Garcia",
+      "valor": 100,
+      "tipo": "credito",
+      "forma": "PIX"
+    },
+    {
+      "id": "tuYaWbKZx9xmZKebQX5h",
+      "contaId": "c2",
+      "forma": "PIX",
+      "tipo": "credito",
+      "valor": 442.4,
+      "data": "2026-07-29",
+      "descricao": "Recebimento Imero Padula",
+      "criadoEm": 1785868569917
+    },
+    {
+      "id": "tw4Eqvn2IYhwNHIknb1B",
+      "descricao": "Recebimento de boleto",
+      "contaId": "c3",
+      "valor": 3576,
+      "forma": "Boleto",
+      "criadoEm": 1796645781378,
+      "data": "2026-11-11",
+      "tipo": "credito"
+    },
+    {
+      "id": "txNr0xyDnTb4Hljsl5nU",
+      "valor": 156.68,
+      "data": "2026-08-14",
+      "forma": "PIX",
+      "contaId": "c5",
+      "criadoEm": 1788285850564,
+      "tipo": "debito",
+      "descricao": "Pix Marketplace"
+    },
+    {
+      "id": "tyhDHaYW39EAE1CPO1jJ",
+      "tipo": "credito",
+      "descricao": "Recebimento de boleto",
+      "forma": "Boleto",
+      "criadoEm": 1793989943242,
+      "valor": 465,
+      "contaId": "c3",
+      "data": "2026-09-29"
+    },
+    {
+      "id": "u1zo8B2J5USxLpgHw1PU",
+      "tipo": "credito",
+      "criadoEm": 1785866822982,
+      "forma": "PIX",
+      "valor": 100,
+      "descricao": "Recebimento Eldino Zeli",
+      "data": "2026-07-27",
+      "contaId": "c3"
+    },
+    {
+      "id": "uH1Zg2hOnh2FIl7lMcrg",
+      "valor": 6717.23,
+      "data": "2026-09-24",
+      "contaId": "c4",
+      "forma": "Outro",
+      "tipo": "credito",
+      "descricao": "Resgate CDB",
+      "criadoEm": 1790627027115
+    },
+    {
+      "id": "uJcpxxENVS2cwLnBjT9I",
+      "valor": 200,
+      "data": "2026-07-27",
+      "forma": "PIX",
+      "contaId": "c3",
+      "tipo": "credito",
+      "descricao": "Recebimento Tercilio Gabriel",
+      "criadoEm": 1785866559821
+    },
+    {
+      "id": "uKIVzquJBLvsF8pNvokL",
+      "data": "2026-07-15",
+      "contaId": "c4",
+      "valor": 159.9,
+      "tipo": "debito",
+      "descricao": "Pagamento Internet",
+      "criadoEm": 1785874799445,
+      "forma": "Boleto"
+    },
+    {
+      "id": "uOxGg6BZDhuJqNwOSGJ5",
+      "criadoEm": 1796653067062,
+      "descricao": "Pagamento 8 porcos e pernil",
+      "contaId": "c2",
+      "tipo": "debito",
+      "data": "2026-11-30",
+      "forma": "PIX",
+      "valor": 8265.58
+    },
+    {
+      "id": "uQ2PPhNP4jsZpTZXTeKs",
+      "tipo": "credito",
+      "contaId": "c3",
+      "criadoEm": 1788276182766,
+      "forma": "Boleto",
+      "descricao": "Recebimento boleto",
+      "valor": 445,
+      "data": "2026-08-26"
+    },
+    {
+      "id": "uaf1B4viVQPsB8xVSA2S",
+      "valor": 681.1,
+      "forma": "PIX",
+      "contaId": "c3",
+      "data": "2026-09-28",
+      "tipo": "debito",
+      "descricao": "Pagamento locação de mesas e toalhas",
+      "criadoEm": 1790626381629
+    },
+    {
+      "id": "usGXJrukXrxQtYycIRH4",
+      "tipo": "credito",
+      "contaId": "c2",
+      "forma": "PIX",
+      "descricao": "Recebimento Andre Sader Garcia",
+      "valor": 100,
+      "data": "2026-07-03",
+      "criadoEm": 1784148474753
+    },
+    {
+      "id": "usZRiR9wLrAqLC76jRNV",
+      "tipo": "debito",
+      "contaId": "c1",
+      "forma": "PIX",
+      "valor": 329.89,
+      "descricao": "Pagamento lembrancinha Cartaz da Paz",
+      "criadoEm": 1796648201642,
+      "data": "2026-11-12"
+    },
+    {
+      "id": "v2Ub9mUxq5Cx93rXHyuo",
+      "valor": 1890,
+      "criadoEm": 1784835065423,
+      "data": "2026-07-23",
+      "forma": "PIX",
+      "descricao": "Pagamento bolachas Leo quitute",
+      "tipo": "debito",
+      "contaId": "c2"
+    },
+    {
+      "id": "v6olWCDly0yQs2syvZ7M",
+      "descricao": "Pagamento Elétrica 2R",
+      "criadoEm": 1785874335649,
+      "forma": "PIX",
+      "tipo": "debito",
+      "valor": 528.2,
+      "data": "2026-07-03",
+      "contaId": "c4"
+    },
+    {
+      "id": "v7qH2mH7z9B5JJQ6mOi7",
+      "data": "2026-11-30",
+      "criadoEm": 1796827022924,
+      "contaId": "cmxg756k1",
+      "descricao": "Recebimento Corina Peixinho",
+      "valor": 70,
+      "forma": "PIX",
+      "tipo": "credito"
+    },
+    {
+      "id": "vDc2fz5TL3X1wF24LsWl",
+      "forma": "PIX",
+      "tipo": "debito",
+      "valor": 1020,
+      "contaId": "c2",
+      "descricao": "Pagamento serviço churrasqueiro",
+      "data": "2026-07-20",
+      "criadoEm": 1784659479568
+    },
+    {
+      "id": "vSeil0ZD8qvXZa1KWlJs",
+      "forma": "PIX",
+      "descricao": "Pagamento primeiros socorros quitute",
+      "tipo": "debito",
+      "valor": 199.23,
+      "contaId": "c3",
+      "criadoEm": 1790189083312,
+      "data": "2026-09-04"
+    },
+    {
+      "id": "vV5MLUzq8NX6PgkQ58m8",
+      "tipo": "credito",
+      "forma": "PIX",
+      "criadoEm": 1784659297830,
+      "valor": 47000,
+      "data": "2026-07-17",
+      "contaId": "c2",
+      "descricao": "Repasse PagBank"
+    },
+    {
+      "id": "vg00O5asb2g57x0Kdp3X",
+      "descricao": "Pagamento carvão quitute",
+      "forma": "PIX",
+      "criadoEm": 1784659653498,
+      "tipo": "debito",
+      "valor": 900,
+      "data": "2026-07-21",
+      "contaId": "c2"
+    },
+    {
+      "id": "vj3iJgnraG5fB1MKmi2V",
+      "tipo": "credito",
+      "forma": "PIX",
+      "contaId": "c2",
+      "valor": 600,
+      "criadoEm": 1788283729146,
+      "descricao": "Recebimento pix Lucimar Aparecida",
+      "data": "2026-08-31"
+    },
+    {
+      "id": "vludTur2pqCkHGmrW63O",
+      "data": "2026-09-28",
+      "contaId": "c4",
+      "valor": 9.9,
+      "descricao": "Tarifa",
+      "tipo": "debito",
+      "forma": "Outro",
+      "criadoEm": 1790627057325
+    },
+    {
+      "id": "vnYRgoiCIBFl0cBW8zCd",
+      "contaId": "c5",
+      "forma": "PIX",
+      "descricao": "Recebimento pix",
+      "tipo": "credito",
+      "valor": 30,
+      "data": "2026-10-13",
+      "criadoEm": 1793991938944
+    },
+    {
+      "id": "vp0JKqqd0dHLnbXTBTx9",
+      "descricao": "Recebimento Thiago Silveira",
+      "tipo": "credito",
+      "contaId": "c2",
+      "data": "2026-07-01",
+      "forma": "PIX",
+      "criadoEm": 1784147653304,
+      "valor": 100
+    },
+    {
+      "id": "vtw67JUfY4j2desQswhv",
+      "contaId": "c2",
+      "forma": "PIX",
+      "descricao": "Recebimento Marcia Padula",
+      "tipo": "credito",
+      "valor": 100,
+      "data": "2026-07-06",
+      "criadoEm": 1784148946647
+    },
+    {
+      "id": "vvOFkqoAeUHJzeXpZOOq",
+      "descricao": "Recebimento pix Mauro Henrique",
+      "tipo": "credito",
+      "data": "2026-08-31",
+      "forma": "PIX",
+      "criadoEm": 1788283766327,
+      "contaId": "c2",
+      "valor": 1794
+    },
+    {
+      "id": "vx3YIqKwBPWQ9Jw4NCpT",
+      "data": "2026-11-06",
+      "descricao": "Pagamento presentes Cartaz da Paz",
+      "criadoEm": 1796647861507,
+      "valor": 8788.24,
+      "tipo": "debito",
+      "forma": "PIX",
+      "contaId": "c1"
+    },
+    {
+      "id": "wA2tnQ8d4EfjDb07DRf7",
+      "descricao": "Pagamento Banners Cafu",
+      "data": "2026-11-11",
+      "criadoEm": 1796647934813,
+      "contaId": "c1",
+      "valor": 300,
+      "tipo": "debito",
+      "forma": "PIX"
+    },
+    {
+      "id": "wBkvjh6z4UftUnYh2938",
+      "criadoEm": 1788282723972,
+      "data": "2026-08-18",
+      "valor": 650,
+      "contaId": "c1",
+      "descricao": "Pagamento doação Cever (parcial)",
+      "forma": "PIX",
+      "tipo": "debito"
+    },
+    {
+      "id": "wFdXKayaCcgXLxgLPUzj",
+      "criadoEm": 1790626210784,
+      "tipo": "credito",
+      "forma": "PIX",
+      "contaId": "c3",
+      "descricao": "Pix entre contas Lions",
+      "data": "2026-09-28",
+      "valor": 270
+    },
+    {
+      "id": "wKKIxSyQLNRYRTx620QF",
+      "tipo": "credito",
+      "forma": "PIX",
+      "criadoEm": 1788283590419,
+      "contaId": "c2",
+      "valor": 500,
+      "data": "2026-08-26",
+      "descricao": "Recebimento pix Organização"
+    },
+    {
+      "id": "wW5JUiP2K7j7vvVmER11",
+      "data": "2026-09-28",
+      "contaId": "c3",
+      "valor": 1795.1,
+      "tipo": "debito",
+      "forma": "PIX",
+      "descricao": "Pagamento bebidas festiva visita governador",
+      "criadoEm": 1790626332805
+    },
+    {
+      "id": "wXmRYY4fRLQDDF0MWoqN",
+      "valor": 345,
+      "descricao": "Pagamento Stefani",
+      "forma": "PIX",
+      "contaId": "c3",
+      "data": "2026-09-22",
+      "tipo": "debito",
+      "criadoEm": 1790189913046
+    },
+    {
+      "id": "wZmv4D4XUZFW2TvHR4uo",
+      "data": "2026-09-24",
+      "valor": 1506.44,
+      "forma": "Outro",
+      "criadoEm": 1790626839325,
+      "tipo": "credito",
+      "descricao": "Resgate CDB",
+      "contaId": "c5"
+    },
+    {
+      "id": "wb0mjwBB3cvguac4D2wD",
+      "data": "2026-11-27",
+      "criadoEm": 1796826600873,
+      "descricao": "Recebimento Simone Donadon",
+      "contaId": "cmxg756k1",
+      "valor": 350,
+      "forma": "PIX",
+      "tipo": "credito"
+    },
+    {
+      "id": "weBrYXM5psFD6yjhKvKl",
+      "valor": 650,
+      "contaId": "c1",
+      "forma": "PIX",
+      "descricao": "Pix entre contas Lions",
+      "data": "2026-09-18",
+      "tipo": "debito",
+      "criadoEm": 1790278304461
+    },
+    {
+      "id": "whyWQek3ol0FPNTcDK3i",
+      "forma": "PIX",
+      "contaId": "c2",
+      "tipo": "credito",
+      "descricao": "Recebimento pix Florivaldo Benedito",
+      "valor": 1800,
+      "data": "2026-08-25",
+      "criadoEm": 1788283555359
+    },
+    {
+      "id": "wrlMzUDhIqvvcEhc6SaV",
+      "descricao": "Recebimento Sidney C Barbosa",
+      "data": "2026-11-30",
+      "criadoEm": 1796652312683,
+      "valor": 400,
+      "contaId": "c2",
+      "forma": "PIX",
+      "tipo": "credito"
+    },
+    {
+      "id": "wstq30Mhwrsms5QYdhAt",
+      "tipo": "debito",
+      "contaId": "c2",
+      "forma": "Outro",
+      "criadoEm": 1796650385413,
+      "valor": 29,
+      "data": "2026-11-10",
+      "descricao": "Tarifa Cesta"
+    },
+    {
+      "id": "wv0pZBbo6BWHi88EGgdA",
+      "valor": 598,
+      "forma": "PIX",
+      "data": "2026-09-10",
+      "tipo": "credito",
+      "descricao": "Recebimento Helenita Sonia",
+      "contaId": "c2",
+      "criadoEm": 1790278929948
+    },
+    {
+      "id": "wyBFvWDvXlKYGNyJqZNq",
+      "data": "2026-11-23",
+      "contaId": "c2",
+      "descricao": "Recebimento Imero Padula",
+      "valor": 1000,
+      "forma": "PIX",
+      "criadoEm": 1796651012345,
+      "tipo": "credito"
+    },
+    {
+      "id": "x2eXUG5mlWS0aN5Y5KPO",
+      "contaId": "c3",
+      "tipo": "debito",
+      "data": "2026-11-03",
+      "forma": "Boleto",
+      "descricao": "Pagamento Aluguel Olga",
+      "criadoEm": 1796645180878,
+      "valor": 1254.59
+    },
+    {
+      "id": "x59ZiGsj2i4xExnvB6MX",
+      "valor": 2000,
+      "contaId": "c4",
+      "forma": "Transferência",
+      "descricao": "Transferência Emilia Apparecida Donadon",
+      "data": "2026-08-14",
+      "tipo": "debito",
+      "criadoEm": 1788284464832
+    },
+    {
+      "id": "xDqQElzUceRea1As7vGC",
+      "tipo": "credito",
+      "forma": "PIX",
+      "criadoEm": 1796826479546,
+      "valor": 350,
+      "contaId": "cmxg756k1",
+      "descricao": "Recebimento Angela Cornelian",
+      "data": "2026-11-26"
+    },
+    {
+      "id": "xVgnJFNlsmIGdXO1xeNS",
+      "contaId": "c2",
+      "data": "2026-10-07",
+      "valor": 2700,
+      "tipo": "debito",
+      "descricao": "Pagamento Bombarda em espécie",
+      "forma": "PIX",
+      "criadoEm": 1793910348987
+    },
+    {
+      "id": "xVxPOmUV6NNgmqbI4Pns",
+      "descricao": "Pagamento prótese",
+      "tipo": "debito",
+      "contaId": "cmxg74yrs",
+      "criadoEm": 1796825518413,
+      "data": "2026-11-13",
+      "forma": "PIX",
+      "valor": 10500
+    },
+    {
+      "id": "xY7uyiF8FyJF7mwLc27J",
+      "data": "2026-09-03",
+      "valor": 560,
+      "contaId": "c3",
+      "forma": "Transferência",
+      "descricao": "Transferência entre contas Lions",
+      "tipo": "credito",
+      "criadoEm": 1790188950392
+    },
+    {
+      "id": "xdghzqgL1JsIMKEnaDgq",
+      "criadoEm": 1796651955645,
+      "tipo": "credito",
+      "data": "2026-11-27",
+      "contaId": "c2",
+      "descricao": "Recebimento M Aurelio Ferragens",
+      "forma": "PIX",
+      "valor": 100
+    },
+    {
+      "id": "xeOZlhHEN2cs7QbPEE4Q",
+      "tipo": "debito",
+      "criadoEm": 1784919336535,
+      "forma": "PIX",
+      "contaId": "c1",
+      "valor": 4101.36,
+      "descricao": "Pagamento doação carnes diversas instituições",
+      "data": "2026-07-24"
+    },
+    {
+      "id": "xm23H1uJDhd9vZuHhzwH",
+      "contaId": "c3",
+      "valor": 465,
+      "data": "2026-09-22",
+      "forma": "Boleto",
+      "tipo": "credito",
+      "criadoEm": 1790189832588,
+      "descricao": "Recebimento de boleto"
+    },
+    {
+      "id": "y2atI0rIjwUutSbKwIV5",
+      "data": "2026-09-11",
+      "descricao": "Recebimento Adriano de Carvalho",
+      "contaId": "c2",
+      "criadoEm": 1790279133619,
+      "valor": 1794,
+      "forma": "PIX",
+      "tipo": "credito"
+    },
+    {
+      "id": "yQbe6OomG4MLFwtP8mOT",
+      "tipo": "credito",
+      "criadoEm": 1790278142883,
+      "contaId": "c1",
+      "forma": "PIX",
+      "data": "2026-09-01",
+      "descricao": "Recebimento Alfredo Jachetto",
+      "valor": 930
+    },
+    {
+      "id": "yY4yRGnZpIhpfG6j8p7x",
+      "descricao": "Débito Saaej",
+      "data": "2026-09-21",
+      "tipo": "debito",
+      "valor": 36.88,
+      "criadoEm": 1790605195031,
+      "forma": "Débito automático",
+      "contaId": "c4"
+    },
+    {
+      "id": "yfAcF1mOvouifXq9aG5F",
+      "data": "2026-11-25",
+      "descricao": "Pagamento embalagens",
+      "criadoEm": 1796825807539,
+      "contaId": "cmxg756k1",
+      "valor": 108.91,
+      "tipo": "debito",
+      "forma": "PIX"
+    },
+    {
+      "id": "yg4kiBRIoU4YLWcmflS8",
+      "data": "2026-09-10",
+      "criadoEm": 1790604635560,
+      "descricao": "Tarifa",
+      "valor": 237,
+      "tipo": "debito",
+      "forma": "Outro",
+      "contaId": "c6"
+    },
+    {
+      "id": "ygsegj1VKVyyIbBUXUo7",
+      "contaId": "c5",
+      "data": "2026-10-20",
+      "valor": 1480,
+      "forma": "PIX",
+      "descricao": "Recebimento pix variados",
+      "criadoEm": 1793992051782,
+      "tipo": "credito"
+    },
+    {
+      "id": "yiWl1Plsp55HqkDwuwt0",
+      "contaId": "c1",
+      "data": "2026-07-07",
+      "valor": 5985.49,
+      "tipo": "debito",
+      "forma": "Cheque",
+      "descricao": "Devolução cheque",
+      "criadoEm": 1784147417241
+    },
+    {
+      "id": "ym9jvyTy1t5mVCUKdRxC",
+      "data": "2026-07-27",
+      "descricao": "Recebimento Florivaldo Benedito",
+      "contaId": "c3",
+      "valor": 300,
+      "tipo": "credito",
+      "forma": "PIX",
+      "criadoEm": 1785866904542
+    },
+    {
+      "id": "ymLWibs2jWEvwNGtSnX6",
+      "tipo": "credito",
+      "contaId": "c3",
+      "forma": "Boleto",
+      "descricao": "Recebimento de boleto",
+      "data": "2026-10-16",
+      "valor": 10120,
+      "criadoEm": 1793990723050
+    },
+    {
+      "id": "yo6JY7MAIW03lFWGrTI3",
+      "descricao": "Recebimento pix",
+      "data": "2026-08-10",
+      "valor": 30,
+      "criadoEm": 1788285698323,
+      "forma": "PIX",
+      "tipo": "credito",
+      "contaId": "c5"
+    },
+    {
+      "id": "ysrPuz0GHe4IVAsthY0B",
+      "descricao": "Recebimento de boleto",
+      "contaId": "c3",
+      "tipo": "credito",
+      "criadoEm": 1784303017940,
+      "data": "2026-07-13",
+      "forma": "Boleto",
+      "valor": 3245
+    },
+    {
+      "id": "z38sF6tjrAWD7QO52gpW",
+      "data": "2026-09-21",
+      "descricao": "Transferência entre contas Lions",
+      "contaId": "c3",
+      "valor": 2000,
+      "criadoEm": 1790189786701,
+      "forma": "Transferência",
+      "tipo": "debito"
+    },
+    {
+      "id": "z5tcjJr7WA4zo47upsDa",
+      "valor": 350,
+      "data": "2026-11-24",
+      "forma": "PIX",
+      "criadoEm": 1796825787538,
+      "contaId": "cmxg756k1",
+      "tipo": "credito",
+      "descricao": "Recebimento Poliana Padula"
+    },
+    {
+      "id": "zATb5elNlFnWbDhR4OD1",
+      "tipo": "credito",
+      "descricao": "Recebimento Adilson Jose Rossi",
+      "criadoEm": 1784148819414,
+      "forma": "PIX",
+      "contaId": "c2",
+      "valor": 100,
+      "data": "2026-07-06"
+    },
+    {
+      "id": "zCcnWB8kwb47tIAniVUR",
+      "data": "2026-07-14",
+      "valor": 5000,
+      "forma": "PIX",
+      "criadoEm": 1784303113104,
+      "contaId": "c3",
+      "descricao": "Recebimento Pix Associação",
+      "tipo": "credito"
+    },
+    {
+      "id": "zHJUD6Nt2HZ6YbjxEdRt",
+      "criadoEm": 1784918496019,
+      "data": "2026-07-24",
+      "valor": 370.06,
+      "descricao": "Pagamento despesas gerais quitute supermercado nova",
+      "tipo": "debito",
+      "contaId": "c2",
+      "forma": "PIX"
+    },
+    {
+      "id": "zJ0eAhrqsoUx9g9sUKo2",
+      "data": "2026-11-23",
+      "valor": 3000,
+      "criadoEm": 1796651284928,
+      "tipo": "credito",
+      "forma": "PIX",
+      "descricao": "Recebimento Imero Padula",
+      "contaId": "c2"
+    },
+    {
+      "id": "zQCrbM9xcasQSTUZGibb",
+      "contaId": "c1",
+      "criadoEm": 1788282857610,
+      "data": "2026-08-31",
+      "valor": 32382.2,
+      "tipo": "credito",
+      "descricao": "Transferência entre contas Lions",
+      "forma": "Transferência"
+    },
+    {
+      "id": "zVet1U4lj7C3rVZXPxy7",
+      "contaId": "c4",
+      "criadoEm": 1793992557554,
+      "data": "2026-10-15",
+      "valor": 1000,
+      "tipo": "credito",
+      "forma": "PIX",
+      "descricao": "Pix entre contas Lions"
+    },
+    {
+      "id": "zehNocZQXQCm4GU4y9dT",
+      "valor": 325,
+      "forma": "PIX",
+      "data": "2026-09-18",
+      "contaId": "c3",
+      "criadoEm": 1790189709024,
+      "descricao": "Recebimento Arthur Eduardo",
+      "tipo": "credito"
+    },
+    {
+      "id": "zqqAIdU5k4upgTDLEUTE",
+      "valor": 1500,
+      "criadoEm": 1796651671203,
+      "forma": "PIX",
+      "data": "2026-11-26",
+      "contaId": "c2",
+      "tipo": "credito",
+      "descricao": "Recebimento Ricardo Cesar de Oliveira"
+    },
+    {
+      "id": "zvo9sLH6pQOjqbFqt2OO",
+      "forma": "PIX",
+      "contaId": "c3",
+      "tipo": "debito",
+      "valor": 180,
+      "descricao": "Pagamento serviço alarme e cameras Lions",
+      "criadoEm": 1788281368524,
+      "data": "2026-08-28"
+    }
+  ],
+  "compromissos": [
+    {
+      "id": "pEtGl3yHmKie8NnY8pM1",
+      "vencimento": "2026-07-15",
+      "descricao": "Energia",
+      "forma": "Boleto",
+      "contaId": "c1",
+      "pagoEm": "2026-07-09",
+      "tipo": "pagar",
+      "valor": 100,
+      "criadoEm": 1783611927556,
+      "status": "pago",
+      "lancamentoId": "61bVNfUa8ZxSNdzTg1La"
+    }
+  ],
+  "mensalidades": []
+}
